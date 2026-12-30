@@ -1,0 +1,2012 @@
+{
+ "name": "Studio3 Things",
+ "version": 1,
+ "license": "CC-BY-4.0",
+ "credit": "3D things by Studio3 (saz3.com)",
+ "units": "meters",
+ "up": "Y",
+ "front": "+Z",
+ "count": 100,
+ "things": [
+  {
+   "id": "armchair-01",
+   "name": "Cream boucl\u00e9",
+   "design": "armchair",
+   "kind": "Furniture",
+   "file": "things/armchair/armchair-01.glb",
+   "picture": "pictures/armchair.jpg",
+   "picture_box": [
+    0,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.905,
+   "depth_m": 0.856,
+   "height_m": 0.748,
+   "triangles": 23556,
+   "bytes": 2315992,
+   "sha256": "afe1003ac1355940602f3d21670619ee5002af793bcfa8f8a8cc25980ab4e85a"
+  },
+  {
+   "id": "armchair-02",
+   "name": "Grey boucl\u00e9",
+   "design": "armchair",
+   "kind": "Furniture",
+   "file": "things/armchair/armchair-02.glb",
+   "picture": "pictures/armchair.jpg",
+   "picture_box": [
+    512,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.905,
+   "depth_m": 0.856,
+   "height_m": 0.744,
+   "triangles": 22068,
+   "bytes": 2999172,
+   "sha256": "7ccabb7e7af03567440fc2fd9ec25bf5a31071b952b40c400e43133c0c42c994"
+  },
+  {
+   "id": "armchair-03",
+   "name": "Clay boucl\u00e9",
+   "design": "armchair",
+   "kind": "Furniture",
+   "file": "things/armchair/armchair-03.glb",
+   "picture": "pictures/armchair.jpg",
+   "picture_box": [
+    1024,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.905,
+   "depth_m": 0.856,
+   "height_m": 0.704,
+   "triangles": 22068,
+   "bytes": 3343024,
+   "sha256": "49169a2458ffd48cd1e12bcba64426374c7140064336a763abe01e40bd4cb0db"
+  },
+  {
+   "id": "armchair-04",
+   "name": "Moss cloth",
+   "design": "armchair",
+   "kind": "Furniture",
+   "file": "things/armchair/armchair-04.glb",
+   "picture": "pictures/armchair.jpg",
+   "picture_box": [
+    1536,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.905,
+   "depth_m": 0.856,
+   "height_m": 0.788,
+   "triangles": 23556,
+   "bytes": 1721892,
+   "sha256": "7ea04b02ee30e39bf5d0a6bde7e51ac2c116fd246e9da09d257c0cc306b3bbfa"
+  },
+  {
+   "id": "armchair-05",
+   "name": "Navy cloth",
+   "design": "armchair",
+   "kind": "Furniture",
+   "file": "things/armchair/armchair-05.glb",
+   "picture": "pictures/armchair.jpg",
+   "picture_box": [
+    2048,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.905,
+   "depth_m": 0.856,
+   "height_m": 0.788,
+   "triangles": 23556,
+   "bytes": 1726416,
+   "sha256": "7d4f7f725a4de0fa0b83476caa63aaa45be3f5705545cb3c37aa9c7dd80ab38b"
+  },
+  {
+   "id": "armchair-06",
+   "name": "Mustard cloth",
+   "design": "armchair",
+   "kind": "Furniture",
+   "file": "things/armchair/armchair-06.glb",
+   "picture": "pictures/armchair.jpg",
+   "picture_box": [
+    0,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.905,
+   "depth_m": 0.856,
+   "height_m": 0.728,
+   "triangles": 23556,
+   "bytes": 1765552,
+   "sha256": "a66e05c0669e49ab48acfa5af34dca0000403dccba55d2d8bda575657e9ee617"
+  },
+  {
+   "id": "armchair-07",
+   "name": "Teal cloth",
+   "design": "armchair",
+   "kind": "Furniture",
+   "file": "things/armchair/armchair-07.glb",
+   "picture": "pictures/armchair.jpg",
+   "picture_box": [
+    512,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.905,
+   "depth_m": 0.856,
+   "height_m": 0.868,
+   "triangles": 23556,
+   "bytes": 1744176,
+   "sha256": "75368f797e88644f1eab3ade3b17171c6b584e7852e217b5bcc8326f390bad1e"
+  },
+  {
+   "id": "armchair-08",
+   "name": "Wine cloth",
+   "design": "armchair",
+   "kind": "Furniture",
+   "file": "things/armchair/armchair-08.glb",
+   "picture": "pictures/armchair.jpg",
+   "picture_box": [
+    1024,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.905,
+   "depth_m": 0.856,
+   "height_m": 0.864,
+   "triangles": 22068,
+   "bytes": 2452812,
+   "sha256": "7d4b899e1f660198b1ff315a5faf4294e62f0d509f6b452a7a0cd725dd37b638"
+  },
+  {
+   "id": "armchair-09",
+   "name": "Tan leather",
+   "design": "armchair",
+   "kind": "Furniture",
+   "file": "things/armchair/armchair-09.glb",
+   "picture": "pictures/armchair.jpg",
+   "picture_box": [
+    1536,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.905,
+   "depth_m": 0.856,
+   "height_m": 0.728,
+   "triangles": 23556,
+   "bytes": 1106920,
+   "sha256": "56bbf2e4749b4d1348c1f119b4f4cab6ce66f9374b17e1b9714acf53a025928b"
+  },
+  {
+   "id": "armchair-10",
+   "name": "Black leather",
+   "design": "armchair",
+   "kind": "Furniture",
+   "file": "things/armchair/armchair-10.glb",
+   "picture": "pictures/armchair.jpg",
+   "picture_box": [
+    2048,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.905,
+   "depth_m": 0.856,
+   "height_m": 0.748,
+   "triangles": 23556,
+   "bytes": 1080204,
+   "sha256": "e89d89ae97149f2ec6da56a0d7fafa14c921393996d3d535e6e5698428701cce"
+  },
+  {
+   "id": "chair-01",
+   "name": "Oak, linen seat",
+   "design": "chair",
+   "kind": "Furniture",
+   "file": "things/chair/chair-01.glb",
+   "picture": "pictures/chair.jpg",
+   "picture_box": [
+    0,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.442,
+   "depth_m": 0.549,
+   "height_m": 0.824,
+   "triangles": 16020,
+   "bytes": 2801192,
+   "sha256": "68c3a96d913dc7e2ee864a8842f22ea71c9ee0a9a9858c3f8f475b6e5fd29edc"
+  },
+  {
+   "id": "chair-02",
+   "name": "Walnut, tan leather",
+   "design": "chair",
+   "kind": "Furniture",
+   "file": "things/chair/chair-02.glb",
+   "picture": "pictures/chair.jpg",
+   "picture_box": [
+    512,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.442,
+   "depth_m": 0.549,
+   "height_m": 0.824,
+   "triangles": 16020,
+   "bytes": 2034604,
+   "sha256": "e3c92236df68f37fa08c79dbbef4dd1e40e525dbf1cb1a5a322f65f3ea66d112"
+  },
+  {
+   "id": "chair-03",
+   "name": "Black, coal cloth",
+   "design": "chair",
+   "kind": "Furniture",
+   "file": "things/chair/chair-03.glb",
+   "picture": "pictures/chair.jpg",
+   "picture_box": [
+    1024,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.442,
+   "depth_m": 0.549,
+   "height_m": 0.824,
+   "triangles": 16020,
+   "bytes": 2298512,
+   "sha256": "fcf272921d9a0f201c89181081372c46a8f88f0bdbd7f3d4544db19b220806b4"
+  },
+  {
+   "id": "chair-04",
+   "name": "Ash, moss cloth",
+   "design": "chair",
+   "kind": "Furniture",
+   "file": "things/chair/chair-04.glb",
+   "picture": "pictures/chair.jpg",
+   "picture_box": [
+    1536,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.442,
+   "depth_m": 0.552,
+   "height_m": 0.824,
+   "triangles": 18804,
+   "bytes": 2855328,
+   "sha256": "1ebfd43c5ad6ce8284d0fc0cdecc97d622551237a92e592ad1e928629e7d2b7a"
+  },
+  {
+   "id": "chair-05",
+   "name": "Oak, oak seat",
+   "design": "chair",
+   "kind": "Furniture",
+   "file": "things/chair/chair-05.glb",
+   "picture": "pictures/chair.jpg",
+   "picture_box": [
+    2048,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.442,
+   "depth_m": 0.552,
+   "height_m": 0.824,
+   "triangles": 10700,
+   "bytes": 1689852,
+   "sha256": "aa15d2607c08757bd841982b7cd5dd72341c722fdd9d9d3af4dd3a056ff19cb8"
+  },
+  {
+   "id": "chair-06",
+   "name": "Black, black seat",
+   "design": "chair",
+   "kind": "Furniture",
+   "file": "things/chair/chair-06.glb",
+   "picture": "pictures/chair.jpg",
+   "picture_box": [
+    0,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.442,
+   "depth_m": 0.552,
+   "height_m": 0.824,
+   "triangles": 10700,
+   "bytes": 1248992,
+   "sha256": "e49156a5cac6e37ce4b1806d6b9143c06d86075c982041a88de76f3e7fd8d142"
+  },
+  {
+   "id": "chair-07",
+   "name": "Cherry, cream cloth",
+   "design": "chair",
+   "kind": "Furniture",
+   "file": "things/chair/chair-07.glb",
+   "picture": "pictures/chair.jpg",
+   "picture_box": [
+    512,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.442,
+   "depth_m": 0.552,
+   "height_m": 0.824,
+   "triangles": 18804,
+   "bytes": 2801756,
+   "sha256": "3b2d486a02f5939801925ab105d20dfcacf70039284a14a8488eb15d3d5301e9"
+  },
+  {
+   "id": "chair-08",
+   "name": "Walnut, navy cloth",
+   "design": "chair",
+   "kind": "Furniture",
+   "file": "things/chair/chair-08.glb",
+   "picture": "pictures/chair.jpg",
+   "picture_box": [
+    1024,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.442,
+   "depth_m": 0.544,
+   "height_m": 0.824,
+   "triangles": 16020,
+   "bytes": 2654252,
+   "sha256": "91cf9432bf4027d0c13cc5b19a3b5da5f93bebd0d1140a78c49603d3bdc439de"
+  },
+  {
+   "id": "chair-09",
+   "name": "Ash, rust cloth",
+   "design": "chair",
+   "kind": "Furniture",
+   "file": "things/chair/chair-09.glb",
+   "picture": "pictures/chair.jpg",
+   "picture_box": [
+    1536,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.442,
+   "depth_m": 0.544,
+   "height_m": 0.824,
+   "triangles": 16020,
+   "bytes": 2864052,
+   "sha256": "6ae51a036bcb6a705473957cb3f3a253a9c67c82ecb79cf41bbf2a3b4809c9c5"
+  },
+  {
+   "id": "chair-10",
+   "name": "Oak, black leather",
+   "design": "chair",
+   "kind": "Furniture",
+   "file": "things/chair/chair-10.glb",
+   "picture": "pictures/chair.jpg",
+   "picture_box": [
+    2048,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.442,
+   "depth_m": 0.544,
+   "height_m": 0.824,
+   "triangles": 16020,
+   "bytes": 2116348,
+   "sha256": "cf8a14c8b975cef2ba1dd65f8763ed83cf06f4aa319073bca06923efe0bfcbd8"
+  },
+  {
+   "id": "bookshelf-01",
+   "name": "Oak, tall",
+   "design": "bookshelf",
+   "kind": "Furniture",
+   "file": "things/bookshelf/bookshelf-01.glb",
+   "picture": "pictures/bookshelf.jpg",
+   "picture_box": [
+    0,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.91,
+   "depth_m": 0.3,
+   "height_m": 1.86,
+   "triangles": 47408,
+   "bytes": 3404392,
+   "sha256": "66a4794aeffecc6cc43a36faf7d4b5b441f05a44d9eb51682934a68118c3f352"
+  },
+  {
+   "id": "bookshelf-02",
+   "name": "Walnut, tall",
+   "design": "bookshelf",
+   "kind": "Furniture",
+   "file": "things/bookshelf/bookshelf-02.glb",
+   "picture": "pictures/bookshelf.jpg",
+   "picture_box": [
+    512,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.899,
+   "depth_m": 0.3,
+   "height_m": 1.86,
+   "triangles": 46308,
+   "bytes": 3246072,
+   "sha256": "7d1353d288bdfcabc388f477ecc874f4bd837112ac54280ef98d93d59bf46321"
+  },
+  {
+   "id": "bookshelf-03",
+   "name": "Black, tall",
+   "design": "bookshelf",
+   "kind": "Furniture",
+   "file": "things/bookshelf/bookshelf-03.glb",
+   "picture": "pictures/bookshelf.jpg",
+   "picture_box": [
+    1024,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.914,
+   "depth_m": 0.3,
+   "height_m": 1.86,
+   "triangles": 46012,
+   "bytes": 2933252,
+   "sha256": "4bb5677bfee9dd528c3f2afcf7c980301834d99d0438a71359fc0bbbe0d70d89"
+  },
+  {
+   "id": "bookshelf-04",
+   "name": "Ash, wide",
+   "design": "bookshelf",
+   "kind": "Furniture",
+   "file": "things/bookshelf/bookshelf-04.glb",
+   "picture": "pictures/bookshelf.jpg",
+   "picture_box": [
+    1536,
+    0,
+    512,
+    512
+   ],
+   "width_m": 1.4,
+   "depth_m": 0.3,
+   "height_m": 1.16,
+   "triangles": 39584,
+   "bytes": 3094948,
+   "sha256": "0643a5bcb09ed9b0e27e9000e8659f76717b41a8e8036c5c4e95e8a8ee69fcae"
+  },
+  {
+   "id": "bookshelf-05",
+   "name": "Oak, wide",
+   "design": "bookshelf",
+   "kind": "Furniture",
+   "file": "things/bookshelf/bookshelf-05.glb",
+   "picture": "pictures/bookshelf.jpg",
+   "picture_box": [
+    2048,
+    0,
+    512,
+    512
+   ],
+   "width_m": 1.4,
+   "depth_m": 0.3,
+   "height_m": 1.16,
+   "triangles": 45492,
+   "bytes": 3137264,
+   "sha256": "9745dc5a827e342a2fecf8c8cb7e29ad4ce9af8b302364ce00936e35897435d2"
+  },
+  {
+   "id": "bookshelf-06",
+   "name": "Cherry, wide",
+   "design": "bookshelf",
+   "kind": "Furniture",
+   "file": "things/bookshelf/bookshelf-06.glb",
+   "picture": "pictures/bookshelf.jpg",
+   "picture_box": [
+    0,
+    512,
+    512,
+    512
+   ],
+   "width_m": 1.4,
+   "depth_m": 0.3,
+   "height_m": 1.16,
+   "triangles": 47220,
+   "bytes": 3332480,
+   "sha256": "d64f6f715aa7459d0dab8eca3cfc9bd333b1e5266ab930cacae250a49e0c3eea"
+  },
+  {
+   "id": "bookshelf-07",
+   "name": "Walnut, low",
+   "design": "bookshelf",
+   "kind": "Furniture",
+   "file": "things/bookshelf/bookshelf-07.glb",
+   "picture": "pictures/bookshelf.jpg",
+   "picture_box": [
+    512,
+    512,
+    512,
+    512
+   ],
+   "width_m": 1.5,
+   "depth_m": 0.3,
+   "height_m": 0.78,
+   "triangles": 30436,
+   "bytes": 2421812,
+   "sha256": "216798507deadab9de0cb95b5debcdb041937f66e655ea6e68e8413f21216663"
+  },
+  {
+   "id": "bookshelf-08",
+   "name": "Black, low",
+   "design": "bookshelf",
+   "kind": "Furniture",
+   "file": "things/bookshelf/bookshelf-08.glb",
+   "picture": "pictures/bookshelf.jpg",
+   "picture_box": [
+    1024,
+    512,
+    512,
+    512
+   ],
+   "width_m": 1.5,
+   "depth_m": 0.3,
+   "height_m": 0.78,
+   "triangles": 34480,
+   "bytes": 2475628,
+   "sha256": "bd9455be88083cc46e7f4d496b0827a453c5de7d18be3de65f862df6606be4f4"
+  },
+  {
+   "id": "bookshelf-09",
+   "name": "Ash, slim",
+   "design": "bookshelf",
+   "kind": "Furniture",
+   "file": "things/bookshelf/bookshelf-09.glb",
+   "picture": "pictures/bookshelf.jpg",
+   "picture_box": [
+    1536,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.52,
+   "depth_m": 0.3,
+   "height_m": 1.86,
+   "triangles": 31780,
+   "bytes": 2775816,
+   "sha256": "813b7b04fb8478b29b1d7b97281a3ddd80efdba7ec28928929b1f1c29e130cf7"
+  },
+  {
+   "id": "bookshelf-10",
+   "name": "Oak, slim",
+   "design": "bookshelf",
+   "kind": "Furniture",
+   "file": "things/bookshelf/bookshelf-10.glb",
+   "picture": "pictures/bookshelf.jpg",
+   "picture_box": [
+    2048,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.52,
+   "depth_m": 0.3,
+   "height_m": 1.86,
+   "triangles": 29512,
+   "bytes": 2663160,
+   "sha256": "ca0ce0c9cab09f1a9665d1c1db2ae186e131a0f4ac43eddcff9823c3c07eb443"
+  },
+  {
+   "id": "bed-01",
+   "name": "Oak, cream linen",
+   "design": "bed",
+   "kind": "Furniture",
+   "file": "things/bed/bed-01.glb",
+   "picture": "pictures/bed.jpg",
+   "picture_box": [
+    0,
+    0,
+    512,
+    512
+   ],
+   "width_m": 1.76,
+   "depth_m": 2.154,
+   "height_m": 1.077,
+   "triangles": 138554,
+   "bytes": 6326380,
+   "sha256": "4ccf54b59d77c850701afad7c9fe58d36ace31df1676f360acf0d59cd8fa8bd1"
+  },
+  {
+   "id": "bed-02",
+   "name": "Walnut, moss throw",
+   "design": "bed",
+   "kind": "Furniture",
+   "file": "things/bed/bed-02.glb",
+   "picture": "pictures/bed.jpg",
+   "picture_box": [
+    512,
+    0,
+    512,
+    512
+   ],
+   "width_m": 1.76,
+   "depth_m": 2.144,
+   "height_m": 1.077,
+   "triangles": 138670,
+   "bytes": 6428600,
+   "sha256": "93372dbabe74ad7ef7467d252a7041aeda56665830ad9c080eed15eea5ce2904"
+  },
+  {
+   "id": "bed-03",
+   "name": "Black, rust throw",
+   "design": "bed",
+   "kind": "Furniture",
+   "file": "things/bed/bed-03.glb",
+   "picture": "pictures/bed.jpg",
+   "picture_box": [
+    1024,
+    0,
+    512,
+    512
+   ],
+   "width_m": 1.76,
+   "depth_m": 2.144,
+   "height_m": 1.077,
+   "triangles": 138616,
+   "bytes": 6181304,
+   "sha256": "15be3cfc79af29bf75203eafcf2f4e43507f1983c04dca777e64d5fe24025b59"
+  },
+  {
+   "id": "bed-04",
+   "name": "Ash, blush linen",
+   "design": "bed",
+   "kind": "Furniture",
+   "file": "things/bed/bed-04.glb",
+   "picture": "pictures/bed.jpg",
+   "picture_box": [
+    1536,
+    0,
+    512,
+    512
+   ],
+   "width_m": 1.76,
+   "depth_m": 2.144,
+   "height_m": 1.077,
+   "triangles": 138616,
+   "bytes": 6324880,
+   "sha256": "edcd915897579ee1896e65ee637b4b5de6755ff9f61679810397a19ef43b34d2"
+  },
+  {
+   "id": "bed-05",
+   "name": "Linen headboard",
+   "design": "bed",
+   "kind": "Furniture",
+   "file": "things/bed/bed-05.glb",
+   "picture": "pictures/bed.jpg",
+   "picture_box": [
+    2048,
+    0,
+    512,
+    512
+   ],
+   "width_m": 1.76,
+   "depth_m": 2.212,
+   "height_m": 1.094,
+   "triangles": 150564,
+   "bytes": 6835924,
+   "sha256": "970f5b41e2990acc4a4ce11e2757a190b0dcb5e7ac1553272c5564029d193b12"
+  },
+  {
+   "id": "bed-06",
+   "name": "Moss headboard",
+   "design": "bed",
+   "kind": "Furniture",
+   "file": "things/bed/bed-06.glb",
+   "picture": "pictures/bed.jpg",
+   "picture_box": [
+    0,
+    512,
+    512,
+    512
+   ],
+   "width_m": 1.76,
+   "depth_m": 2.212,
+   "height_m": 1.094,
+   "triangles": 149880,
+   "bytes": 7005780,
+   "sha256": "3b8cd747222d807967b89192312d4b03661f307391644d34cf04206d438016bd"
+  },
+  {
+   "id": "bed-07",
+   "name": "Navy headboard",
+   "design": "bed",
+   "kind": "Furniture",
+   "file": "things/bed/bed-07.glb",
+   "picture": "pictures/bed.jpg",
+   "picture_box": [
+    512,
+    512,
+    512,
+    512
+   ],
+   "width_m": 1.76,
+   "depth_m": 2.212,
+   "height_m": 1.094,
+   "triangles": 150106,
+   "bytes": 7032848,
+   "sha256": "03515fa48a70efe952a8c4f284221acabe9a98dc742f715d03f58a7495fe64b4"
+  },
+  {
+   "id": "bed-08",
+   "name": "Teal headboard",
+   "design": "bed",
+   "kind": "Furniture",
+   "file": "things/bed/bed-08.glb",
+   "picture": "pictures/bed.jpg",
+   "picture_box": [
+    1024,
+    512,
+    512,
+    512
+   ],
+   "width_m": 1.76,
+   "depth_m": 2.212,
+   "height_m": 1.094,
+   "triangles": 149650,
+   "bytes": 7082568,
+   "sha256": "5cb32709f217c0b4757e755895cb3ec0111db5d016960e0b65ac2b25dc41ee11"
+  },
+  {
+   "id": "bed-09",
+   "name": "Boucl\u00e9 headboard",
+   "design": "bed",
+   "kind": "Furniture",
+   "file": "things/bed/bed-09.glb",
+   "picture": "pictures/bed.jpg",
+   "picture_box": [
+    1536,
+    512,
+    512,
+    512
+   ],
+   "width_m": 1.76,
+   "depth_m": 2.212,
+   "height_m": 1.094,
+   "triangles": 149444,
+   "bytes": 7890044,
+   "sha256": "b4f603f0ed897931c5ceb3a90f6f9b9d58649c103840337a50339ed7a1960d5d"
+  },
+  {
+   "id": "bed-10",
+   "name": "Leather headboard",
+   "design": "bed",
+   "kind": "Furniture",
+   "file": "things/bed/bed-10.glb",
+   "picture": "pictures/bed.jpg",
+   "picture_box": [
+    2048,
+    512,
+    512,
+    512
+   ],
+   "width_m": 1.76,
+   "depth_m": 2.212,
+   "height_m": 1.094,
+   "triangles": 149746,
+   "bytes": 7044784,
+   "sha256": "3c27cee19b616ec37595641d13a174fd9e3b93975395aaf713cbec2545c67e87"
+  },
+  {
+   "id": "rug-01",
+   "name": "Diamond lines",
+   "design": "rug",
+   "kind": "Decor",
+   "file": "things/rug/rug-01.glb",
+   "picture": "pictures/rug.jpg",
+   "picture_box": [
+    0,
+    0,
+    512,
+    512
+   ],
+   "width_m": 2.549,
+   "depth_m": 1.699,
+   "height_m": 0.014,
+   "triangles": 13086,
+   "bytes": 3721952,
+   "sha256": "bc94ca8de7c1d11cea59daf29b4604fba717940d4bb7f165670e937bddbb109f"
+  },
+  {
+   "id": "rug-02",
+   "name": "Brick with border",
+   "design": "rug",
+   "kind": "Decor",
+   "file": "things/rug/rug-02.glb",
+   "picture": "pictures/rug.jpg",
+   "picture_box": [
+    512,
+    0,
+    512,
+    512
+   ],
+   "width_m": 2.549,
+   "depth_m": 1.699,
+   "height_m": 0.014,
+   "triangles": 13086,
+   "bytes": 3649456,
+   "sha256": "48891b9c635a9d041657c1843d937f9eba9489be8062202438ac8d122076e605"
+  },
+  {
+   "id": "rug-03",
+   "name": "Night stripes",
+   "design": "rug",
+   "kind": "Decor",
+   "file": "things/rug/rug-03.glb",
+   "picture": "pictures/rug.jpg",
+   "picture_box": [
+    1024,
+    0,
+    512,
+    512
+   ],
+   "width_m": 2.349,
+   "depth_m": 1.559,
+   "height_m": 0.014,
+   "triangles": 12582,
+   "bytes": 3519724,
+   "sha256": "815322dd55277fd0cca03fce43469100ce8718be7c67bf8a532aeaca125839f9"
+  },
+  {
+   "id": "rug-04",
+   "name": "Round target",
+   "design": "rug",
+   "kind": "Decor",
+   "file": "things/rug/rug-04.glb",
+   "picture": "pictures/rug.jpg",
+   "picture_box": [
+    1536,
+    0,
+    512,
+    512
+   ],
+   "width_m": 1.909,
+   "depth_m": 1.909,
+   "height_m": 0.013,
+   "triangles": 4096,
+   "bytes": 3382108,
+   "sha256": "0b950d77572fd3f290f8526d1400c9a643e2e01e35a4d819eb45351ab4309784"
+  },
+  {
+   "id": "rug-05",
+   "name": "Garden grid",
+   "design": "rug",
+   "kind": "Decor",
+   "file": "things/rug/rug-05.glb",
+   "picture": "pictures/rug.jpg",
+   "picture_box": [
+    2048,
+    0,
+    512,
+    512
+   ],
+   "width_m": 2.208,
+   "depth_m": 1.559,
+   "height_m": 0.014,
+   "triangles": 6750,
+   "bytes": 3354020,
+   "sha256": "cf93a65095d59cd50794a7b60a814b952d40af227222993f2a390263cd8331da"
+  },
+  {
+   "id": "rug-06",
+   "name": "Pebbles",
+   "design": "rug",
+   "kind": "Decor",
+   "file": "things/rug/rug-06.glb",
+   "picture": "pictures/rug.jpg",
+   "picture_box": [
+    0,
+    512,
+    512,
+    512
+   ],
+   "width_m": 2.408,
+   "depth_m": 1.699,
+   "height_m": 0.014,
+   "triangles": 6750,
+   "bytes": 3378048,
+   "sha256": "7fcb53b3c1600c6569bc9077abe56dea18f4642388795d6debe41b94d001929a"
+  },
+  {
+   "id": "rug-07",
+   "name": "Arches",
+   "design": "rug",
+   "kind": "Decor",
+   "file": "things/rug/rug-07.glb",
+   "picture": "pictures/rug.jpg",
+   "picture_box": [
+    512,
+    512,
+    512,
+    512
+   ],
+   "width_m": 2.149,
+   "depth_m": 1.419,
+   "height_m": 0.014,
+   "triangles": 12006,
+   "bytes": 3669896,
+   "sha256": "3b179571501e3f58761463d6a81ca3af58617ef6ff94e358fa01e41a933539ec"
+  },
+  {
+   "id": "rug-08",
+   "name": "Small waves",
+   "design": "rug",
+   "kind": "Decor",
+   "file": "things/rug/rug-08.glb",
+   "picture": "pictures/rug.jpg",
+   "picture_box": [
+    1024,
+    512,
+    512,
+    512
+   ],
+   "width_m": 2.408,
+   "depth_m": 1.699,
+   "height_m": 0.015,
+   "triangles": 6750,
+   "bytes": 3308200,
+   "sha256": "4f3493fb432d0705e9d1323e7565d8e81e899e7c7177f3ed1dbc3b0a4955331a"
+  },
+  {
+   "id": "rug-09",
+   "name": "Honey border",
+   "design": "rug",
+   "kind": "Decor",
+   "file": "things/rug/rug-09.glb",
+   "picture": "pictures/rug.jpg",
+   "picture_box": [
+    1536,
+    512,
+    512,
+    512
+   ],
+   "width_m": 2.148,
+   "depth_m": 1.419,
+   "height_m": 0.014,
+   "triangles": 12006,
+   "bytes": 3635728,
+   "sha256": "fb38932f5dce734ba09fcf5e1340a6fde0f1dc019f987966d463fc6cf0639ccf"
+  },
+  {
+   "id": "rug-10",
+   "name": "Mist",
+   "design": "rug",
+   "kind": "Decor",
+   "file": "things/rug/rug-10.glb",
+   "picture": "pictures/rug.jpg",
+   "picture_box": [
+    2048,
+    512,
+    512,
+    512
+   ],
+   "width_m": 2.608,
+   "depth_m": 1.839,
+   "height_m": 0.014,
+   "triangles": 6750,
+   "bytes": 3339172,
+   "sha256": "a7d0568410e52bdf497c71c501711dea26769fc125c0d174e42bdb18e51756a3"
+  },
+  {
+   "id": "vase-01",
+   "name": "White bottle",
+   "design": "vase",
+   "kind": "Decor",
+   "file": "things/vase/vase-01.glb",
+   "picture": "pictures/vase.jpg",
+   "picture_box": [
+    0,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.2,
+   "depth_m": 0.2,
+   "height_m": 0.301,
+   "triangles": 19488,
+   "bytes": 754364,
+   "sha256": "cd9ec972da10eed36cdb1b53b947647b4f0e1e6c1fb74aae5212e53577dd06a2"
+  },
+  {
+   "id": "vase-02",
+   "name": "Blue belly",
+   "design": "vase",
+   "kind": "Decor",
+   "file": "things/vase/vase-02.glb",
+   "picture": "pictures/vase.jpg",
+   "picture_box": [
+    512,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.277,
+   "depth_m": 0.312,
+   "height_m": 0.617,
+   "triangles": 22228,
+   "bytes": 1052496,
+   "sha256": "33d48413ceaf92c329909b7dadcc8c5f564e920d9df4f87cbaed34bec43447fc"
+  },
+  {
+   "id": "vase-03",
+   "name": "Sage tall",
+   "design": "vase",
+   "kind": "Decor",
+   "file": "things/vase/vase-03.glb",
+   "picture": "pictures/vase.jpg",
+   "picture_box": [
+    1024,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.298,
+   "depth_m": 0.319,
+   "height_m": 0.779,
+   "triangles": 22228,
+   "bytes": 1040068,
+   "sha256": "e1a8ebbb53c94e102b7ba55ad8daa3fb1b2cd23118534686fece6c30ce7b4243"
+  },
+  {
+   "id": "vase-04",
+   "name": "Black ring",
+   "design": "vase",
+   "kind": "Decor",
+   "file": "things/vase/vase-04.glb",
+   "picture": "pictures/vase.jpg",
+   "picture_box": [
+    1536,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.205,
+   "depth_m": 0.205,
+   "height_m": 0.271,
+   "triangles": 19488,
+   "bytes": 741708,
+   "sha256": "dc292977adba6c4c7f02e0f66fe6f4404942e4175d346bc96ebbe20a0cd4b4d3"
+  },
+  {
+   "id": "vase-05",
+   "name": "Clay jug",
+   "design": "vase",
+   "kind": "Decor",
+   "file": "things/vase/vase-05.glb",
+   "picture": "pictures/vase.jpg",
+   "picture_box": [
+    2048,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.277,
+   "depth_m": 0.334,
+   "height_m": 0.65,
+   "triangles": 34132,
+   "bytes": 1356364,
+   "sha256": "d5d5141bb5c1ad9cccafa9fc2353c7e867b3b132916cc8f6096c01d037a02029"
+  },
+  {
+   "id": "vase-06",
+   "name": "Honey drop",
+   "design": "vase",
+   "kind": "Decor",
+   "file": "things/vase/vase-06.glb",
+   "picture": "pictures/vase.jpg",
+   "picture_box": [
+    0,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.252,
+   "depth_m": 0.252,
+   "height_m": 0.321,
+   "triangles": 19488,
+   "bytes": 758816,
+   "sha256": "cce00229cda62c6d47454ad91616f485a416a7dcd3b9e3d514fe7239239b0ad9"
+  },
+  {
+   "id": "vase-07",
+   "name": "Plum bowl",
+   "design": "vase",
+   "kind": "Decor",
+   "file": "things/vase/vase-07.glb",
+   "picture": "pictures/vase.jpg",
+   "picture_box": [
+    512,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.268,
+   "depth_m": 0.268,
+   "height_m": 0.171,
+   "triangles": 19488,
+   "bytes": 746672,
+   "sha256": "7c4c48bc2fa4a672415fac461ccbdce8be9068478c72e5f150076c486d51db1f"
+  },
+  {
+   "id": "vase-08",
+   "name": "White column",
+   "design": "vase",
+   "kind": "Decor",
+   "file": "things/vase/vase-08.glb",
+   "picture": "pictures/vase.jpg",
+   "picture_box": [
+    1024,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.293,
+   "depth_m": 0.302,
+   "height_m": 0.762,
+   "triangles": 34132,
+   "bytes": 1352412,
+   "sha256": "f2f22f89a4913e1ceaf1ebbd4cad8469e732120cf88ec866f39cf602f69dd53c"
+  },
+  {
+   "id": "vase-09",
+   "name": "Blue pair of waves",
+   "design": "vase",
+   "kind": "Decor",
+   "file": "things/vase/vase-09.glb",
+   "picture": "pictures/vase.jpg",
+   "picture_box": [
+    1536,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.282,
+   "depth_m": 0.2,
+   "height_m": 0.763,
+   "triangles": 22228,
+   "bytes": 1050684,
+   "sha256": "c2cfc1e9bfb47ea60b38ff1e32cdb700b5cbcf25142c61c7d8823f876d81f558"
+  },
+  {
+   "id": "vase-10",
+   "name": "Clay round",
+   "design": "vase",
+   "kind": "Decor",
+   "file": "things/vase/vase-10.glb",
+   "picture": "pictures/vase.jpg",
+   "picture_box": [
+    2048,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.321,
+   "depth_m": 0.261,
+   "height_m": 0.578,
+   "triangles": 34132,
+   "bytes": 1359364,
+   "sha256": "aacf9247112ddc06a26425dd6e5d06961ccb019b2ff83faba8d707f9bf850b01"
+  },
+  {
+   "id": "book-01",
+   "name": "Moon",
+   "design": "book",
+   "kind": "Everyday",
+   "file": "things/book/book-01.glb",
+   "picture": "pictures/book.jpg",
+   "picture_box": [
+    0,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.15,
+   "depth_m": 0.267,
+   "height_m": 0.032,
+   "triangles": 1870,
+   "bytes": 544304,
+   "sha256": "aa11ad1a54dc3aad423411a13b8d17630eb9465a421866421a874cef6923b76f"
+  },
+  {
+   "id": "book-02",
+   "name": "Rings",
+   "design": "book",
+   "kind": "Everyday",
+   "file": "things/book/book-02.glb",
+   "picture": "pictures/book.jpg",
+   "picture_box": [
+    512,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.15,
+   "depth_m": 0.214,
+   "height_m": 0.026,
+   "triangles": 1840,
+   "bytes": 628704,
+   "sha256": "28fc3cbdf3c5138e0b5fa88fd6f411fffd3382fc6bb3b63d0ec02610e50e1334"
+  },
+  {
+   "id": "book-03",
+   "name": "Clover",
+   "design": "book",
+   "kind": "Everyday",
+   "file": "things/book/book-03.glb",
+   "picture": "pictures/book.jpg",
+   "picture_box": [
+    1024,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.159,
+   "depth_m": 0.225,
+   "height_m": 0.04,
+   "triangles": 2848,
+   "bytes": 584788,
+   "sha256": "5f0f510c716b60d993ef234ab6ce44409dbb73c6cfd8cd07e1f43899ecba7338"
+  },
+  {
+   "id": "book-04",
+   "name": "Waves",
+   "design": "book",
+   "kind": "Everyday",
+   "file": "things/book/book-04.glb",
+   "picture": "pictures/book.jpg",
+   "picture_box": [
+    1536,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.173,
+   "depth_m": 0.299,
+   "height_m": 0.019,
+   "triangles": 1870,
+   "bytes": 701136,
+   "sha256": "11623a07e8908f8bafdef3c5654c373e0a303506bd9851513ebbfe862d77b84d"
+  },
+  {
+   "id": "book-05",
+   "name": "Eye",
+   "design": "book",
+   "kind": "Everyday",
+   "file": "things/book/book-05.glb",
+   "picture": "pictures/book.jpg",
+   "picture_box": [
+    2048,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.144,
+   "depth_m": 0.203,
+   "height_m": 0.05,
+   "triangles": 2848,
+   "bytes": 580496,
+   "sha256": "4cf72dcd03cc9046a323affdfe5070bccaa362c921c1a165c251bfca737b68e0"
+  },
+  {
+   "id": "book-06",
+   "name": "Sunrise",
+   "design": "book",
+   "kind": "Everyday",
+   "file": "things/book/book-06.glb",
+   "picture": "pictures/book.jpg",
+   "picture_box": [
+    0,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.18,
+   "depth_m": 0.257,
+   "height_m": 0.022,
+   "triangles": 1840,
+   "bytes": 596992,
+   "sha256": "c2328a07b38961720f250e7d0f5b0100936ecfe9ef7e752c20c9992ef57f032f"
+  },
+  {
+   "id": "book-07",
+   "name": "Violet",
+   "design": "book",
+   "kind": "Everyday",
+   "file": "things/book/book-07.glb",
+   "picture": "pictures/book.jpg",
+   "picture_box": [
+    512,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.143,
+   "depth_m": 0.256,
+   "height_m": 0.03,
+   "triangles": 1870,
+   "bytes": 542964,
+   "sha256": "718d6c7940d849a0058befe858070f1f171e7dd9acb0ade448981c14113b3061"
+  },
+  {
+   "id": "book-08",
+   "name": "Tiles",
+   "design": "book",
+   "kind": "Everyday",
+   "file": "things/book/book-08.glb",
+   "picture": "pictures/book.jpg",
+   "picture_box": [
+    1024,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.167,
+   "depth_m": 0.235,
+   "height_m": 0.036,
+   "triangles": 2848,
+   "bytes": 824944,
+   "sha256": "bc1ce6a503be90e4ba3d03b352f745731c96c20d0e1ad7c2da331f60fa9fec45"
+  },
+  {
+   "id": "book-09",
+   "name": "Sunflower",
+   "design": "book",
+   "kind": "Everyday",
+   "file": "things/book/book-09.glb",
+   "picture": "pictures/book.jpg",
+   "picture_box": [
+    1536,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.15,
+   "depth_m": 0.214,
+   "height_m": 0.028,
+   "triangles": 1840,
+   "bytes": 618764,
+   "sha256": "ac70153479273d13e8a57a26815254030d04cc5d5459b92e503947269cf56ed1"
+  },
+  {
+   "id": "book-10",
+   "name": "Skyline",
+   "design": "book",
+   "kind": "Everyday",
+   "file": "things/book/book-10.glb",
+   "picture": "pictures/book.jpg",
+   "picture_box": [
+    2048,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.188,
+   "depth_m": 0.32,
+   "height_m": 0.021,
+   "triangles": 1870,
+   "bytes": 538616,
+   "sha256": "4475800f68c9ebb42918f930b0dfedc33324510529a13a9879eda5bfc108d9aa"
+  },
+  {
+   "id": "phone-01",
+   "name": "Graphite",
+   "design": "phone",
+   "kind": "Everyday",
+   "file": "things/phone/phone-01.glb",
+   "picture": "pictures/phone.jpg",
+   "picture_box": [
+    0,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.073,
+   "depth_m": 0.152,
+   "height_m": 0.01,
+   "triangles": 7112,
+   "bytes": 298420,
+   "sha256": "d9c2a517b91a08f39c5e4bf1fafc66699a18838f1c99ddee8b24faa7c0c901f3"
+  },
+  {
+   "id": "phone-02",
+   "name": "Leaf",
+   "design": "phone",
+   "kind": "Everyday",
+   "file": "things/phone/phone-02.glb",
+   "picture": "pictures/phone.jpg",
+   "picture_box": [
+    512,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.073,
+   "depth_m": 0.152,
+   "height_m": 0.01,
+   "triangles": 7112,
+   "bytes": 295544,
+   "sha256": "cf07c46fae3672fddafb8283b5ff56a45f621445d27a6d978be378183ce3041e"
+  },
+  {
+   "id": "phone-03",
+   "name": "Rose",
+   "design": "phone",
+   "kind": "Everyday",
+   "file": "things/phone/phone-03.glb",
+   "picture": "pictures/phone.jpg",
+   "picture_box": [
+    1024,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.073,
+   "depth_m": 0.152,
+   "height_m": 0.01,
+   "triangles": 7112,
+   "bytes": 296128,
+   "sha256": "8677682442e711180807a660688c4e409cf1c360af24b0de49b8123b0182d507"
+  },
+  {
+   "id": "phone-04",
+   "name": "Black",
+   "design": "phone",
+   "kind": "Everyday",
+   "file": "things/phone/phone-04.glb",
+   "picture": "pictures/phone.jpg",
+   "picture_box": [
+    1536,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.073,
+   "depth_m": 0.152,
+   "height_m": 0.01,
+   "triangles": 7432,
+   "bytes": 307884,
+   "sha256": "3c147115101065a60b35a44eb72253e1ecba6f946221b2b7ed7b8854e7f74a11"
+  },
+  {
+   "id": "phone-05",
+   "name": "Copper",
+   "design": "phone",
+   "kind": "Everyday",
+   "file": "things/phone/phone-05.glb",
+   "picture": "pictures/phone.jpg",
+   "picture_box": [
+    2048,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.073,
+   "depth_m": 0.152,
+   "height_m": 0.01,
+   "triangles": 7112,
+   "bytes": 298708,
+   "sha256": "bed7ddadeb26e829e189984fa2a32ad6ef1f1d5975588328275a2b20fae2710a"
+  },
+  {
+   "id": "phone-06",
+   "name": "Lilac",
+   "design": "phone",
+   "kind": "Everyday",
+   "file": "things/phone/phone-06.glb",
+   "picture": "pictures/phone.jpg",
+   "picture_box": [
+    0,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.073,
+   "depth_m": 0.152,
+   "height_m": 0.01,
+   "triangles": 7112,
+   "bytes": 296016,
+   "sha256": "457f4465e4c9e15f01b737bb6d00da0c23ffd6e0f02707ed328aa332f1ec5971"
+  },
+  {
+   "id": "phone-07",
+   "name": "Sand",
+   "design": "phone",
+   "kind": "Everyday",
+   "file": "things/phone/phone-07.glb",
+   "picture": "pictures/phone.jpg",
+   "picture_box": [
+    512,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.073,
+   "depth_m": 0.152,
+   "height_m": 0.01,
+   "triangles": 6792,
+   "bytes": 282752,
+   "sha256": "19b133bdff1d2f04a735548255d535859c5301e3c5cefc58521cf2fa8415220b"
+  },
+  {
+   "id": "phone-08",
+   "name": "Teal",
+   "design": "phone",
+   "kind": "Everyday",
+   "file": "things/phone/phone-08.glb",
+   "picture": "pictures/phone.jpg",
+   "picture_box": [
+    1024,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.073,
+   "depth_m": 0.152,
+   "height_m": 0.01,
+   "triangles": 7432,
+   "bytes": 309012,
+   "sha256": "2d7436fe6fbd95251672f70027e106bbb590ac2bcfa1fab208d8252062547f34"
+  },
+  {
+   "id": "phone-09",
+   "name": "Red",
+   "design": "phone",
+   "kind": "Everyday",
+   "file": "things/phone/phone-09.glb",
+   "picture": "pictures/phone.jpg",
+   "picture_box": [
+    1536,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.073,
+   "depth_m": 0.152,
+   "height_m": 0.01,
+   "triangles": 6792,
+   "bytes": 284732,
+   "sha256": "a780f37b3973d3478e35233c43a3908a6373d833235a84bd1f025d8304de677a"
+  },
+  {
+   "id": "phone-10",
+   "name": "Silver",
+   "design": "phone",
+   "kind": "Everyday",
+   "file": "things/phone/phone-10.glb",
+   "picture": "pictures/phone.jpg",
+   "picture_box": [
+    2048,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.073,
+   "depth_m": 0.152,
+   "height_m": 0.01,
+   "triangles": 7432,
+   "bytes": 307464,
+   "sha256": "bf45860c0f16f307cf2f2597a32421616084fb42b04364b4e1c12c988891a28b"
+  },
+  {
+   "id": "cake-01",
+   "name": "Cherry cream",
+   "design": "cake",
+   "kind": "Food",
+   "file": "things/cake/cake-01.glb",
+   "picture": "pictures/cake.jpg",
+   "picture_box": [
+    0,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.292,
+   "depth_m": 0.292,
+   "height_m": 0.258,
+   "triangles": 47848,
+   "bytes": 1543800,
+   "sha256": "8321320cbe1e3e5f085ce5e86c97259f51affd1ee8b410bef4463066261ee471"
+  },
+  {
+   "id": "cake-02",
+   "name": "Chocolate drip",
+   "design": "cake",
+   "kind": "Food",
+   "file": "things/cake/cake-02.glb",
+   "picture": "pictures/cake.jpg",
+   "picture_box": [
+    512,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.277,
+   "depth_m": 0.277,
+   "height_m": 0.132,
+   "triangles": 51616,
+   "bytes": 1889668,
+   "sha256": "e9010394870a027d2d34abdf31cf20b7beabf7d848dc6daf1367baafb8e04310"
+  },
+  {
+   "id": "cake-03",
+   "name": "Birthday rose",
+   "design": "cake",
+   "kind": "Food",
+   "file": "things/cake/cake-03.glb",
+   "picture": "pictures/cake.jpg",
+   "picture_box": [
+    1024,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.292,
+   "depth_m": 0.292,
+   "height_m": 0.282,
+   "triangles": 28388,
+   "bytes": 1140104,
+   "sha256": "eca4f652387d181918867c6d7c6c48a47e19f217d6cfce5ee629eed1f95943c9"
+  },
+  {
+   "id": "cake-04",
+   "name": "Lemon",
+   "design": "cake",
+   "kind": "Food",
+   "file": "things/cake/cake-04.glb",
+   "picture": "pictures/cake.jpg",
+   "picture_box": [
+    1536,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.277,
+   "depth_m": 0.277,
+   "height_m": 0.144,
+   "triangles": 46510,
+   "bytes": 1933064,
+   "sha256": "0aeca7fdfea888689a8684de73990add37c02a206c60910a8d93eb2b2feef947"
+  },
+  {
+   "id": "cake-05",
+   "name": "Blueberry",
+   "design": "cake",
+   "kind": "Food",
+   "file": "things/cake/cake-05.glb",
+   "picture": "pictures/cake.jpg",
+   "picture_box": [
+    2048,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.292,
+   "depth_m": 0.292,
+   "height_m": 0.232,
+   "triangles": 45998,
+   "bytes": 1770420,
+   "sha256": "106c75692b667acaee4dd6e9a13f3bd646b6d2acded9b5112b6df53768185a20"
+  },
+  {
+   "id": "cake-06",
+   "name": "Red velvet",
+   "design": "cake",
+   "kind": "Food",
+   "file": "things/cake/cake-06.glb",
+   "picture": "pictures/cake.jpg",
+   "picture_box": [
+    0,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.292,
+   "depth_m": 0.292,
+   "height_m": 0.206,
+   "triangles": 40910,
+   "bytes": 1728560,
+   "sha256": "bab5db14cec8c8e03af2ce232e40f3fc6a20ea7671c8082e479db06c6342e6d7"
+  },
+  {
+   "id": "cake-07",
+   "name": "Two tiers",
+   "design": "cake",
+   "kind": "Food",
+   "file": "things/cake/cake-07.glb",
+   "picture": "pictures/cake.jpg",
+   "picture_box": [
+    512,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.292,
+   "depth_m": 0.292,
+   "height_m": 0.303,
+   "triangles": 78472,
+   "bytes": 2502916,
+   "sha256": "bd9c505de3acc603efa8d2e5b0a4a0fe2ce765fd35cbed65424e4b20f687e869"
+  },
+  {
+   "id": "cake-08",
+   "name": "Matcha",
+   "design": "cake",
+   "kind": "Food",
+   "file": "things/cake/cake-08.glb",
+   "picture": "pictures/cake.jpg",
+   "picture_box": [
+    1024,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.277,
+   "depth_m": 0.277,
+   "height_m": 0.13,
+   "triangles": 40622,
+   "bytes": 1598336,
+   "sha256": "6cc13a4631ca2ee5bdbea00c9680e843e4483cd40deb0b4b805503fb94d55e7f"
+  },
+  {
+   "id": "cake-09",
+   "name": "Mint and chocolate",
+   "design": "cake",
+   "kind": "Food",
+   "file": "things/cake/cake-09.glb",
+   "picture": "pictures/cake.jpg",
+   "picture_box": [
+    1536,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.292,
+   "depth_m": 0.292,
+   "height_m": 0.284,
+   "triangles": 36458,
+   "bytes": 1346280,
+   "sha256": "dd11d121848ea676a18265ac90a943caac6b794f7d9d37c78cd43f7ec186e916"
+  },
+  {
+   "id": "cake-10",
+   "name": "Naked cake",
+   "design": "cake",
+   "kind": "Food",
+   "file": "things/cake/cake-10.glb",
+   "picture": "pictures/cake.jpg",
+   "picture_box": [
+    2048,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.292,
+   "depth_m": 0.292,
+   "height_m": 0.226,
+   "triangles": 105456,
+   "bytes": 3822264,
+   "sha256": "40c1398219cdcce0ccf10f71688c24f4e34f7f0bfd916ece6401f6dd914ba8ba"
+  },
+  {
+   "id": "guitar-01",
+   "name": "Honey oak",
+   "design": "guitar",
+   "kind": "Music",
+   "file": "things/guitar/guitar-01.glb",
+   "picture": "pictures/guitar.jpg",
+   "picture_box": [
+    0,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.389,
+   "depth_m": 0.36,
+   "height_m": 1.125,
+   "triangles": 23116,
+   "bytes": 3227980,
+   "sha256": "4dab00578aa06d900a35f93875a851be07e91cb6bf1f6ef75f83c3e48ee33818"
+  },
+  {
+   "id": "guitar-02",
+   "name": "Walnut",
+   "design": "guitar",
+   "kind": "Music",
+   "file": "things/guitar/guitar-02.glb",
+   "picture": "pictures/guitar.jpg",
+   "picture_box": [
+    512,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.389,
+   "depth_m": 0.36,
+   "height_m": 1.125,
+   "triangles": 23116,
+   "bytes": 2604756,
+   "sha256": "025b487b26c59464a63a40851ac8c6de4ba125b3fd21e9a165363278e25499ce"
+  },
+  {
+   "id": "guitar-03",
+   "name": "Sunburst",
+   "design": "guitar",
+   "kind": "Music",
+   "file": "things/guitar/guitar-03.glb",
+   "picture": "pictures/guitar.jpg",
+   "picture_box": [
+    1024,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.389,
+   "depth_m": 0.36,
+   "height_m": 1.125,
+   "triangles": 23116,
+   "bytes": 2722588,
+   "sha256": "95448f6629cc43bdca89db1051687965910a245224adf39270ebc4bbd16e2b13"
+  },
+  {
+   "id": "guitar-04",
+   "name": "Night",
+   "design": "guitar",
+   "kind": "Music",
+   "file": "things/guitar/guitar-04.glb",
+   "picture": "pictures/guitar.jpg",
+   "picture_box": [
+    1536,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.389,
+   "depth_m": 0.36,
+   "height_m": 1.125,
+   "triangles": 23116,
+   "bytes": 1733936,
+   "sha256": "468380db8b20905d2ddb36ca18f566ad7d1336dde47e2d9996d0832d4c4cf219"
+  },
+  {
+   "id": "guitar-05",
+   "name": "Cherry",
+   "design": "guitar",
+   "kind": "Music",
+   "file": "things/guitar/guitar-05.glb",
+   "picture": "pictures/guitar.jpg",
+   "picture_box": [
+    2048,
+    0,
+    512,
+    512
+   ],
+   "width_m": 0.366,
+   "depth_m": 0.36,
+   "height_m": 1.076,
+   "triangles": 23116,
+   "bytes": 2093644,
+   "sha256": "526dd83b7f97315c7bb73eb88d0aeb436eb6b1866b4565361181494adf635bdd"
+  },
+  {
+   "id": "guitar-06",
+   "name": "Sea blue",
+   "design": "guitar",
+   "kind": "Music",
+   "file": "things/guitar/guitar-06.glb",
+   "picture": "pictures/guitar.jpg",
+   "picture_box": [
+    0,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.389,
+   "depth_m": 0.36,
+   "height_m": 1.125,
+   "triangles": 23116,
+   "bytes": 2723668,
+   "sha256": "7d40653ee7580914088cb85bf887eeecf179645a23c47204a5d6f1e352b85774"
+  },
+  {
+   "id": "guitar-07",
+   "name": "Small ash",
+   "design": "guitar",
+   "kind": "Music",
+   "file": "things/guitar/guitar-07.glb",
+   "picture": "pictures/guitar.jpg",
+   "picture_box": [
+    512,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.335,
+   "depth_m": 0.36,
+   "height_m": 1.012,
+   "triangles": 23116,
+   "bytes": 3346976,
+   "sha256": "44b8abaf11654f43a36c158e94ef8ffaaed3769cf19c1f256eaa1a4afd046554"
+  },
+  {
+   "id": "guitar-08",
+   "name": "Forest",
+   "design": "guitar",
+   "kind": "Music",
+   "file": "things/guitar/guitar-08.glb",
+   "picture": "pictures/guitar.jpg",
+   "picture_box": [
+    1024,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.366,
+   "depth_m": 0.36,
+   "height_m": 1.076,
+   "triangles": 23116,
+   "bytes": 2606616,
+   "sha256": "fdd20bb1310d442a02fa9ca8f9c19d54b6c38314f8a3c61640e477f8ca97b019"
+  },
+  {
+   "id": "guitar-09",
+   "name": "Red",
+   "design": "guitar",
+   "kind": "Music",
+   "file": "things/guitar/guitar-09.glb",
+   "picture": "pictures/guitar.jpg",
+   "picture_box": [
+    1536,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.389,
+   "depth_m": 0.36,
+   "height_m": 1.125,
+   "triangles": 23116,
+   "bytes": 1735036,
+   "sha256": "6d252604abb0e2b4b9c98091dfa550859335fdecf9f50fafa8450b56319a7b1f"
+  },
+  {
+   "id": "guitar-10",
+   "name": "Dark burst",
+   "design": "guitar",
+   "kind": "Music",
+   "file": "things/guitar/guitar-10.glb",
+   "picture": "pictures/guitar.jpg",
+   "picture_box": [
+    2048,
+    512,
+    512,
+    512
+   ],
+   "width_m": 0.409,
+   "depth_m": 0.36,
+   "height_m": 1.165,
+   "triangles": 23116,
+   "bytes": 2356500,
+   "sha256": "c3420f631787b5b1f3433d04457bd7ed1736f805e27c61ca9d82ae8a50a2964b"
+  }
+ ]
+}
