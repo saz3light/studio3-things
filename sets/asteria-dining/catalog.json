@@ -1,0 +1,694 @@
+{
+ "name": "Asteria \u2022 First-class dining room",
+ "version": 1,
+ "license": "CC-BY-4.0",
+ "credit": "3D things by Studio3 (saz3.com)",
+ "units": "meters",
+ "up": "Y",
+ "front": "+Z",
+ "count": 30,
+ "things": [
+  {
+   "id": "banquet-table",
+   "name": "Pedestal table",
+   "design": "banquet-table",
+   "kind": "Furniture",
+   "file": "banquet-table.glb",
+   "picture": "banquet-table.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.772,
+   "depth_m": 1.772,
+   "height_m": 0.77692,
+   "triangles": 11130,
+   "bytes": 451964,
+   "sha256": "b9d0a5a53b3c764cf68aa2b713d3378bfe984bf5f5ca8f5251513d9ee5947efa"
+  },
+  {
+   "id": "damask-cloth",
+   "name": "Damask tablecloth",
+   "design": "damask-cloth",
+   "kind": "Textile",
+   "file": "damask-cloth.glb",
+   "picture": "damask-cloth.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 2.13986,
+   "depth_m": 2.13273,
+   "height_m": 0.589,
+   "triangles": 16904,
+   "bytes": 506796,
+   "sha256": "bb36adccecb6187fdc8ee628e95891b641594c849afdbe61c2123996d49ea88f"
+  },
+  {
+   "id": "saloon-chair",
+   "name": "Dining chair",
+   "design": "saloon-chair",
+   "kind": "Furniture",
+   "file": "saloon-chair.glb",
+   "picture": "saloon-chair.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.50066,
+   "depth_m": 0.5817,
+   "height_m": 1.09169,
+   "triangles": 11652,
+   "bytes": 603848,
+   "sha256": "e18f47f5951fc6be55154df6e25cd7ffea50571ecae872912f1b593320181fdc"
+  },
+  {
+   "id": "shade-lamp",
+   "name": "Silk table lamp",
+   "design": "shade-lamp",
+   "kind": "Lighting",
+   "file": "shade-lamp.glb",
+   "picture": "shade-lamp.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.3088,
+   "depth_m": 0.3088,
+   "height_m": 0.501,
+   "triangles": 7533,
+   "bytes": 377552,
+   "sha256": "dd3b2449d7a80524cc9e96e242d864db9af55335ac9dd3fdbe00d8eef34b069a"
+  },
+  {
+   "id": "rose-bowl",
+   "name": "Garden roses",
+   "design": "rose-bowl",
+   "kind": "Decor",
+   "file": "rose-bowl.glb",
+   "picture": "rose-bowl.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.4348,
+   "depth_m": 0.43001,
+   "height_m": 0.32069,
+   "triangles": 9912,
+   "bytes": 348144,
+   "sha256": "447d3b593df9db0052738e6b9201af8a9b567c7f29791bc1f4b69dba42d6ff9f"
+  },
+  {
+   "id": "china-plate",
+   "name": "Dinner plate",
+   "design": "china-plate",
+   "kind": "Tableware",
+   "file": "china-plate.glb",
+   "picture": "china-plate.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.302,
+   "depth_m": 0.302,
+   "height_m": 0.03161,
+   "triangles": 4593,
+   "bytes": 278244,
+   "sha256": "c133ad28e66be3da3a1c845f240a840ad968318e249ace48ff9a7733a2c3b92e"
+  },
+  {
+   "id": "bread-plate",
+   "name": "Bread plate",
+   "design": "bread-plate",
+   "kind": "Tableware",
+   "file": "bread-plate.glb",
+   "picture": "bread-plate.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.17818,
+   "depth_m": 0.17818,
+   "height_m": 0.01865,
+   "triangles": 4594,
+   "bytes": 278292,
+   "sha256": "82297f219444d78ea2bfdf93c14690575bba9f799abe8d7eb8f37f695d634dec"
+  },
+  {
+   "id": "fan-napkin",
+   "name": "Fan napkin",
+   "design": "fan-napkin",
+   "kind": "Textile",
+   "file": "fan-napkin.glb",
+   "picture": "fan-napkin.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.36072,
+   "depth_m": 0.10184,
+   "height_m": 0.2267,
+   "triangles": 3340,
+   "bytes": 182084,
+   "sha256": "42e2afc067036ba2d4bd1ed9a412dfe6fa3e029da980d4d8b5c80bedfeaa6e2a"
+  },
+  {
+   "id": "silver-fork",
+   "name": "Dinner fork",
+   "design": "silver-fork",
+   "kind": "Tableware",
+   "file": "silver-fork.glb",
+   "picture": "silver-fork.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.04228,
+   "depth_m": 0.23653,
+   "height_m": 0.01417,
+   "triangles": 1988,
+   "bytes": 145068,
+   "sha256": "c4e52e51f4fe3be62225fa78d8d5996a88db81e36cbfca93f31aaa50475363d3"
+  },
+  {
+   "id": "fish-knife",
+   "name": "Fish knife",
+   "design": "fish-knife",
+   "kind": "Tableware",
+   "file": "fish-knife.glb",
+   "picture": "fish-knife.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.04162,
+   "depth_m": 0.2627,
+   "height_m": 0.01386,
+   "triangles": 568,
+   "bytes": 101688,
+   "sha256": "9e72ba601bad0a7cd96e39fa7a068fd9f7ea5254b98690fcff9f68cb5a771149"
+  },
+  {
+   "id": "soup-spoon",
+   "name": "Soup spoon",
+   "design": "soup-spoon",
+   "kind": "Tableware",
+   "file": "soup-spoon.glb",
+   "picture": "soup-spoon.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.05559,
+   "depth_m": 0.23646,
+   "height_m": 0.01545,
+   "triangles": 1680,
+   "bytes": 130288,
+   "sha256": "25f4d4e2b89ea2b0fcc5e398e6b8949f25c3bcb8dabd5d0400593d8dff34c46c"
+  },
+  {
+   "id": "water-goblet",
+   "name": "Water goblet",
+   "design": "water-goblet",
+   "kind": "Tableware",
+   "file": "water-goblet.glb",
+   "picture": "water-goblet.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.08662,
+   "depth_m": 0.08662,
+   "height_m": 0.172,
+   "triangles": 1938,
+   "bytes": 52952,
+   "sha256": "e091699ac4412f27a14a123df1a95c80b745020f0b57aed8ec4dbe38b2412e5e"
+  },
+  {
+   "id": "claret",
+   "name": "Claret glass",
+   "design": "claret",
+   "kind": "Tableware",
+   "file": "claret.glb",
+   "picture": "claret.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.086,
+   "depth_m": 0.086,
+   "height_m": 0.209,
+   "triangles": 2179,
+   "bytes": 58152,
+   "sha256": "85ae3b336c30ce6830a946d57883ff54667e9c957d90eacabd9e48ea9ec35d67"
+  },
+  {
+   "id": "dinner-card",
+   "name": "Dinner menu",
+   "design": "dinner-card",
+   "kind": "Decor",
+   "file": "dinner-card.glb",
+   "picture": "dinner-card.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.145,
+   "depth_m": 0.10257,
+   "height_m": 0.20928,
+   "triangles": 378,
+   "bytes": 324924,
+   "sha256": "ce3f45d72a63148f4c1026e4b3bf16a684e25a98acf4599bea89b77f12a6e5fe"
+  },
+  {
+   "id": "cruet-stand",
+   "name": "Salt and pepper",
+   "design": "cruet-stand",
+   "kind": "Tableware",
+   "file": "cruet-stand.glb",
+   "picture": "cruet-stand.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.18655,
+   "depth_m": 0.09859,
+   "height_m": 0.1594,
+   "triangles": 3218,
+   "bytes": 175288,
+   "sha256": "d8c78e5160c993ac72d7d338cdc39c5e23e60f3217f8915d2bab41dbf2f1681e"
+  },
+  {
+   "id": "salmon",
+   "name": "Salmon entr\u00e9e",
+   "design": "salmon",
+   "kind": "Food",
+   "file": "salmon.glb",
+   "picture": "salmon.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.136,
+   "depth_m": 0.13334,
+   "height_m": 0.0456,
+   "triangles": 6690,
+   "bytes": 267552,
+   "sha256": "ce6d1e97bcad39391ac37129d6e38e6e133212a47383880359ac4c95ae4d1b43"
+  },
+  {
+   "id": "berry-tart",
+   "name": "Berry tart",
+   "design": "berry-tart",
+   "kind": "Food",
+   "file": "berry-tart.glb",
+   "picture": "berry-tart.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.11126,
+   "depth_m": 0.11126,
+   "height_m": 0.04852,
+   "triangles": 9933,
+   "bytes": 511904,
+   "sha256": "99c2e8a17eae69e05701ab8eafe3c93024d2220b212c8dec750282ea45e4310b"
+  },
+  {
+   "id": "rolls",
+   "name": "Bread basket",
+   "design": "rolls",
+   "kind": "Food",
+   "file": "rolls.glb",
+   "picture": "rolls.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.338,
+   "depth_m": 0.24921,
+   "height_m": 0.17127,
+   "triangles": 24123,
+   "bytes": 779968,
+   "sha256": "a26c25eb72ec7558c5ccb0c63e62ad4834af4be9c5d8e29d9ecfc772e77d6a3c"
+  },
+  {
+   "id": "carafe",
+   "name": "Water carafe",
+   "design": "carafe",
+   "kind": "Tableware",
+   "file": "carafe.glb",
+   "picture": "carafe.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.18297,
+   "depth_m": 0.18293,
+   "height_m": 0.267,
+   "triangles": 6642,
+   "bytes": 170496,
+   "sha256": "8e6a12bbb75b290db9f3cb16eda02c95d3b5659d64651e995f0f74054c280604"
+  },
+  {
+   "id": "coffee-pot",
+   "name": "Coffee pot",
+   "design": "coffee-pot",
+   "kind": "Tableware",
+   "file": "coffee-pot.glb",
+   "picture": "coffee-pot.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.32536,
+   "depth_m": 0.174,
+   "height_m": 0.245,
+   "triangles": 4295,
+   "bytes": 111756,
+   "sha256": "46f0c51b1eee37e0c5204ddc18b4633cfe2680bb9438d68caca0d6f03132dac7"
+  },
+  {
+   "id": "cloche",
+   "name": "Silver cloche",
+   "design": "cloche",
+   "kind": "Tableware",
+   "file": "cloche.glb",
+   "picture": "cloche.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.3332,
+   "depth_m": 0.3332,
+   "height_m": 0.199,
+   "triangles": 5030,
+   "bytes": 209236,
+   "sha256": "aa7698d841f15d4265570515cf673a6a75025a70c205c629956eadc37412d11d"
+  },
+  {
+   "id": "oval-tray",
+   "name": "Serving tray",
+   "design": "oval-tray",
+   "kind": "Tableware",
+   "file": "oval-tray.glb",
+   "picture": "oval-tray.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.54831,
+   "depth_m": 0.3593,
+   "height_m": 0.05176,
+   "triangles": 2273,
+   "bytes": 145776,
+   "sha256": "f2eb146012a170e932eb416db45b8229a127b10c820b549593ef9eeae607606a"
+  },
+  {
+   "id": "service-cart",
+   "name": "Service trolley",
+   "design": "service-cart",
+   "kind": "Furniture",
+   "file": "service-cart.glb",
+   "picture": "service-cart.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.12773,
+   "depth_m": 0.588,
+   "height_m": 1.00893,
+   "triangles": 6868,
+   "bytes": 465228,
+   "sha256": "ea6befea1a99e40610400c1cc984f8ba673e5fde31db06a69705962abb9862c6"
+  },
+  {
+   "id": "bottle-cooler",
+   "name": "Ice bucket",
+   "design": "bottle-cooler",
+   "kind": "Tableware",
+   "file": "bottle-cooler.glb",
+   "picture": "bottle-cooler.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.32175,
+   "depth_m": 0.294,
+   "height_m": 0.426,
+   "triangles": 7979,
+   "bytes": 516460,
+   "sha256": "7df443c8d8727825d3081ab45754408590f8145a79143ab6e16a54217c952717"
+  },
+  {
+   "id": "buffet",
+   "name": "Marble sideboard",
+   "design": "buffet",
+   "kind": "Furniture",
+   "file": "buffet.glb",
+   "picture": "buffet.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 2.397,
+   "depth_m": 0.69937,
+   "height_m": 1.148,
+   "triangles": 20912,
+   "bytes": 1447432,
+   "sha256": "78992332e92f3947c253e795e48e16a5e7520977714bafcbed153ae019a3ecdf"
+  },
+  {
+   "id": "ocean-window",
+   "name": "Arched window",
+   "design": "ocean-window",
+   "kind": "Architecture",
+   "file": "ocean-window.glb",
+   "picture": "ocean-window.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 2.831,
+   "depth_m": 0.337,
+   "height_m": 2.93398,
+   "triangles": 9173,
+   "bytes": 643152,
+   "sha256": "2c3535651cbcf1f739176a06f010331aff8cc3626eb809e85d2ffc38f769980b"
+  },
+  {
+   "id": "portiere",
+   "name": "Velvet curtains",
+   "design": "portiere",
+   "kind": "Textile",
+   "file": "portiere.glb",
+   "picture": "portiere.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 3.518,
+   "depth_m": 0.38943,
+   "height_m": 3.659,
+   "triangles": 17702,
+   "bytes": 610012,
+   "sha256": "15a9e6bb39613195d157c80f421d40aac153f6c224af4d61d7cef71b8451cdaf"
+  },
+  {
+   "id": "lotus-pendant",
+   "name": "Lotus chandelier",
+   "design": "lotus-pendant",
+   "kind": "Lighting",
+   "file": "lotus-pendant.glb",
+   "picture": "lotus-pendant.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.366,
+   "depth_m": 1.30806,
+   "height_m": 1.225,
+   "triangles": 15038,
+   "bytes": 478800,
+   "sha256": "ff43b8d91b913e10d36e8c0bce8aea2076fa553868f5e48942f88ff3390fa3a8"
+  },
+  {
+   "id": "gilt-pillar",
+   "name": "Gilded pillar",
+   "design": "gilt-pillar",
+   "kind": "Architecture",
+   "file": "gilt-pillar.glb",
+   "picture": "gilt-pillar.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.824,
+   "depth_m": 0.824,
+   "height_m": 4.408,
+   "triangles": 12912,
+   "bytes": 868336,
+   "sha256": "3fb08c66240cf9979880476f9dcaea96e941ac49f907f5f284cb800b5ade0ca8"
+  },
+  {
+   "id": "petal-lamp",
+   "name": "Wall lamp",
+   "design": "petal-lamp",
+   "kind": "Lighting",
+   "file": "petal-lamp.glb",
+   "picture": "petal-lamp.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.31,
+   "depth_m": 0.503,
+   "height_m": 0.622,
+   "triangles": 3224,
+   "bytes": 176616,
+   "sha256": "70e4f73fb6fd24dccbcee7bd922c8eb74fd6a7d43141344687926467099e83b5"
+  }
+ ],
+ "stages": [
+  {
+   "id": "dining-room",
+   "name": "First-class dining room",
+   "design": "dining-room",
+   "kind": "Stage",
+   "file": "dining-room.glb",
+   "picture": "dusk.jpg",
+   "picture_box": [
+    0,
+    0,
+    1520,
+    1131
+   ],
+   "width_m": 12.574,
+   "depth_m": 16.6,
+   "height_m": 4.6575,
+   "triangles": 3225934,
+   "bytes": 19339376,
+   "sha256": "7f0e59bd74d5e2833215cb40c76aa7b591024a7c1a1c29664c193cbd0d614cf3"
+  },
+  {
+   "id": "dining-shell",
+   "name": "Empty dining room",
+   "design": "dining-shell",
+   "kind": "Stage",
+   "file": "dining-shell.glb",
+   "picture": "empty.jpg",
+   "picture_box": [
+    0,
+    0,
+    1260,
+    832
+   ],
+   "width_m": 12.574,
+   "depth_m": 16.6,
+   "height_m": 4.6575,
+   "triangles": 741630,
+   "bytes": 12368180,
+   "sha256": "ec8a7f24e569ee6524fcae794ef26bdecc9b0771b82aa483ffa584056e8f6cf2"
+  },
+  {
+   "id": "table-for-six",
+   "name": "Table set for six",
+   "design": "table-for-six",
+   "kind": "Stage",
+   "file": "table-for-six.glb",
+   "picture": "six.jpg",
+   "picture_box": [
+    0,
+    0,
+    1260,
+    857
+   ],
+   "width_m": 2.84473,
+   "depth_m": 3.08013,
+   "height_m": 1.2812,
+   "triangles": 288654,
+   "bytes": 4405108,
+   "sha256": "3404dfd0748bbb174c3ac71baa7492fa9ba0d28aff4ba79cb75d1165a134854f"
+  },
+  {
+   "id": "loaded-cart",
+   "name": "Loaded service trolley",
+   "design": "loaded-cart",
+   "kind": "Stage",
+   "file": "loaded-cart.glb",
+   "picture": "trolley.jpg",
+   "picture_box": [
+    0,
+    0,
+    1260,
+    857
+   ],
+   "width_m": 1.12773,
+   "depth_m": 0.588,
+   "height_m": 1.283,
+   "triangles": 57210,
+   "bytes": 2146224,
+   "sha256": "f228184571192d5f01383f8038e0e69c4e1b3246176d0da76abe2fc8463ffd05"
+  }
+ ]
+}
