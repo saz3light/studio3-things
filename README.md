@@ -1,6 +1,12 @@
 # Studio3 Things
 
-**150 free 3D things and three ocean liner sets for films, games, apps and pictures.**
+**180 free 3D things and four ocean liner sets for films, games, apps and pictures.**
+
+## Asteria • First-class dining room
+
+[![Dinner aboard the Asteria](sets/asteria-dining/dusk.jpg)](sets/asteria-dining/)
+
+[Browse 30 dining pieces](sets/asteria-dining/) · [Room for 48](sets/asteria-dining/dining-room.glb) · [Empty room](sets/asteria-dining/dining-shell.glb) · [Table for six](sets/asteria-dining/table-for-six.glb) · [Loaded trolley](sets/asteria-dining/loaded-cart.glb)
 
 ## Asteria • Grand staircase
 
@@ -36,7 +42,7 @@ In a film it can be in the credits, in an app on the About page, in a video in t
 
 - **One thing:** click its name below, then the download button.
 - **Everything:** green **Code** button, **Download ZIP**.
-- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum. The stage files for the staircase, lounge and deck are listed separately under `stages`.
+- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum. The stage files for the dining room, staircase, lounge and deck are listed separately under `stages`.
 
 ## Good to know
 
