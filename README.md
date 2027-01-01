@@ -1,6 +1,12 @@
 # Studio3 Things
 
-**215 free 3D things and five ocean liner sets for films, games, apps and pictures.**
+**250 free 3D things and six ocean liner sets for films, games, apps and pictures.**
+
+## Asteria • Ship’s bridge
+
+[![The wheelhouse aboard the Asteria](sets/asteria-bridge/bridge.jpg)](sets/asteria-bridge/)
+
+[Browse 35 bridge pieces](sets/asteria-bridge/) · [Furnished bridge](sets/asteria-bridge/ships-bridge.glb) · [Empty wheelhouse](sets/asteria-bridge/bridge-shell.glb) · [Helm](sets/asteria-bridge/helm-station.glb) · [Plotting station](sets/asteria-bridge/plotting-station.glb) · [Signal locker](sets/asteria-bridge/signal-station.glb)
 
 ## Asteria • First-class cabin
 
@@ -48,7 +54,7 @@ In a film it can be in the credits, in an app on the About page, in a video in t
 
 - **One thing:** click its name below, then the download button.
 - **Everything:** green **Code** button, **Download ZIP**.
-- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum. The stage files for the cabin, dining room, staircase, lounge and deck are listed separately under `stages`.
+- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum. The stage files for the bridge, cabin, dining room, staircase, lounge and deck are listed separately under `stages`.
 
 ## Good to know
 
