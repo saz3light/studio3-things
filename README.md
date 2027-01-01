@@ -1,8 +1,14 @@
 # Studio3 Things
 
-**130 free 3D things and two ocean liner sets for films, games, apps and pictures.**
+**150 free 3D things and three ocean liner sets for films, games, apps and pictures.**
 
-## New on deck
+## Asteria • Grand staircase
+
+[![Looking up the main flight under the leaded glass dome](sets/asteria-stairs/hall.jpg)](sets/asteria-stairs/)
+
+[Browse 20 staircase pieces](sets/asteria-stairs/) · [Furnished hall](sets/asteria-stairs/grand-staircase.glb) · [Unfurnished hall](sets/asteria-stairs/stair-hall.glb)
+
+## Asteria • Foredeck
 
 [![The Asteria foredeck looking aft toward the bridge](sets/asteria-deck/deck.jpg)](sets/asteria-deck/)
 
@@ -30,7 +36,7 @@ In a film it can be in the credits, in an app on the About page, in a video in t
 
 - **One thing:** click its name below, then the download button.
 - **Everything:** green **Code** button, **Download ZIP**.
-- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum. The stage files for the lounge and deck are listed separately under `stages`.
+- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum. The stage files for the staircase, lounge and deck are listed separately under `stages`.
 
 ## Good to know
 

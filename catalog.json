@@ -6,7 +6,7 @@
  "units": "meters",
  "up": "Y",
  "front": "+Z",
- "count": 130,
+ "count": 150,
  "things": [
   {
    "id": "armchair-01",
@@ -2607,6 +2607,406 @@
    "triangles": 7737,
    "bytes": 587368,
    "sha256": "42c79ab553e01f9d488acabfe601b78c146167d8b9982e6bd350a1b686a8b1af"
+  },
+  {
+   "id": "grand-flight",
+   "name": "Grand stair flight",
+   "design": "grand-flight",
+   "kind": "Architecture",
+   "file": "sets/asteria-stairs/grand-flight.glb",
+   "picture": "sets/asteria-stairs/grand-flight.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 4.79386,
+   "depth_m": 3.92761,
+   "height_m": 2.1736,
+   "triangles": 16848,
+   "bytes": 1871492,
+   "sha256": "8d1ae9b481232010e4ad307ab313938d8724447c5cc6c564b581e1e932df90d9"
+  },
+  {
+   "id": "return-flight",
+   "name": "Side stair flight",
+   "design": "return-flight",
+   "kind": "Architecture",
+   "file": "sets/asteria-stairs/return-flight.glb",
+   "picture": "sets/asteria-stairs/return-flight.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 2.513,
+   "depth_m": 2.96761,
+   "height_m": 1.6336,
+   "triangles": 12636,
+   "bytes": 1615740,
+   "sha256": "1ad0dbd26da08bd6014b87fd64b34ea767bf2ef9ddcb44fe78303aff813d3e43"
+  },
+  {
+   "id": "stair-scroll",
+   "name": "Stair ironwork",
+   "design": "stair-scroll",
+   "kind": "Architecture",
+   "file": "sets/asteria-stairs/stair-scroll.glb",
+   "picture": "sets/asteria-stairs/stair-scroll.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 1.00461,
+   "depth_m": 0.117,
+   "height_m": 1.46108,
+   "triangles": 7172,
+   "bytes": 535636,
+   "sha256": "8d4cb8a41813f26a789bdb942231268f870fb66f61b85b61110aa72d8be93fcc"
+  },
+  {
+   "id": "gallery-rail",
+   "name": "Gallery railing",
+   "design": "gallery-rail",
+   "kind": "Architecture",
+   "file": "sets/asteria-stairs/gallery-rail.glb",
+   "picture": "sets/asteria-stairs/gallery-rail.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 1.00461,
+   "depth_m": 0.117,
+   "height_m": 0.9265,
+   "triangles": 7172,
+   "bytes": 537272,
+   "sha256": "add25f894ad84cc348ddcdded413406dbdae266024fa863aa00ae3bfe4461389"
+  },
+  {
+   "id": "finial-post",
+   "name": "Finial post",
+   "design": "finial-post",
+   "kind": "Architecture",
+   "file": "sets/asteria-stairs/finial-post.glb",
+   "picture": "sets/asteria-stairs/finial-post.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 0.316,
+   "depth_m": 0.316,
+   "height_m": 1.225,
+   "triangles": 2508,
+   "bytes": 466888,
+   "sha256": "7a4ce1fae8684d6dadf9ea4dfa1c6eae6b4afd4bb8711dd6a8b9e9437686f6a2"
+  },
+  {
+   "id": "globe-newel",
+   "name": "Newel lamp",
+   "design": "globe-newel",
+   "kind": "Lighting",
+   "file": "sets/asteria-stairs/globe-newel.glb",
+   "picture": "sets/asteria-stairs/globe-newel.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 0.416,
+   "depth_m": 0.416,
+   "height_m": 1.945,
+   "triangles": 8366,
+   "bytes": 617444,
+   "sha256": "9df2265da4974c00fd2edba5bec35831fb680c745169b1e86dc910c0133fd88d"
+  },
+  {
+   "id": "laurel-clock",
+   "name": "Laurel clock",
+   "design": "laurel-clock",
+   "kind": "Decor",
+   "file": "sets/asteria-stairs/laurel-clock.glb",
+   "picture": "sets/asteria-stairs/laurel-clock.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 2.88,
+   "depth_m": 0.5085,
+   "height_m": 3.28399,
+   "triangles": 27014,
+   "bytes": 1715172,
+   "sha256": "12dc1fc34c56078d143e4c0726461ea447351cd75fef8990a6c1249111f32557"
+  },
+  {
+   "id": "glass-dome",
+   "name": "Leaded glass dome",
+   "design": "glass-dome",
+   "kind": "Architecture",
+   "file": "sets/asteria-stairs/glass-dome.glb",
+   "picture": "sets/asteria-stairs/glass-dome.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 8.206,
+   "depth_m": 8.206,
+   "height_m": 1.67522,
+   "triangles": 74427,
+   "bytes": 2250756,
+   "sha256": "c9ac12d473d81857fffe79b66f64e5c80abe817f412833853c7f1292436f6b36"
+  },
+  {
+   "id": "basket-light",
+   "name": "Crystal chandelier",
+   "design": "basket-light",
+   "kind": "Lighting",
+   "file": "sets/asteria-stairs/basket-light.glb",
+   "picture": "sets/asteria-stairs/basket-light.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 1.758,
+   "depth_m": 1.71392,
+   "height_m": 2.266,
+   "triangles": 27980,
+   "bytes": 1425652,
+   "sha256": "0bf0d5ac24d3d70b384890e3bf7faf6689721ef2c68561a4bca94467f0d4bdf9"
+  },
+  {
+   "id": "twin-sconce",
+   "name": "Twin wall light",
+   "design": "twin-sconce",
+   "kind": "Lighting",
+   "file": "sets/asteria-stairs/twin-sconce.glb",
+   "picture": "sets/asteria-stairs/twin-sconce.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 0.692,
+   "depth_m": 0.45,
+   "height_m": 0.6028,
+   "triangles": 3560,
+   "bytes": 286776,
+   "sha256": "e558de8fedddcacc0ff48a99ce526921732bb26ffd749b16b6edfd293e451b8c"
+  },
+  {
+   "id": "fluted-column",
+   "name": "Fluted column",
+   "design": "fluted-column",
+   "kind": "Architecture",
+   "file": "sets/asteria-stairs/fluted-column.glb",
+   "picture": "sets/asteria-stairs/fluted-column.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 0.767,
+   "depth_m": 0.767,
+   "height_m": 3.598,
+   "triangles": 13074,
+   "bytes": 999316,
+   "sha256": "59d01c9158419cbece2ae3e49f0a0928d7dcdb7cd6d6b4cc975e74a74f7fce23"
+  },
+  {
+   "id": "saloon-doors",
+   "name": "Saloon doors",
+   "design": "saloon-doors",
+   "kind": "Architecture",
+   "file": "sets/asteria-stairs/saloon-doors.glb",
+   "picture": "sets/asteria-stairs/saloon-doors.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 2.417,
+   "depth_m": 0.36836,
+   "height_m": 2.721,
+   "triangles": 20998,
+   "bytes": 1548640,
+   "sha256": "f748be7009c3c10b7d72f6cc4e12a7bf98a532c31dde1a96a5014ba7161bb89c"
+  },
+  {
+   "id": "oak-panel",
+   "name": "Oak wall panel",
+   "design": "oak-panel",
+   "kind": "Architecture",
+   "file": "sets/asteria-stairs/oak-panel.glb",
+   "picture": "sets/asteria-stairs/oak-panel.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 1.5,
+   "depth_m": 0.24,
+   "height_m": 3.06,
+   "triangles": 6872,
+   "bytes": 866160,
+   "sha256": "97e659cd88b917861490ee66f9c7ac74592191d87ff4e6241fc879653cc49d87"
+  },
+  {
+   "id": "deck-guide",
+   "name": "Deck directory",
+   "design": "deck-guide",
+   "kind": "Decor",
+   "file": "sets/asteria-stairs/deck-guide.glb",
+   "picture": "sets/asteria-stairs/deck-guide.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 0.737,
+   "depth_m": 0.088,
+   "height_m": 0.986,
+   "triangles": 1742,
+   "bytes": 441112,
+   "sha256": "ba65698584766d3f93fa9ebf8ad922853e5ac94a2e60b799192a0f5006b9f180"
+  },
+  {
+   "id": "velvet-settee",
+   "name": "Velvet bench",
+   "design": "velvet-settee",
+   "kind": "Furniture",
+   "file": "sets/asteria-stairs/velvet-settee.glb",
+   "picture": "sets/asteria-stairs/velvet-settee.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 2.0566,
+   "depth_m": 0.67188,
+   "height_m": 0.748,
+   "triangles": 21660,
+   "bytes": 995456,
+   "sha256": "f4433f30da473342a3aca0b83228bfa1e2a069be8464a81f6b4979cab85cd39c"
+  },
+  {
+   "id": "marble-console",
+   "name": "Marble console",
+   "design": "marble-console",
+   "kind": "Furniture",
+   "file": "sets/asteria-stairs/marble-console.glb",
+   "picture": "sets/asteria-stairs/marble-console.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 1.614,
+   "depth_m": 0.5745,
+   "height_m": 0.9165,
+   "triangles": 10189,
+   "bytes": 706020,
+   "sha256": "1f17c0622a3a4fe314fbe0d64d991bb1fc7d9d38b5e0ef53d20b584319c308d8"
+  },
+  {
+   "id": "kentia",
+   "name": "Kentia palm",
+   "design": "kentia",
+   "kind": "Decor",
+   "file": "sets/asteria-stairs/kentia.glb",
+   "picture": "sets/asteria-stairs/kentia.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 1.94213,
+   "depth_m": 1.73906,
+   "height_m": 1.91558,
+   "triangles": 10108,
+   "bytes": 586432,
+   "sha256": "a2c4c8130fb4a9b2a2c73c3ddda063b7365720caa51c36708aa8192674ab931d"
+  },
+  {
+   "id": "lilies",
+   "name": "Porcelain and lilies",
+   "design": "lilies",
+   "kind": "Decor",
+   "file": "sets/asteria-stairs/lilies.glb",
+   "picture": "sets/asteria-stairs/lilies.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 0.71169,
+   "depth_m": 0.69932,
+   "height_m": 0.98159,
+   "triangles": 8552,
+   "bytes": 431320,
+   "sha256": "6151d2f74ae9082c0e28305fa1e82061f5c4df36f45a5035b8aa155f7d8edb22"
+  },
+  {
+   "id": "oval-glass",
+   "name": "Gilt mirror",
+   "design": "oval-glass",
+   "kind": "Decor",
+   "file": "sets/asteria-stairs/oval-glass.glb",
+   "picture": "sets/asteria-stairs/oval-glass.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 1.364,
+   "depth_m": 0.20992,
+   "height_m": 2.06179,
+   "triangles": 10786,
+   "bytes": 503452,
+   "sha256": "0ce4b2db02ce5ac47401f5fe55c8e90abb900928d3778c0264cc1fe5636affb4"
+  },
+  {
+   "id": "compass-inlay",
+   "name": "Compass mosaic",
+   "design": "compass-inlay",
+   "kind": "Decor",
+   "file": "sets/asteria-stairs/compass-inlay.glb",
+   "picture": "sets/asteria-stairs/compass-inlay.jpg",
+   "picture_box": [
+    0,
+    0,
+    824,
+    659
+   ],
+   "width_m": 3.032,
+   "depth_m": 3.032,
+   "height_m": 0.0102,
+   "triangles": 1518,
+   "bytes": 1226072,
+   "sha256": "0da92cbb9322f534d4eba9103d35955c227bf4f342d23c80dd5327c2a0664fae"
   }
  ],
  "stages": [
@@ -2729,6 +3129,46 @@
    "triangles": 95461,
    "bytes": 3016384,
    "sha256": "d708c3c94816a51b6591b5bd72c305842133cc3781002a2d9a1975376f1338f1"
+  },
+  {
+   "id": "grand-staircase",
+   "name": "Grand staircase with furnishings",
+   "design": "grand-staircase",
+   "kind": "Stage",
+   "file": "sets/asteria-stairs/grand-staircase.glb",
+   "picture": "sets/asteria-stairs/hall.jpg",
+   "picture_box": [
+    0,
+    0,
+    1520,
+    1304
+   ],
+   "width_m": 14.0,
+   "depth_m": 15.997,
+   "height_m": 8.67672,
+   "triangles": 1413115,
+   "bytes": 17832380,
+   "sha256": "1eecf3c3212581422dfdd88837705603554d95cb935a45981e87ba7a3a795e71"
+  },
+  {
+   "id": "stair-hall",
+   "name": "Unfurnished staircase hall",
+   "design": "stair-hall",
+   "kind": "Stage",
+   "file": "sets/asteria-stairs/stair-hall.glb",
+   "picture": "sets/asteria-stairs/empty.jpg",
+   "picture_box": [
+    0,
+    0,
+    1280,
+    845
+   ],
+   "width_m": 14.0,
+   "depth_m": 15.997,
+   "height_m": 8.67672,
+   "triangles": 1197491,
+   "bytes": 13438140,
+   "sha256": "c102c7a25c252ee336ad41a54a521bacc9e58738ea903da88bcd2a65e9c190e5"
   }
  ]
 }
