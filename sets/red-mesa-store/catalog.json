@@ -1,0 +1,1114 @@
+{
+ "name": "Red Mesa \u2022 General store",
+ "version": 1,
+ "license": "CC-BY-4.0",
+ "credit": "3D things by Studio3 (saz3.com)",
+ "units": "meters",
+ "up": "Y",
+ "front": "+Z",
+ "count": 50,
+ "things": [
+  {
+   "id": "trading-front",
+   "name": "General store porch",
+   "design": "trading-front",
+   "kind": "Building",
+   "file": "trading-front.glb",
+   "picture": "trading-front.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 7.732,
+   "depth_m": 2.341,
+   "height_m": 5.312,
+   "triangles": 8902,
+   "bytes": 1927956,
+   "sha256": "50c7cadaa03edfa65310241e04d561c29e6b852c8b6fc0450f0fc914a9c13ac9"
+  },
+  {
+   "id": "trading-door",
+   "name": "Shop door",
+   "design": "trading-door",
+   "kind": "Building",
+   "file": "trading-door.glb",
+   "picture": "trading-door.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.086,
+   "depth_m": 0.33,
+   "height_m": 2.26,
+   "triangles": 3908,
+   "bytes": 1558312,
+   "sha256": "a9aa21000e9b4eda0b3d443bfcd404e5a274b0bbb208e88f13a8b1b33d13f44a"
+  },
+  {
+   "id": "awning",
+   "name": "Striped awning",
+   "design": "awning",
+   "kind": "Building",
+   "file": "awning.glb",
+   "picture": "awning.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 7.542,
+   "depth_m": 2.10849,
+   "height_m": 1.005,
+   "triangles": 12824,
+   "bytes": 982112,
+   "sha256": "59bafdb9072a929afb04c46f5449cb85c33a4172851383abd0193e126381762f"
+  },
+  {
+   "id": "open-board",
+   "name": "Open sign",
+   "design": "open-board",
+   "kind": "Decor",
+   "file": "open-board.glb",
+   "picture": "open-board.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.614,
+   "depth_m": 0.117,
+   "height_m": 0.40723,
+   "triangles": 246,
+   "bytes": 322184,
+   "sha256": "09e555b92967c7845d060c199ad48f6dff86a428621bbf05cb0a67dfb8e23c10"
+  },
+  {
+   "id": "goods-counter",
+   "name": "Oak counter",
+   "design": "goods-counter",
+   "kind": "Furniture",
+   "file": "goods-counter.glb",
+   "picture": "goods-counter.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 3.921,
+   "depth_m": 1.06399,
+   "height_m": 1.0055,
+   "triangles": 21664,
+   "bytes": 1476236,
+   "sha256": "c501345573544445ef1bfd46fc7ba90f1985ea268a416dabc43a3252a50cc7cf"
+  },
+  {
+   "id": "till",
+   "name": "Brass register",
+   "design": "till",
+   "kind": "Equipment",
+   "file": "till.glb",
+   "picture": "till.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.699,
+   "depth_m": 0.52995,
+   "height_m": 0.757,
+   "triangles": 64429,
+   "bytes": 3187236,
+   "sha256": "563a4a9d0e5a076a38ac0a12880610a1668ec62a0c56b73ba27dbdc239cdde7e"
+  },
+  {
+   "id": "weigh-scale",
+   "name": "Counter scale",
+   "design": "weigh-scale",
+   "kind": "Equipment",
+   "file": "weigh-scale.glb",
+   "picture": "weigh-scale.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.442,
+   "depth_m": 0.442,
+   "height_m": 0.52285,
+   "triangles": 4771,
+   "bytes": 1296296,
+   "sha256": "aeb548c84a54dba7bdf8e5397417e3a67081c902c412f95f8348b07d6e80c7dc"
+  },
+  {
+   "id": "mill",
+   "name": "Coffee grinder",
+   "design": "mill",
+   "kind": "Equipment",
+   "file": "mill.glb",
+   "picture": "mill.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.386,
+   "depth_m": 0.51,
+   "height_m": 0.60185,
+   "triangles": 11548,
+   "bytes": 976244,
+   "sha256": "582e91c84d77ffee516fdaa6f78bd1953b5d13b641d6dd5b6df55e7a3d0b870d"
+  },
+  {
+   "id": "service-bell",
+   "name": "Counter bell",
+   "design": "service-bell",
+   "kind": "Equipment",
+   "file": "service-bell.glb",
+   "picture": "service-bell.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.162,
+   "depth_m": 0.162,
+   "height_m": 0.1185,
+   "triangles": 2556,
+   "bytes": 1092884,
+   "sha256": "4d27b8a378063f66d3d8a805596dc4f2f746bfba29f2723bcc45f3720d49da33"
+  },
+  {
+   "id": "cash-box",
+   "name": "Cash drawer",
+   "design": "cash-box",
+   "kind": "Equipment",
+   "file": "cash-box.glb",
+   "picture": "cash-box.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.398,
+   "depth_m": 0.32295,
+   "height_m": 0.094,
+   "triangles": 10528,
+   "bytes": 1624952,
+   "sha256": "fbd99b96e344fee2bbad07f0d068b51770b6cb907fa6b5310e24b4fe1d29f68e"
+  },
+  {
+   "id": "goods-shelf",
+   "name": "Grocer\u2019s shelves",
+   "design": "goods-shelf",
+   "kind": "Furniture",
+   "file": "goods-shelf.glb",
+   "picture": "goods-shelf.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 2.229,
+   "depth_m": 0.6225,
+   "height_m": 2.633,
+   "triangles": 6770,
+   "bytes": 1332140,
+   "sha256": "f0e4f614c93a27e8d5afd2bcac3f9206192740d744312145013e8a7a02fbea81"
+  },
+  {
+   "id": "bin-cabinet",
+   "name": "Bulk goods bins",
+   "design": "bin-cabinet",
+   "kind": "Furniture",
+   "file": "bin-cabinet.glb",
+   "picture": "bin-cabinet.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.989,
+   "depth_m": 0.76645,
+   "height_m": 1.08966,
+   "triangles": 13680,
+   "bytes": 2630596,
+   "sha256": "8cbeb7e34afae3f6051bf1494adaf4941ac19006687673be2b22ffb7a06ff295"
+  },
+  {
+   "id": "display-table",
+   "name": "Trestle table",
+   "design": "display-table",
+   "kind": "Furniture",
+   "file": "display-table.glb",
+   "picture": "display-table.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.857,
+   "depth_m": 0.841,
+   "height_m": 0.82991,
+   "triangles": 808,
+   "bytes": 1377960,
+   "sha256": "bcc38f8b2a72318fb68deabb52046d4e159335ea92a686fd38cce2d087e72266"
+  },
+  {
+   "id": "shop-ladder",
+   "name": "Stock ladder",
+   "design": "shop-ladder",
+   "kind": "Equipment",
+   "file": "shop-ladder.glb",
+   "picture": "shop-ladder.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.522,
+   "depth_m": 0.43266,
+   "height_m": 2.43352,
+   "triangles": 4568,
+   "bytes": 1296464,
+   "sha256": "55f6196936cfd8808f85653524c83102b05f4418f70ca5e50df5dc7dbafa60a8"
+  },
+  {
+   "id": "store-light",
+   "name": "Hanging lamp",
+   "design": "store-light",
+   "kind": "Lighting",
+   "file": "store-light.glb",
+   "picture": "store-light.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.512,
+   "depth_m": 0.512,
+   "height_m": 0.7845,
+   "triangles": 4600,
+   "bytes": 555712,
+   "sha256": "19fd6e70f7e2af7e0018e5baf205465c0686716daa9956e5776249109cf3aa57"
+  },
+  {
+   "id": "coffee-tin",
+   "name": "Coffee tin",
+   "design": "coffee-tin",
+   "kind": "Groceries",
+   "file": "coffee-tin.glb",
+   "picture": "coffee-tin.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.184,
+   "depth_m": 0.184,
+   "height_m": 0.2445,
+   "triangles": 2520,
+   "bytes": 278288,
+   "sha256": "b2dbe1d79dc3e7c17fba6108e3847b6297b18156c9b7ad327eb560370a98fa65"
+  },
+  {
+   "id": "tea-caddy",
+   "name": "Tea caddy",
+   "design": "tea-caddy",
+   "kind": "Groceries",
+   "file": "tea-caddy.glb",
+   "picture": "tea-caddy.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.15,
+   "depth_m": 0.15,
+   "height_m": 0.1945,
+   "triangles": 2517,
+   "bytes": 263572,
+   "sha256": "cab83c384948f3bdb9809ce8b7a5af7764c43e42bc5a3cf03d772458ec3cc0d3"
+  },
+  {
+   "id": "peaches",
+   "name": "Canned peaches",
+   "design": "peaches",
+   "kind": "Groceries",
+   "file": "peaches.glb",
+   "picture": "peaches.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.16,
+   "depth_m": 0.16,
+   "height_m": 0.14936,
+   "triangles": 1895,
+   "bytes": 851484,
+   "sha256": "a29bb223255898b94383cbeaabfd8c73f45fab563b1bde15ec651fd4519d9da0"
+  },
+  {
+   "id": "tomato-tin",
+   "name": "Tomato can",
+   "design": "tomato-tin",
+   "kind": "Groceries",
+   "file": "tomato-tin.glb",
+   "picture": "tomato-tin.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.132,
+   "depth_m": 0.132,
+   "height_m": 0.12836,
+   "triangles": 1895,
+   "bytes": 837600,
+   "sha256": "9b27fe487e6b00aa6fd4df435bf910508b9bb19905a2440335ad3f18a5302a55"
+  },
+  {
+   "id": "pea-tin",
+   "name": "Peas",
+   "design": "pea-tin",
+   "kind": "Groceries",
+   "file": "pea-tin.glb",
+   "picture": "pea-tin.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.118,
+   "depth_m": 0.118,
+   "height_m": 0.11036,
+   "triangles": 1896,
+   "bytes": 818984,
+   "sha256": "ae9f21acf736e8e9e2f185a950bf9817b74da066230f2ff6abf9e3ef281a2ed0"
+  },
+  {
+   "id": "syrup",
+   "name": "Maple syrup",
+   "design": "syrup",
+   "kind": "Groceries",
+   "file": "syrup.glb",
+   "picture": "syrup.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.17286,
+   "depth_m": 0.1287,
+   "height_m": 0.248,
+   "triangles": 1811,
+   "bytes": 163388,
+   "sha256": "27172a49c8e89bca1aa144333c91dd56c34910577863d22bfd7f7196baf2d0ae"
+  },
+  {
+   "id": "tonic",
+   "name": "Sarsaparilla",
+   "design": "tonic",
+   "kind": "Groceries",
+   "file": "tonic.glb",
+   "picture": "tonic.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.092,
+   "depth_m": 0.0927,
+   "height_m": 0.309,
+   "triangles": 1570,
+   "bytes": 160884,
+   "sha256": "e084ca5d89424c8b79ee83d979a1fb2c0a389a9035c9f82a66cab5c5d13fbc3b"
+  },
+  {
+   "id": "preserves",
+   "name": "Strawberry jam",
+   "design": "preserves",
+   "kind": "Groceries",
+   "file": "preserves.glb",
+   "picture": "preserves.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.144,
+   "depth_m": 0.144,
+   "height_m": 0.1665,
+   "triangles": 2120,
+   "bytes": 344152,
+   "sha256": "24bac6add25f34724a85286f5e49d064c7203bc6df2bf3fa4f41a3c8505b811f"
+  },
+  {
+   "id": "pickle-jar",
+   "name": "Pickle crock",
+   "design": "pickle-jar",
+   "kind": "Groceries",
+   "file": "pickle-jar.glb",
+   "picture": "pickle-jar.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.218,
+   "depth_m": 0.218,
+   "height_m": 0.273,
+   "triangles": 2232,
+   "bytes": 518668,
+   "sha256": "8af39fa2adc01246b6ef1697a2ef9130a966586225e54570d516c830c4add91f"
+  },
+  {
+   "id": "stone-jug",
+   "name": "Stoneware jug",
+   "design": "stone-jug",
+   "kind": "Groceries",
+   "file": "stone-jug.glb",
+   "picture": "stone-jug.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.2679,
+   "depth_m": 0.214,
+   "height_m": 0.333,
+   "triangles": 2456,
+   "bytes": 65332,
+   "sha256": "10bf0fe941c027a8bb2361eb6a586cb2402b947e14335f95c492047f3a3e880c"
+  },
+  {
+   "id": "flour",
+   "name": "Flour sack",
+   "design": "flour",
+   "kind": "Groceries",
+   "file": "flour.glb",
+   "picture": "flour.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.54346,
+   "depth_m": 0.43944,
+   "height_m": 0.689,
+   "triangles": 7068,
+   "bytes": 928824,
+   "sha256": "d39046b06f7431d210ec36e46a28aee26dc95ca722fb9166485045891105539e"
+  },
+  {
+   "id": "sugar",
+   "name": "Sugar bag",
+   "design": "sugar",
+   "kind": "Groceries",
+   "file": "sugar.glb",
+   "picture": "sugar.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.40601,
+   "depth_m": 0.33622,
+   "height_m": 0.551,
+   "triangles": 7066,
+   "bytes": 805060,
+   "sha256": "3adeaf480e53d6cf18fe3545eb75d90430cf33ee349c52ce69999290bb4b548e"
+  },
+  {
+   "id": "oats",
+   "name": "Rolled oats",
+   "design": "oats",
+   "kind": "Groceries",
+   "file": "oats.glb",
+   "picture": "oats.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.154,
+   "depth_m": 0.154,
+   "height_m": 0.20436,
+   "triangles": 1896,
+   "bytes": 350940,
+   "sha256": "af525550f53625cc29f7b215eabc84fcfa6f34cbd215716ca137fe6dce23a18f"
+  },
+  {
+   "id": "bar-soap",
+   "name": "Wrapped soap",
+   "design": "bar-soap",
+   "kind": "Household",
+   "file": "bar-soap.glb",
+   "picture": "bar-soap.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.126,
+   "depth_m": 0.08165,
+   "height_m": 0.05351,
+   "triangles": 134,
+   "bytes": 171212,
+   "sha256": "b5cdda060410a6f00ccd5ea9f0ecbf6600a909edcbe9b6fccab4c51a37cbd67a"
+  },
+  {
+   "id": "matches",
+   "name": "Matchbox",
+   "design": "matches",
+   "kind": "Household",
+   "file": "matches.glb",
+   "picture": "matches.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.114,
+   "depth_m": 0.08032,
+   "height_m": 0.03343,
+   "triangles": 178,
+   "bytes": 989552,
+   "sha256": "98396ecd6060f3eb4d0f6dc11e12b995c81d0a3fa6577b53d9b9ed062651629d"
+  },
+  {
+   "id": "fruit-box",
+   "name": "Orchard crate",
+   "design": "fruit-box",
+   "kind": "Produce",
+   "file": "fruit-box.glb",
+   "picture": "fruit-box.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.571,
+   "depth_m": 0.44366,
+   "height_m": 0.24,
+   "triangles": 1676,
+   "bytes": 1430056,
+   "sha256": "31ab1314f0fdbb37cb98deccd7b467fafe76da7be43fa56de0a870a9aea15401"
+  },
+  {
+   "id": "red-apple",
+   "name": "Red apple",
+   "design": "red-apple",
+   "kind": "Produce",
+   "file": "red-apple.glb",
+   "picture": "red-apple.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.09209,
+   "depth_m": 0.092,
+   "height_m": 0.09591,
+   "triangles": 1034,
+   "bytes": 554056,
+   "sha256": "ab17d5f8a9d3c078985fccbbdd47a71ff7c9a2e44cb54a66c0185cb369feefba"
+  },
+  {
+   "id": "pear",
+   "name": "Pear",
+   "design": "pear",
+   "kind": "Produce",
+   "file": "pear.glb",
+   "picture": "pear.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.08843,
+   "depth_m": 0.08843,
+   "height_m": 0.14379,
+   "triangles": 800,
+   "bytes": 546844,
+   "sha256": "b695afd68e14f827e500de60e589b0f1ad150fd3a8409c751689e233c6f530d1"
+  },
+  {
+   "id": "potato",
+   "name": "Potato",
+   "design": "potato",
+   "kind": "Produce",
+   "file": "potato.glb",
+   "picture": "potato.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.13691,
+   "depth_m": 0.08944,
+   "height_m": 0.076,
+   "triangles": 742,
+   "bytes": 666356,
+   "sha256": "a1f7ef288cacf03cabd0c6ed0bff5d4394187ab3381ea64d20d949bec3c51107"
+  },
+  {
+   "id": "carrot",
+   "name": "Carrot",
+   "design": "carrot",
+   "kind": "Produce",
+   "file": "carrot.glb",
+   "picture": "carrot.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.08452,
+   "depth_m": 0.2479,
+   "height_m": 0.05177,
+   "triangles": 1458,
+   "bytes": 230212,
+   "sha256": "546913b1223e1aac6c0b63f4f99f02c273d2a7fbcccd36f8a5c876b3b0f82ee0"
+  },
+  {
+   "id": "basket",
+   "name": "Wicker basket",
+   "design": "basket",
+   "kind": "Produce",
+   "file": "basket.glb",
+   "picture": "basket.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.466,
+   "depth_m": 0.36721,
+   "height_m": 0.448,
+   "triangles": 5482,
+   "bytes": 215456,
+   "sha256": "a4c2861133cb15640ef0e3ab981f03816ca24560296923aa4ba81e49130d89bf"
+  },
+  {
+   "id": "farm-keg",
+   "name": "Open barrel",
+   "design": "farm-keg",
+   "kind": "Produce",
+   "file": "farm-keg.glb",
+   "picture": "farm-keg.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.57828,
+   "depth_m": 0.57849,
+   "height_m": 0.663,
+   "triangles": 4124,
+   "bytes": 1749504,
+   "sha256": "49dbc22265f2c8fa815c55c9a51f9166400a90f9275e50384573497b777fd8e4"
+  },
+  {
+   "id": "scoop",
+   "name": "Grain scoop",
+   "design": "scoop",
+   "kind": "Equipment",
+   "file": "scoop.glb",
+   "picture": "scoop.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.152,
+   "depth_m": 0.369,
+   "height_m": 0.08345,
+   "triangles": 904,
+   "bytes": 1156944,
+   "sha256": "471b1406963ad5d8408b89623e04ab2362a0ad7af41813e0aed0d1cda7a1ffd8"
+  },
+  {
+   "id": "price-card",
+   "name": "Price card",
+   "design": "price-card",
+   "kind": "Decor",
+   "file": "price-card.glb",
+   "picture": "price-card.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.162,
+   "depth_m": 0.093,
+   "height_m": 0.1935,
+   "triangles": 134,
+   "bytes": 598944,
+   "sha256": "41204614aa18ea7eb5794791684fd43481904820b6a0da554c232a52f17a8653"
+  },
+  {
+   "id": "chalkboard",
+   "name": "Daily prices",
+   "design": "chalkboard",
+   "kind": "Decor",
+   "file": "chalkboard.glb",
+   "picture": "chalkboard.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.781,
+   "depth_m": 0.47898,
+   "height_m": 1.19044,
+   "triangles": 958,
+   "bytes": 1924960,
+   "sha256": "73a639f7597990d696ab874d22ba885e3cc83f5bc0c709cbc8f6a070ea6aa4dd"
+  },
+  {
+   "id": "calico",
+   "name": "Calico bolt",
+   "design": "calico",
+   "kind": "Dry goods",
+   "file": "calico.glb",
+   "picture": "calico.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.722,
+   "depth_m": 0.24998,
+   "height_m": 0.12795,
+   "triangles": 5288,
+   "bytes": 702740,
+   "sha256": "c616c7f546f88000841ac721cab83b4eddae92293f17e47f432ddc8895fb6f70"
+  },
+  {
+   "id": "gingham",
+   "name": "Gingham bolt",
+   "design": "gingham",
+   "kind": "Dry goods",
+   "file": "gingham.glb",
+   "picture": "gingham.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.722,
+   "depth_m": 0.24998,
+   "height_m": 0.12795,
+   "triangles": 5288,
+   "bytes": 679884,
+   "sha256": "de38cdfcef0d74f5bddfe2d6034be71ad9242fd479f09d9dd58f567940c9d666"
+  },
+  {
+   "id": "spool",
+   "name": "Cotton spool",
+   "design": "spool",
+   "kind": "Dry goods",
+   "file": "spool.glb",
+   "picture": "spool.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.19131,
+   "depth_m": 0.14683,
+   "height_m": 0.1365,
+   "triangles": 7085,
+   "bytes": 1079432,
+   "sha256": "377e4413013743b525a494a2bd84fa0438ecfc8962fdb7e196dcd0acf79ddf38"
+  },
+  {
+   "id": "twine-ball",
+   "name": "Ball of twine",
+   "design": "twine-ball",
+   "kind": "Dry goods",
+   "file": "twine-ball.glb",
+   "picture": "twine-ball.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.28418,
+   "depth_m": 0.20515,
+   "height_m": 0.19328,
+   "triangles": 10850,
+   "bytes": 312072,
+   "sha256": "c3f1034ebc98bdc8167f9e9a61fc5409506f8b12c994bfd2d31b68b1d8651465"
+  },
+  {
+   "id": "ranch-rope",
+   "name": "Coiled rope",
+   "design": "ranch-rope",
+   "kind": "Hardware",
+   "file": "ranch-rope.glb",
+   "picture": "ranch-rope.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.46814,
+   "depth_m": 0.45179,
+   "height_m": 0.186,
+   "triangles": 22416,
+   "bytes": 950528,
+   "sha256": "12cbefc0e2839f99df14bf27ccf9e383aca4c6050d15e6c2724362e49d08b261"
+  },
+  {
+   "id": "broom",
+   "name": "Straw broom",
+   "design": "broom",
+   "kind": "Household",
+   "file": "broom.glb",
+   "picture": "broom.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.34879,
+   "depth_m": 0.11047,
+   "height_m": 1.58772,
+   "triangles": 4623,
+   "bytes": 569336,
+   "sha256": "575941e78d526cdc244c3edde73d3ef0f0be6012b627d717f49794e332b193d1"
+  },
+  {
+   "id": "skillet",
+   "name": "Iron skillet",
+   "design": "skillet",
+   "kind": "Household",
+   "file": "skillet.glb",
+   "picture": "skillet.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.583,
+   "depth_m": 0.306,
+   "height_m": 0.09703,
+   "triangles": 1443,
+   "bytes": 636784,
+   "sha256": "3c77b3216854babcaf76da2fc5f82a42d6e5adfc2f3689d3db2d2d44af45642a"
+  },
+  {
+   "id": "washbasin",
+   "name": "Enamel basin",
+   "design": "washbasin",
+   "kind": "Household",
+   "file": "washbasin.glb",
+   "picture": "washbasin.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.526,
+   "depth_m": 0.526,
+   "height_m": 0.16977,
+   "triangles": 1692,
+   "bytes": 44860,
+   "sha256": "e21bd8c9af5388b9d6bea82def494383b944f45d4f4e572ee244eb06df78314e"
+  },
+  {
+   "id": "dustpan",
+   "name": "Tin dustpan",
+   "design": "dustpan",
+   "kind": "Household",
+   "file": "dustpan.glb",
+   "picture": "dustpan.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.291,
+   "depth_m": 0.46661,
+   "height_m": 0.17671,
+   "triangles": 474,
+   "bytes": 1294060,
+   "sha256": "d0dd459d9d49eed3ce344037265f7b7b77782346acc0f6747f2d5bc1e9f28f60"
+  },
+  {
+   "id": "store-ad",
+   "name": "Coffee poster",
+   "design": "store-ad",
+   "kind": "Decor",
+   "file": "store-ad.glb",
+   "picture": "store-ad.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.807,
+   "depth_m": 0.06021,
+   "height_m": 1.106,
+   "triangles": 326,
+   "bytes": 1556124,
+   "sha256": "40e1c9c65bbff32b84c6537484721e468eda7a8502ee855b77d5b5fbd227a1f2"
+  }
+ ],
+ "stages": [
+  {
+   "id": "general-store",
+   "name": "Red Mesa general store",
+   "design": "general-store",
+   "kind": "Stage",
+   "file": "general-store.glb",
+   "picture": "store.jpg",
+   "picture_box": [
+    0,
+    0,
+    1640,
+    1069
+   ],
+   "width_m": 7.732,
+   "depth_m": 9.77,
+   "height_m": 5.312,
+   "triangles": 1411334,
+   "bytes": 19191216,
+   "sha256": "f31242cf49e2691004e27fa3e96bae0c27dfc7abeccf20f7bc11019c4998b14d"
+  },
+  {
+   "id": "store-shell",
+   "name": "Empty general store",
+   "design": "store-shell",
+   "kind": "Stage",
+   "file": "store-shell.glb",
+   "picture": "empty.jpg",
+   "picture_box": [
+    0,
+    0,
+    1200,
+    782
+   ],
+   "width_m": 7.732,
+   "depth_m": 9.77,
+   "height_m": 5.312,
+   "triangles": 122388,
+   "bytes": 6591252,
+   "sha256": "c41d925349289c0fa831e6e0f97da3cdb3e730f66046bd6b8dee93aa4e4e4338"
+  },
+  {
+   "id": "sales-counter",
+   "name": "Sales counter and tools",
+   "design": "sales-counter",
+   "kind": "Stage",
+   "file": "sales-counter.glb",
+   "picture": "checkout.jpg",
+   "picture_box": [
+    0,
+    0,
+    1200,
+    782
+   ],
+   "width_m": 3.921,
+   "depth_m": 1.06399,
+   "height_m": 1.7625,
+   "triangles": 135567,
+   "bytes": 6715904,
+   "sha256": "335ff5b453658d97e03acfcfa40e5895c8c3767bc004942b2294628b84ff286f"
+  },
+  {
+   "id": "stocked-shelves",
+   "name": "Stocked grocery shelves",
+   "design": "stocked-shelves",
+   "kind": "Stage",
+   "file": "stocked-shelves.glb",
+   "picture": "pantry.jpg",
+   "picture_box": [
+    0,
+    0,
+    1200,
+    782
+   ],
+   "width_m": 2.229,
+   "depth_m": 0.6225,
+   "height_m": 2.633,
+   "triangles": 163615,
+   "bytes": 4087192,
+   "sha256": "6ca6ab9fbccb966fe52b1d9060493b142d2ff3cad6da610a3b6405a323563dcf"
+  },
+  {
+   "id": "produce-stand",
+   "name": "Produce stand",
+   "design": "produce-stand",
+   "kind": "Stage",
+   "file": "produce-stand.glb",
+   "picture": "market.jpg",
+   "picture_box": [
+    0,
+    0,
+    1440,
+    939
+   ],
+   "width_m": 1.857,
+   "depth_m": 1.50575,
+   "height_m": 1.17683,
+   "triangles": 187252,
+   "bytes": 3203908,
+   "sha256": "6b230ff56dc0f377935658d8e62d2b0f75dd3f4594eaa771333a3d7216087cbc"
+  }
+ ]
+}
