@@ -1,6 +1,12 @@
 # Studio3 Things
 
-**250 free 3D things and six ocean liner sets for films, games, apps and pictures.**
+**280 free 3D things, a Western game and six ocean liner sets for films, games, apps and pictures.**
+
+## Red Mesa • Western Showdown
+
+[![Main Street outside the Longspur Saloon](sets/red-mesa/street.jpg)](sets/red-mesa/)
+
+[Browse 30 Western pieces](sets/red-mesa/) · [Download the offline game](https://github.com/saz3light/studio3-things/raw/refs/heads/main/sets/red-mesa/Red-Mesa.html) · [Full town](sets/red-mesa/red-mesa.glb) · [Saloon](sets/red-mesa/saloon-room.glb) · [Clear street](sets/red-mesa/main-street.glb)
 
 ## Asteria • Ship’s bridge
 
@@ -54,7 +60,7 @@ In a film it can be in the credits, in an app on the About page, in a video in t
 
 - **One thing:** click its name below, then the download button.
 - **Everything:** green **Code** button, **Download ZIP**.
-- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum. The stage files for the bridge, cabin, dining room, staircase, lounge and deck are listed separately under `stages`.
+- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum. The stage files for Red Mesa, the bridge, cabin, dining room, staircase, lounge and deck are listed separately under `stages`.
 
 ## Good to know
 

@@ -6,7 +6,7 @@
  "units": "meters",
  "up": "Y",
  "front": "+Z",
- "count": 250,
+ "count": 280,
  "things": [
   {
    "id": "armchair-01",
@@ -5007,6 +5007,606 @@
    "triangles": 4617,
    "bytes": 252248,
    "sha256": "b58d67951e86b6ebf1b8f0298c0763e4eb28ebb1726ae1628feb08c68235a22b"
+  },
+  {
+   "id": "longspur",
+   "name": "Longspur Saloon",
+   "design": "longspur",
+   "kind": "Building",
+   "file": "sets/red-mesa/longspur.glb",
+   "picture": "sets/red-mesa/longspur.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 10.872,
+   "depth_m": 9.01,
+   "height_m": 8.331,
+   "triangles": 28722,
+   "bytes": 2656544,
+   "sha256": "f9e6b9250f342661dac8419e4904fdafc1c874630c6c00338bd114355543801d"
+  },
+  {
+   "id": "sheriff",
+   "name": "Sheriff\u2019s office",
+   "design": "sheriff",
+   "kind": "Building",
+   "file": "sets/red-mesa/sheriff.glb",
+   "picture": "sets/red-mesa/sheriff.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 7.732,
+   "depth_m": 7.68,
+   "height_m": 5.506,
+   "triangles": 12848,
+   "bytes": 1661744,
+   "sha256": "60a03003a4bcb2b49cb63f28aa10a7b42777bd2acc138a15db7b2d6384efc248"
+  },
+  {
+   "id": "mercantile",
+   "name": "General store",
+   "design": "mercantile",
+   "kind": "Building",
+   "file": "sets/red-mesa/mercantile.glb",
+   "picture": "sets/red-mesa/mercantile.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 7.912,
+   "depth_m": 7.68,
+   "height_m": 5.474,
+   "triangles": 12850,
+   "bytes": 1659400,
+   "sha256": "d0ecee761998dd27253676cb2f3a03ad1c5ac96d3f5af5147671826910aab27a"
+  },
+  {
+   "id": "livery",
+   "name": "Livery stable",
+   "design": "livery",
+   "kind": "Building",
+   "file": "sets/red-mesa/livery.glb",
+   "picture": "sets/red-mesa/livery.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 8.132,
+   "depth_m": 7.68,
+   "height_m": 5.29,
+   "triangles": 12672,
+   "bytes": 1642264,
+   "sha256": "0f8583f26e59de81caca61770bd4bedf6e4b16060ab36bcc5f9dc9647a0c9d61"
+  },
+  {
+   "id": "water-tower",
+   "name": "Water tower",
+   "design": "water-tower",
+   "kind": "Building",
+   "file": "sets/red-mesa/water-tower.glb",
+   "picture": "sets/red-mesa/water-tower.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 4.3857,
+   "depth_m": 4.37,
+   "height_m": 10.05102,
+   "triangles": 4796,
+   "bytes": 1022752,
+   "sha256": "d1e70b99e116ff32eb31fd2c479b5cef9d9186a872ea0993aaa039a44768d816"
+  },
+  {
+   "id": "buckboard",
+   "name": "Freight wagon",
+   "design": "buckboard",
+   "kind": "Cover",
+   "file": "sets/red-mesa/buckboard.glb",
+   "picture": "sets/red-mesa/buckboard.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 4.9308,
+   "depth_m": 2.04456,
+   "height_m": 1.89744,
+   "triangles": 26152,
+   "bytes": 1613436,
+   "sha256": "d82a2ab582838e8b2f61edf3006042b6addb161906ac2c74ad2a6b4405704e66"
+  },
+  {
+   "id": "oak-cask",
+   "name": "Oak barrel",
+   "design": "oak-cask",
+   "kind": "Cover",
+   "file": "sets/red-mesa/oak-cask.glb",
+   "picture": "sets/red-mesa/oak-cask.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.78217,
+   "depth_m": 0.78217,
+   "height_m": 0.9875,
+   "triangles": 7214,
+   "bytes": 744720,
+   "sha256": "1654c75157e5867bd987252b03e4a6cedd9cc909d25adfaf3ff255dd4b326be8"
+  },
+  {
+   "id": "powder-box",
+   "name": "Freight crate",
+   "design": "powder-box",
+   "kind": "Cover",
+   "file": "sets/red-mesa/powder-box.glb",
+   "picture": "sets/red-mesa/powder-box.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.242,
+   "depth_m": 1.053,
+   "height_m": 1.051,
+   "triangles": 2922,
+   "bytes": 888916,
+   "sha256": "7339f23e7e5f00ad0d80f9880938ccd590a74b354069454dcd7c1cf55018008b"
+  },
+  {
+   "id": "hay-bale",
+   "name": "Baled hay",
+   "design": "hay-bale",
+   "kind": "Cover",
+   "file": "sets/red-mesa/hay-bale.glb",
+   "picture": "sets/red-mesa/hay-bale.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.53837,
+   "depth_m": 0.89118,
+   "height_m": 0.78337,
+   "triangles": 3888,
+   "bytes": 384232,
+   "sha256": "13922960ecb23d2a3292e3dc9b9002f907191cc4b8bdb8aacf833ed2e9063b5a"
+  },
+  {
+   "id": "horse-trough",
+   "name": "Water trough",
+   "design": "horse-trough",
+   "kind": "Cover",
+   "file": "sets/red-mesa/horse-trough.glb",
+   "picture": "sets/red-mesa/horse-trough.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 2.487,
+   "depth_m": 0.969,
+   "height_m": 0.871,
+   "triangles": 1012,
+   "bytes": 374756,
+   "sha256": "c722b0795c2e370505c535123701b4678a7fec4b6e6970d6e7aa9cbe36d27e33"
+  },
+  {
+   "id": "hitch-rail",
+   "name": "Hitching rail",
+   "design": "hitch-rail",
+   "kind": "Street",
+   "file": "sets/red-mesa/hitch-rail.glb",
+   "picture": "sets/red-mesa/hitch-rail.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 2.85,
+   "depth_m": 0.4488,
+   "height_m": 1.27112,
+   "triangles": 5348,
+   "bytes": 545852,
+   "sha256": "77301ea2dc144254fdc0089bd27a6df218f47afb51742ece10f79d690024bb20"
+  },
+  {
+   "id": "split-fence",
+   "name": "Corral fence",
+   "design": "split-fence",
+   "kind": "Street",
+   "file": "sets/red-mesa/split-fence.glb",
+   "picture": "sets/red-mesa/split-fence.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 2.859,
+   "depth_m": 0.332,
+   "height_m": 1.397,
+   "triangles": 936,
+   "bytes": 513876,
+   "sha256": "0fd1f8d3967516dc8c36363c117e291ab3f18d7df04f59d858fe3aed78b07c68"
+  },
+  {
+   "id": "feed-sack",
+   "name": "Feed sack",
+   "design": "feed-sack",
+   "kind": "Street",
+   "file": "sets/red-mesa/feed-sack.glb",
+   "picture": "sets/red-mesa/feed-sack.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.63948,
+   "depth_m": 0.51438,
+   "height_m": 0.81095,
+   "triangles": 6678,
+   "bytes": 203128,
+   "sha256": "4bc6e5cd834a4bd5b0737560fb69f1b5da6f8a20a05760619205d410eac36273"
+  },
+  {
+   "id": "cart-wheel",
+   "name": "Spoked wheel",
+   "design": "cart-wheel",
+   "kind": "Street",
+   "file": "sets/red-mesa/cart-wheel.glb",
+   "picture": "sets/red-mesa/cart-wheel.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.20379,
+   "depth_m": 0.27871,
+   "height_m": 1.20379,
+   "triangles": 5014,
+   "bytes": 629864,
+   "sha256": "fb526f65783a7687720c5ecc5b04e75e62c3bb60ef37ddb0987294eb01d499db"
+  },
+  {
+   "id": "bullseye",
+   "name": "Steel target",
+   "design": "bullseye",
+   "kind": "Game",
+   "file": "sets/red-mesa/bullseye.glb",
+   "picture": "sets/red-mesa/bullseye.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.962,
+   "depth_m": 0.82105,
+   "height_m": 1.772,
+   "triangles": 5733,
+   "bytes": 646776,
+   "sha256": "20406c094741ceae43bf8ac5b7794154ee3995ff38d211c0a4121ce05eff43b1"
+  },
+  {
+   "id": "saguaro",
+   "name": "Saguaro",
+   "design": "saguaro",
+   "kind": "Landscape",
+   "file": "sets/red-mesa/saguaro.glb",
+   "picture": "sets/red-mesa/saguaro.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.78024,
+   "depth_m": 0.97971,
+   "height_m": 4.108,
+   "triangles": 22704,
+   "bytes": 894632,
+   "sha256": "a688c7600f487efd345411a8f93f16223b288e4227f8d1640a0fe556ff219652"
+  },
+  {
+   "id": "agave",
+   "name": "Desert agave",
+   "design": "agave",
+   "kind": "Landscape",
+   "file": "sets/red-mesa/agave.glb",
+   "picture": "sets/red-mesa/agave.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.99344,
+   "depth_m": 1.04389,
+   "height_m": 0.55539,
+   "triangles": 6192,
+   "bytes": 359932,
+   "sha256": "1d0b51e6516174fd6fe0ab397dfb2134d9f3ec887bb6011fb3a9b04fc7935f2c"
+  },
+  {
+   "id": "dustbush",
+   "name": "Tumbleweed",
+   "design": "dustbush",
+   "kind": "Landscape",
+   "file": "sets/red-mesa/dustbush.glb",
+   "picture": "sets/red-mesa/dustbush.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.8668,
+   "depth_m": 0.86683,
+   "height_m": 0.88223,
+   "triangles": 12062,
+   "bytes": 576552,
+   "sha256": "17a64e8fced336e6ba07a44fdf49a7dca8cd5c1d566a990946060a70c54d4947"
+  },
+  {
+   "id": "telegraph-pole",
+   "name": "Telegraph post",
+   "design": "telegraph-pole",
+   "kind": "Street",
+   "file": "sets/red-mesa/telegraph-pole.glb",
+   "picture": "sets/red-mesa/telegraph-pole.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 2.646,
+   "depth_m": 0.39083,
+   "height_m": 7.312,
+   "triangles": 2076,
+   "bytes": 456048,
+   "sha256": "12daec80ba7b5c4ba504f846df039f0a440031641d3d618b35f8623bbe874a3d"
+  },
+  {
+   "id": "bounty",
+   "name": "Reward notice",
+   "design": "bounty",
+   "kind": "Street",
+   "file": "sets/red-mesa/bounty.glb",
+   "picture": "sets/red-mesa/bounty.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.609,
+   "depth_m": 0.103,
+   "height_m": 0.881,
+   "triangles": 494,
+   "bytes": 505716,
+   "sha256": "a87b5307547c326d6e84196ad33570db83c86ea64a426b88c5f40d52f175316f"
+  },
+  {
+   "id": "long-bar",
+   "name": "Saloon bar",
+   "design": "long-bar",
+   "kind": "Furniture",
+   "file": "sets/red-mesa/long-bar.glb",
+   "picture": "sets/red-mesa/long-bar.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 5.103,
+   "depth_m": 1.06817,
+   "height_m": 1.163,
+   "triangles": 9532,
+   "bytes": 979888,
+   "sha256": "ce47f8e9ad840dd3b3ab6aa89f39484d23fdad372eb53df37e03686c51eefacc"
+  },
+  {
+   "id": "backbar",
+   "name": "Mirrored backbar",
+   "design": "backbar",
+   "kind": "Furniture",
+   "file": "sets/red-mesa/backbar.glb",
+   "picture": "sets/red-mesa/backbar.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 4.981,
+   "depth_m": 0.6089,
+   "height_m": 3.18197,
+   "triangles": 35595,
+   "bytes": 1605000,
+   "sha256": "5a8f40ffc90801b9f4733e42fb1d463c2523635b75146e6e88735c8c337bb6b6"
+  },
+  {
+   "id": "tap-stool",
+   "name": "Bar stool",
+   "design": "tap-stool",
+   "kind": "Furniture",
+   "file": "sets/red-mesa/tap-stool.glb",
+   "picture": "sets/red-mesa/tap-stool.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.456,
+   "depth_m": 0.456,
+   "height_m": 0.854,
+   "triangles": 8676,
+   "bytes": 611512,
+   "sha256": "211270226d2f6db9442ad2be9303c9a3375a84ceac104470d91009e521659bea"
+  },
+  {
+   "id": "poker-table",
+   "name": "Card table",
+   "design": "poker-table",
+   "kind": "Furniture",
+   "file": "sets/red-mesa/poker-table.glb",
+   "picture": "sets/red-mesa/poker-table.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.644,
+   "depth_m": 1.644,
+   "height_m": 0.84261,
+   "triangles": 6744,
+   "bytes": 541876,
+   "sha256": "1a3953b737de3b2ca301a7163363bbebe3e258e34aea461db8e0beaf5d03a5bf"
+  },
+  {
+   "id": "spindle-chair",
+   "name": "Spindle chair",
+   "design": "spindle-chair",
+   "kind": "Furniture",
+   "file": "sets/red-mesa/spindle-chair.glb",
+   "picture": "sets/red-mesa/spindle-chair.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.50259,
+   "depth_m": 0.51165,
+   "height_m": 1.05,
+   "triangles": 4604,
+   "bytes": 431160,
+   "sha256": "162d981aa12eb449fd450aa72d7fa083f3e20682572c0e86b8b7f6cb2926694e"
+  },
+  {
+   "id": "upright",
+   "name": "Upright piano",
+   "design": "upright",
+   "kind": "Furniture",
+   "file": "sets/red-mesa/upright.glb",
+   "picture": "sets/red-mesa/upright.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.684,
+   "depth_m": 1.1925,
+   "height_m": 1.438,
+   "triangles": 12240,
+   "bytes": 825056,
+   "sha256": "178ec3342c1385caf8d1f5be52f9d9431391ec4713fce04a4352be9ac7e63edd"
+  },
+  {
+   "id": "oil-lamp",
+   "name": "Hurricane lamp",
+   "design": "oil-lamp",
+   "kind": "Lighting",
+   "file": "sets/red-mesa/oil-lamp.glb",
+   "picture": "sets/red-mesa/oil-lamp.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.32618,
+   "depth_m": 0.248,
+   "height_m": 0.591,
+   "triangles": 5545,
+   "bytes": 401604,
+   "sha256": "705e01ce956a6ec2878867e436b5e9f9fffbfdfd0610c436324dba51942ab900"
+  },
+  {
+   "id": "chips",
+   "name": "Poker chips",
+   "design": "chips",
+   "kind": "Tabletop",
+   "file": "sets/red-mesa/chips.glb",
+   "picture": "sets/red-mesa/chips.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.16012,
+   "depth_m": 0.13114,
+   "height_m": 0.07897,
+   "triangles": 10664,
+   "bytes": 383064,
+   "sha256": "eba4608ae95a6947c619ebd0b19bcc80c6fba143163b7441bca2f7cfe660e811"
+  },
+  {
+   "id": "playing-cards",
+   "name": "Five cards",
+   "design": "playing-cards",
+   "kind": "Tabletop",
+   "file": "sets/red-mesa/playing-cards.glb",
+   "picture": "sets/red-mesa/playing-cards.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.17368,
+   "depth_m": 0.12572,
+   "height_m": 0.00605,
+   "triangles": 230,
+   "bytes": 342660,
+   "sha256": "1165c56fd5d3368a965632fd754113395ed3b39dfdb11e3c17dff4dea6240325"
+  },
+  {
+   "id": "trail-hat",
+   "name": "Trail hat",
+   "design": "trail-hat",
+   "kind": "Clothing",
+   "file": "sets/red-mesa/trail-hat.glb",
+   "picture": "sets/red-mesa/trail-hat.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.45598,
+   "depth_m": 0.51506,
+   "height_m": 0.21094,
+   "triangles": 6996,
+   "bytes": 391328,
+   "sha256": "d02a8bda5da072fa82e7219d73be29eddac22ac22d66039e10f101a478390952"
   }
  ],
  "stages": [
@@ -5449,6 +6049,106 @@
    "triangles": 90273,
    "bytes": 3922888,
    "sha256": "0305bb1f2b4a92a6563817bcc0ee25a5e09fdf354cfa7616e78fbd1bb32814fc"
+  },
+  {
+   "id": "red-mesa",
+   "name": "Red Mesa showdown",
+   "design": "red-mesa",
+   "kind": "Stage",
+   "file": "sets/red-mesa/red-mesa.glb",
+   "picture": "sets/red-mesa/street.jpg",
+   "picture_box": [
+    0,
+    0,
+    1560,
+    1003
+   ],
+   "width_m": 73.85596,
+   "depth_m": 70.70145,
+   "height_m": 12.03818,
+   "triangles": 1025930,
+   "bytes": 16937940,
+   "sha256": "54def851156a4e0195650b44d05cc3a3a5f675dac215641263a7e16331a5fa23"
+  },
+  {
+   "id": "main-street",
+   "name": "Empty Main Street",
+   "design": "main-street",
+   "kind": "Stage",
+   "file": "sets/red-mesa/main-street.glb",
+   "picture": "sets/red-mesa/bare.jpg",
+   "picture_box": [
+    0,
+    0,
+    1200,
+    772
+   ],
+   "width_m": 73.85596,
+   "depth_m": 70.70145,
+   "height_m": 12.03818,
+   "triangles": 516796,
+   "bytes": 10041208,
+   "sha256": "ff9e872c1d03343e91e4ef792f434779d867fedaf8878f073c30449313e17992"
+  },
+  {
+   "id": "saloon-room",
+   "name": "Furnished saloon",
+   "design": "saloon-room",
+   "kind": "Stage",
+   "file": "sets/red-mesa/saloon-room.glb",
+   "picture": "sets/red-mesa/inside.jpg",
+   "picture_box": [
+    0,
+    0,
+    1560,
+    1003
+   ],
+   "width_m": 10.872,
+   "depth_m": 9.01,
+   "height_m": 8.331,
+   "triangles": 311039,
+   "bytes": 7213884,
+   "sha256": "5aa47fcacb1af5741acfa3d021c33b479b2fcf46042a5603e670f3d86454c49a"
+  },
+  {
+   "id": "cover-line",
+   "name": "Cover and targets",
+   "design": "cover-line",
+   "kind": "Stage",
+   "file": "sets/red-mesa/cover-line.glb",
+   "picture": "sets/red-mesa/lineup.jpg",
+   "picture_box": [
+    0,
+    0,
+    1200,
+    772
+   ],
+   "width_m": 10.74596,
+   "depth_m": 4.63028,
+   "height_m": 1.89744,
+   "triangles": 70837,
+   "bytes": 2344796,
+   "sha256": "3fc40dc8c39decbde597c41033088f591daf6cbf0e7c76bef267cc9f69895475"
+  },
+  {
+   "id": "card-game",
+   "name": "Poker table for four",
+   "design": "card-game",
+   "kind": "Stage",
+   "file": "sets/red-mesa/card-game.glb",
+   "picture": "sets/red-mesa/parlor.jpg",
+   "picture_box": [
+    0,
+    0,
+    1200,
+    772
+   ],
+   "width_m": 2.70036,
+   "depth_m": 2.70036,
+   "height_m": 1.4,
+   "triangles": 74281,
+   "bytes": 1683632,
+   "sha256": "be165f67901ce51dbdad1293bdd9a3f9d03ff54732ce25edeea3773e7cd1d412"
   }
  ]
 }
