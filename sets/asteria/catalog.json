@@ -1,0 +1,254 @@
+{
+ "name": "S.S. Asteria",
+ "version": 1,
+ "license": "CC-BY-4.0",
+ "credit": "3D things by Studio3 (saz3.com)",
+ "units": "meters",
+ "up": "Y",
+ "front": "+Z",
+ "count": 10,
+ "things": [
+  {
+   "id": "club-chair",
+   "name": "Tufted club chair",
+   "design": "club-chair",
+   "kind": "Furniture",
+   "file": "club-chair.glb",
+   "picture": "club-chair.jpg",
+   "picture_box": [
+    0,
+    0,
+    1024,
+    819
+   ],
+   "width_m": 0.906,
+   "depth_m": 0.81756,
+   "height_m": 0.91181,
+   "triangles": 67158,
+   "bytes": 2500548,
+   "sha256": "a1775f7e2abdfe9599dbe1b4423f0c01ddccd6257876a424191b2159bd33de2d"
+  },
+  {
+   "id": "pedestal-table",
+   "name": "Inlaid walnut table",
+   "design": "pedestal-table",
+   "kind": "Furniture",
+   "file": "pedestal-table.glb",
+   "picture": "pedestal-table.jpg",
+   "picture_box": [
+    0,
+    0,
+    900,
+    720
+   ],
+   "width_m": 0.834,
+   "depth_m": 0.834,
+   "height_m": 0.7266,
+   "triangles": 50559,
+   "bytes": 1798056,
+   "sha256": "9ec8f407d758daef01a7282c58125e14c6f1ecd2a3bdde024d170c8f6e7cc5ca"
+  },
+  {
+   "id": "reading-lamp",
+   "name": "Fringed reading lamp",
+   "design": "reading-lamp",
+   "kind": "Lighting",
+   "file": "reading-lamp.glb",
+   "picture": "reading-lamp.jpg",
+   "picture_box": [
+    0,
+    0,
+    1024,
+    819
+   ],
+   "width_m": 0.3452,
+   "depth_m": 0.3452,
+   "height_m": 0.496,
+   "triangles": 51425,
+   "bytes": 2205124,
+   "sha256": "fe1b1ae47c6554bed898a1f458117a7229072ed5f7bf0d7ebb10cf6d942f1241"
+  },
+  {
+   "id": "steamer-case",
+   "name": "Leather steamer case",
+   "design": "steamer-case",
+   "kind": "Travel",
+   "file": "steamer-case.glb",
+   "picture": "steamer-case.jpg",
+   "picture_box": [
+    0,
+    0,
+    1024,
+    819
+   ],
+   "width_m": 0.694,
+   "depth_m": 0.45961,
+   "height_m": 0.37,
+   "triangles": 25548,
+   "bytes": 2752632,
+   "sha256": "27c7a6119c0eb83376049d28893d21838fc14cddec654ce7b2a37f9f311bded8"
+  },
+  {
+   "id": "field-glasses",
+   "name": "Brass binoculars",
+   "design": "field-glasses",
+   "kind": "Travel",
+   "file": "field-glasses.glb",
+   "picture": "field-glasses.jpg",
+   "picture_box": [
+    0,
+    0,
+    1024,
+    819
+   ],
+   "width_m": 0.138,
+   "depth_m": 0.1565,
+   "height_m": 0.066,
+   "triangles": 61408,
+   "bytes": 2237328,
+   "sha256": "1d1bbd238ed609cfc5b1a55bcabc0f831bbc4fb2b1642602cc1060499370c121"
+  },
+  {
+   "id": "pocket-watch",
+   "name": "Pocket watch and chain",
+   "design": "pocket-watch",
+   "kind": "Travel",
+   "file": "pocket-watch.glb",
+   "picture": "pocket-watch.jpg",
+   "picture_box": [
+    0,
+    0,
+    1024,
+    819
+   ],
+   "width_m": 0.13409,
+   "depth_m": 0.1241,
+   "height_m": 0.00954,
+   "triangles": 32483,
+   "bytes": 1713496,
+   "sha256": "2a36ce717ff5e0babefbd19e0e80435010ec9be4cec7fb7a90f1837e6939a69d"
+  },
+  {
+   "id": "passage-ticket",
+   "name": "First class ticket",
+   "design": "passage-ticket",
+   "kind": "Travel",
+   "file": "passage-ticket.glb",
+   "picture": "passage-ticket.jpg",
+   "picture_box": [
+    0,
+    0,
+    1024,
+    819
+   ],
+   "width_m": 0.192,
+   "depth_m": 0.08,
+   "height_m": 0.00038,
+   "triangles": 190,
+   "bytes": 953968,
+   "sha256": "91d897c4cdad4285a29790fff102afa504da0e42b721562d1ab894f6d70e3370"
+  },
+  {
+   "id": "saloon-tea",
+   "name": "Porcelain tea service",
+   "design": "saloon-tea",
+   "kind": "Tableware",
+   "file": "saloon-tea.glb",
+   "picture": "saloon-tea.jpg",
+   "picture_box": [
+    0,
+    0,
+    1024,
+    819
+   ],
+   "width_m": 0.154,
+   "depth_m": 0.154,
+   "height_m": 0.06454,
+   "triangles": 26755,
+   "bytes": 815740,
+   "sha256": "076c587c714aacc3385113674126961c5d9e8dcbfcba4c2319d37315fc9319f7"
+  },
+  {
+   "id": "porthole",
+   "name": "Brass porthole",
+   "design": "porthole",
+   "kind": "Nautical",
+   "file": "porthole.glb",
+   "picture": "porthole.jpg",
+   "picture_box": [
+    0,
+    0,
+    1080,
+    864
+   ],
+   "width_m": 1.01,
+   "depth_m": 0.199,
+   "height_m": 1.01,
+   "triangles": 20466,
+   "bytes": 934364,
+   "sha256": "f2d9b974da9e9ba121965396e6a3d629f2e4996e8fa1943f046df25bc64ee9ed"
+  },
+  {
+   "id": "life-ring",
+   "name": "Canvas life ring",
+   "design": "life-ring",
+   "kind": "Nautical",
+   "file": "life-ring.glb",
+   "picture": "life-ring.jpg",
+   "picture_box": [
+    0,
+    0,
+    1100,
+    880
+   ],
+   "width_m": 0.89474,
+   "depth_m": 0.15358,
+   "height_m": 0.89488,
+   "triangles": 44608,
+   "bytes": 2890120,
+   "sha256": "80e721f6c27d94e9d0c528239ac6e573a0d338fee3b317e84760a01a3ec39637"
+  }
+ ],
+ "stages": [
+  {
+   "id": "liner-lounge",
+   "name": "Empty lounge",
+   "design": "liner-lounge",
+   "kind": "Stage",
+   "file": "liner-lounge.glb",
+   "picture": "empty.jpg",
+   "picture_box": [
+    0,
+    0,
+    1320,
+    789
+   ],
+   "width_m": 22.0,
+   "depth_m": 11.05,
+   "height_m": 5.464,
+   "triangles": 178939,
+   "bytes": 7997420,
+   "sha256": "308b45185b0c9e93c96ec71622f70696ddaf708eddb529ff475794431d9f3ece"
+  },
+  {
+   "id": "furnished",
+   "name": "Furnished lounge",
+   "design": "furnished",
+   "kind": "Stage",
+   "file": "furnished.glb",
+   "picture": "room.jpg",
+   "picture_box": [
+    0,
+    0,
+    1320,
+    789
+   ],
+   "width_m": 22.0,
+   "depth_m": 11.05,
+   "height_m": 5.464,
+   "triangles": 561623,
+   "bytes": 19036016,
+   "sha256": "ede8c0a74d903b75cc88489bec4941d3ee7132d116b12b422bca75674c39c010"
+  }
+ ]
+}
