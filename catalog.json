@@ -6,7 +6,7 @@
  "units": "meters",
  "up": "Y",
  "front": "+Z",
- "count": 110,
+ "count": 130,
  "things": [
   {
    "id": "armchair-01",
@@ -2207,6 +2207,406 @@
    "triangles": 44608,
    "bytes": 2890120,
    "sha256": "80e721f6c27d94e9d0c528239ac6e573a0d338fee3b317e84760a01a3ec39637"
+  },
+  {
+   "id": "lifeboat",
+   "name": "Clinker lifeboat",
+   "design": "lifeboat",
+   "kind": "Boat",
+   "file": "sets/asteria-deck/lifeboat.glb",
+   "picture": "sets/asteria-deck/lifeboat.jpg",
+   "picture_box": [
+    0,
+    0,
+    850,
+    680
+   ],
+   "width_m": 6.37638,
+   "depth_m": 2.41385,
+   "height_m": 1.24588,
+   "triangles": 47724,
+   "bytes": 2104404,
+   "sha256": "31ad4e95bb83397deb123ad79453b6f66eef2547935dab253f3099e55fc7dbb4"
+  },
+  {
+   "id": "boat-davit",
+   "name": "Davit and falls",
+   "design": "boat-davit",
+   "kind": "Boat",
+   "file": "sets/asteria-deck/boat-davit.glb",
+   "picture": "sets/asteria-deck/boat-davit.jpg",
+   "picture_box": [
+    0,
+    0,
+    920,
+    736
+   ],
+   "width_m": 0.666,
+   "depth_m": 1.6226,
+   "height_m": 3.54454,
+   "triangles": 11846,
+   "bytes": 745216,
+   "sha256": "3f0f15ae72fc43ae55f53453371fb911e1492cce49d1bf3236be91499e4ede26"
+  },
+  {
+   "id": "oar",
+   "name": "Ash oar",
+   "design": "oar",
+   "kind": "Boat",
+   "file": "sets/asteria-deck/oar.glb",
+   "picture": "sets/asteria-deck/oar.jpg",
+   "picture_box": [
+    0,
+    0,
+    850,
+    680
+   ],
+   "width_m": 3.19,
+   "depth_m": 0.2,
+   "height_m": 0.088,
+   "triangles": 3076,
+   "bytes": 436940,
+   "sha256": "d179222fb49cd0ae8cf1aeb98d01add8c345fa0434d6d75a822cfdd9013151a6"
+  },
+  {
+   "id": "deck-chair",
+   "name": "Steamer chair",
+   "design": "deck-chair",
+   "kind": "Furniture",
+   "file": "sets/asteria-deck/deck-chair.glb",
+   "picture": "sets/asteria-deck/deck-chair.jpg",
+   "picture_box": [
+    0,
+    0,
+    850,
+    680
+   ],
+   "width_m": 0.704,
+   "depth_m": 1.62519,
+   "height_m": 1.23134,
+   "triangles": 15452,
+   "bytes": 1026032,
+   "sha256": "e956b63073c12bfbe7bf9385d690bea30bf8755f30f8cff6d15153c96deae85e"
+  },
+  {
+   "id": "wool-blanket",
+   "name": "Wool blanket",
+   "design": "wool-blanket",
+   "kind": "Furniture",
+   "file": "sets/asteria-deck/wool-blanket.glb",
+   "picture": "sets/asteria-deck/wool-blanket.jpg",
+   "picture_box": [
+    0,
+    0,
+    850,
+    680
+   ],
+   "width_m": 0.54,
+   "depth_m": 0.38963,
+   "height_m": 0.153,
+   "triangles": 7132,
+   "bytes": 377888,
+   "sha256": "03044555b3e92d5554cb1582ebcbaecb7cfc19572e750eb0a23e4cf1e9811d04"
+  },
+  {
+   "id": "tea-table",
+   "name": "Folding tea table",
+   "design": "tea-table",
+   "kind": "Furniture",
+   "file": "sets/asteria-deck/tea-table.glb",
+   "picture": "sets/asteria-deck/tea-table.jpg",
+   "picture_box": [
+    0,
+    0,
+    920,
+    736
+   ],
+   "width_m": 0.602,
+   "depth_m": 0.602,
+   "height_m": 0.60477,
+   "triangles": 4938,
+   "bytes": 462212,
+   "sha256": "c78d863c6f2545a478467796a3a3659d3d4445f77075f86fffaa9663b564193b"
+  },
+  {
+   "id": "ship-bell",
+   "name": "Ship\u2019s bell",
+   "design": "ship-bell",
+   "kind": "Nautical",
+   "file": "sets/asteria-deck/ship-bell.glb",
+   "picture": "sets/asteria-deck/ship-bell.jpg",
+   "picture_box": [
+    0,
+    0,
+    920,
+    736
+   ],
+   "width_m": 0.57,
+   "depth_m": 0.911,
+   "height_m": 1.568,
+   "triangles": 8043,
+   "bytes": 480636,
+   "sha256": "4569733a3c537eb1546cb5904203a25766ee8c0d0e29eca57dcd063d4096ed49"
+  },
+  {
+   "id": "navigation-light",
+   "name": "Port lantern",
+   "design": "navigation-light",
+   "kind": "Lighting",
+   "file": "sets/asteria-deck/navigation-light.glb",
+   "picture": "sets/asteria-deck/navigation-light.jpg",
+   "picture_box": [
+    0,
+    0,
+    840,
+    672
+   ],
+   "width_m": 0.328,
+   "depth_m": 0.328,
+   "height_m": 0.576,
+   "triangles": 3808,
+   "bytes": 206572,
+   "sha256": "52ca8578a0c3dee2ab3154fd10cb42616ec8cd0f30032958a77336df355d0c8f"
+  },
+  {
+   "id": "deck-lantern",
+   "name": "Deck lantern",
+   "design": "deck-lantern",
+   "kind": "Lighting",
+   "file": "sets/asteria-deck/deck-lantern.glb",
+   "picture": "sets/asteria-deck/deck-lantern.jpg",
+   "picture_box": [
+    0,
+    0,
+    840,
+    672
+   ],
+   "width_m": 0.422,
+   "depth_m": 0.422,
+   "height_m": 2.664,
+   "triangles": 6592,
+   "bytes": 320680,
+   "sha256": "4ba059083ba561208dc8f4cfe94a486aa09ee1f291a7bf9c29b3be9eb4751c64"
+  },
+  {
+   "id": "flagstaff",
+   "name": "House flag",
+   "design": "flagstaff",
+   "kind": "Nautical",
+   "file": "sets/asteria-deck/flagstaff.glb",
+   "picture": "sets/asteria-deck/flagstaff.jpg",
+   "picture_box": [
+    0,
+    0,
+    840,
+    672
+   ],
+   "width_m": 1.686,
+   "depth_m": 0.288,
+   "height_m": 3.098,
+   "triangles": 5312,
+   "bytes": 538348,
+   "sha256": "0f4c12b6d8f80162e5813b023e73e26eada1fa8ef21d42b59d71717eeaa9cf75"
+  },
+  {
+   "id": "windlass",
+   "name": "Anchor windlass",
+   "design": "windlass",
+   "kind": "Nautical",
+   "file": "sets/asteria-deck/windlass.glb",
+   "picture": "sets/asteria-deck/windlass.jpg",
+   "picture_box": [
+    0,
+    0,
+    920,
+    736
+   ],
+   "width_m": 2.624,
+   "depth_m": 1.62186,
+   "height_m": 1.19849,
+   "triangles": 38846,
+   "bytes": 1785612,
+   "sha256": "0a32b0b92772bce43e4b0ca15c2078614be82ff8cda6ef852cc1c042fda1b2f6"
+  },
+  {
+   "id": "capstan",
+   "name": "Capstan",
+   "design": "capstan",
+   "kind": "Nautical",
+   "file": "sets/asteria-deck/capstan.glb",
+   "picture": "sets/asteria-deck/capstan.jpg",
+   "picture_box": [
+    0,
+    0,
+    920,
+    736
+   ],
+   "width_m": 0.938,
+   "depth_m": 0.938,
+   "height_m": 0.966,
+   "triangles": 11563,
+   "bytes": 542776,
+   "sha256": "21da9ba78d3eb4fbda5cbf7970c252a4c9e0bddc315f74381153513d5d46ec4e"
+  },
+  {
+   "id": "anchor",
+   "name": "Stock anchor",
+   "design": "anchor",
+   "kind": "Nautical",
+   "file": "sets/asteria-deck/anchor.glb",
+   "picture": "sets/asteria-deck/anchor.jpg",
+   "picture_box": [
+    0,
+    0,
+    840,
+    672
+   ],
+   "width_m": 1.49477,
+   "depth_m": 1.574,
+   "height_m": 1.82269,
+   "triangles": 2935,
+   "bytes": 230036,
+   "sha256": "781dbdfc69bcd9c5718267f75d70baf120ffd6bba9c5ed069629ed9546b72266"
+  },
+  {
+   "id": "chain",
+   "name": "Stud link chain",
+   "design": "chain",
+   "kind": "Nautical",
+   "file": "sets/asteria-deck/chain.glb",
+   "picture": "sets/asteria-deck/chain.jpg",
+   "picture_box": [
+    0,
+    0,
+    840,
+    672
+   ],
+   "width_m": 1.99657,
+   "depth_m": 0.15873,
+   "height_m": 0.15873,
+   "triangles": 5876,
+   "bytes": 302132,
+   "sha256": "09b36354cce450fc7fee74c438696f3a249fb8c77ba4538e0099d3caca925974"
+  },
+  {
+   "id": "rope-coil",
+   "name": "Coiled hawser",
+   "design": "rope-coil",
+   "kind": "Nautical",
+   "file": "sets/asteria-deck/rope-coil.glb",
+   "picture": "sets/asteria-deck/rope-coil.jpg",
+   "picture_box": [
+    0,
+    0,
+    840,
+    672
+   ],
+   "width_m": 1.11809,
+   "depth_m": 0.95121,
+   "height_m": 0.0432,
+   "triangles": 23924,
+   "bytes": 798768,
+   "sha256": "532bfadc71a36d5a2b32ef7726bcc16f9305fcec25e29af936a7759582473c7e"
+  },
+  {
+   "id": "mooring-bitts",
+   "name": "Mooring bitts",
+   "design": "mooring-bitts",
+   "kind": "Nautical",
+   "file": "sets/asteria-deck/mooring-bitts.glb",
+   "picture": "sets/asteria-deck/mooring-bitts.jpg",
+   "picture_box": [
+    0,
+    0,
+    840,
+    672
+   ],
+   "width_m": 0.9,
+   "depth_m": 0.42,
+   "height_m": 0.508,
+   "triangles": 3532,
+   "bytes": 201076,
+   "sha256": "b2206d7ef3bd22097f60e16e142c00da711ee94d61f41a72035e7ec9b499de28"
+  },
+  {
+   "id": "air-cowl",
+   "name": "Ventilator cowl",
+   "design": "air-cowl",
+   "kind": "Nautical",
+   "file": "sets/asteria-deck/air-cowl.glb",
+   "picture": "sets/asteria-deck/air-cowl.jpg",
+   "picture_box": [
+    0,
+    0,
+    920,
+    736
+   ],
+   "width_m": 0.972,
+   "depth_m": 0.87635,
+   "height_m": 2.427,
+   "triangles": 8512,
+   "bytes": 364132,
+   "sha256": "aa09766d6db53d8d2b46aba4d32ac375bee355986bb10017334b28bc4a2340c1"
+  },
+  {
+   "id": "skylight",
+   "name": "Deck skylight",
+   "design": "skylight",
+   "kind": "Nautical",
+   "file": "sets/asteria-deck/skylight.glb",
+   "picture": "sets/asteria-deck/skylight.jpg",
+   "picture_box": [
+    0,
+    0,
+    840,
+    672
+   ],
+   "width_m": 1.761,
+   "depth_m": 1.29066,
+   "height_m": 0.7195,
+   "triangles": 5344,
+   "bytes": 479836,
+   "sha256": "271e7134fdb3f7b4fba353076ad4e100d03b03ebe82b478cbca49ee784b2c9dd"
+  },
+  {
+   "id": "rail-section",
+   "name": "Teak handrail",
+   "design": "rail-section",
+   "kind": "Nautical",
+   "file": "sets/asteria-deck/rail-section.glb",
+   "picture": "sets/asteria-deck/rail-section.jpg",
+   "picture_box": [
+    0,
+    0,
+    840,
+    672
+   ],
+   "width_m": 2.172,
+   "depth_m": 0.16769,
+   "height_m": 1.114,
+   "triangles": 2364,
+   "bytes": 225880,
+   "sha256": "383302e3a22fc99c0f6db6fa48b85b860615ae8991da3a9e666ec4b0cf93d5d5"
+  },
+  {
+   "id": "foremast",
+   "name": "Foremast",
+   "design": "foremast",
+   "kind": "Nautical",
+   "file": "sets/asteria-deck/foremast.glb",
+   "picture": "sets/asteria-deck/foremast.jpg",
+   "picture_box": [
+    0,
+    0,
+    840,
+    672
+   ],
+   "width_m": 9.25382,
+   "depth_m": 1.444,
+   "height_m": 12.587,
+   "triangles": 7737,
+   "bytes": 587368,
+   "sha256": "42c79ab553e01f9d488acabfe601b78c146167d8b9982e6bd350a1b686a8b1af"
   }
  ],
  "stages": [
@@ -2249,6 +2649,86 @@
    "triangles": 561623,
    "bytes": 19036016,
    "sha256": "ede8c0a74d903b75cc88489bec4941d3ee7132d116b12b422bca75674c39c010"
+  },
+  {
+   "id": "asteria-deck",
+   "name": "Asteria foredeck with ocean",
+   "design": "asteria-deck",
+   "kind": "Stage",
+   "file": "sets/asteria-deck/asteria-deck.glb",
+   "picture": "sets/asteria-deck/wide.jpg",
+   "picture_box": [
+    0,
+    0,
+    1520,
+    904
+   ],
+   "width_m": 1258.09998,
+   "depth_m": 1258.00061,
+   "height_m": 778.0,
+   "triangles": 965487,
+   "bytes": 21176824,
+   "sha256": "9dc007f31b9b083b2c7781ea86ef3078530e976d597258caee082764ad10bece"
+  },
+  {
+   "id": "deck-only",
+   "name": "Dressed foredeck without sea",
+   "design": "deck-only",
+   "kind": "Stage",
+   "file": "sets/asteria-deck/deck-only.glb",
+   "picture": "sets/asteria-deck/deck.jpg",
+   "picture_box": [
+    0,
+    0,
+    1520,
+    904
+   ],
+   "width_m": 12.12838,
+   "depth_m": 24.38774,
+   "height_m": 19.887,
+   "triangles": 870026,
+   "bytes": 18160488,
+   "sha256": "767ba719f13eaad55fe10e85a29ae4b3da4f76b77a9dabea9c90a7dcc51a2c9a"
+  },
+  {
+   "id": "foredeck",
+   "name": "Bare foredeck and bridge",
+   "design": "foredeck",
+   "kind": "Stage",
+   "file": "sets/asteria-deck/foredeck.glb",
+   "picture": "sets/asteria-deck/empty.jpg",
+   "picture_box": [
+    0,
+    0,
+    1520,
+    904
+   ],
+   "width_m": 12.02209,
+   "depth_m": 24.38774,
+   "height_m": 18.292,
+   "triangles": 119091,
+   "bytes": 5431284,
+   "sha256": "523eb0c72384f65a454aedcbf0940c166ed9180a9d77ea555891cd127bc1a1df"
+  },
+  {
+   "id": "seascape",
+   "name": "Ocean and sky for the foredeck",
+   "design": "seascape",
+   "kind": "Stage",
+   "file": "sets/asteria-deck/seascape.glb",
+   "picture": "sets/asteria-deck/bow.jpg",
+   "picture_box": [
+    0,
+    0,
+    1520,
+    904
+   ],
+   "width_m": 1258.09998,
+   "depth_m": 1258.00061,
+   "height_m": 778.0,
+   "triangles": 95461,
+   "bytes": 3016384,
+   "sha256": "d708c3c94816a51b6591b5bd72c305842133cc3781002a2d9a1975376f1338f1"
   }
  ]
 }

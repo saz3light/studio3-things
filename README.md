@@ -1,12 +1,18 @@
 # Studio3 Things
 
-**110 free 3D things and an ocean liner stage for films, games, apps and pictures.**
+**130 free 3D things and two ocean liner sets for films, games, apps and pictures.**
 
-## New aboard the S.S. Asteria
+## New on deck
+
+[![The Asteria foredeck looking aft toward the bridge](sets/asteria-deck/deck.jpg)](sets/asteria-deck/)
+
+[Browse 20 deck props](sets/asteria-deck/) · [Deck with ocean](sets/asteria-deck/asteria-deck.glb) · [Deck without ocean](sets/asteria-deck/deck-only.glb) · [Bare stage](sets/asteria-deck/foredeck.glb)
+
+## Asteria • First class lounge
 
 [![First class lounge with a sea view](sets/asteria/room.jpg)](sets/asteria/)
 
-[See all ten new things](sets/asteria/) · [Furnished lounge](sets/asteria/furnished.glb) · [Empty lounge](sets/asteria/liner-lounge.glb)
+[Browse ten lounge props](sets/asteria/) · [Furnished lounge](sets/asteria/furnished.glb) · [Empty lounge](sets/asteria/liner-lounge.glb)
 
 ## The original collection
 
@@ -24,7 +30,7 @@ In a film it can be in the credits, in an app on the About page, in a video in t
 
 - **One thing:** click its name below, then the download button.
 - **Everything:** green **Code** button, **Download ZIP**.
-- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum. The two versions of the lounge are listed separately under `stages`.
+- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum. The stage files for the lounge and deck are listed separately under `stages`.
 
 ## Good to know
 
