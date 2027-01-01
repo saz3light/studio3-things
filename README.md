@@ -1,6 +1,12 @@
 # Studio3 Things
 
-**320 free 3D things, a Western game and six ocean liner sets for films, games, apps and pictures.**
+**370 free 3D things, a Western game and six ocean liner sets for films, games, apps and pictures.**
+
+## Red Mesa • General store
+
+[![Inside the general store](sets/red-mesa-store/store.jpg)](sets/red-mesa-store/)
+
+[Browse 50 general store pieces](sets/red-mesa-store/) · [Stocked store](sets/red-mesa-store/general-store.glb) · [Empty store](sets/red-mesa-store/store-shell.glb) · [Produce stand](sets/red-mesa-store/produce-stand.glb)
 
 ## Red Mesa • Sheriff’s office and jail
 
