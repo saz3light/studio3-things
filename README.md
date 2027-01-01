@@ -1,6 +1,12 @@
 # Studio3 Things
 
-**280 free 3D things, a Western game and six ocean liner sets for films, games, apps and pictures.**
+**320 free 3D things, a Western game and six ocean liner sets for films, games, apps and pictures.**
+
+## Red Mesa • Sheriff’s office and jail
+
+[![The booking desk and cell block](sets/red-mesa-sheriff/office.jpg)](sets/red-mesa-sheriff/)
+
+[Browse 40 sheriff’s office and jail pieces](sets/red-mesa-sheriff/) · [Furnished station](sets/red-mesa-sheriff/sheriff-office.glb) · [Jail](sets/red-mesa-sheriff/cell-block.glb) · [Booking desk](sets/red-mesa-sheriff/booking-desk.glb)
 
 ## Red Mesa • Western Showdown
 

@@ -6,7 +6,7 @@
  "units": "meters",
  "up": "Y",
  "front": "+Z",
- "count": 280,
+ "count": 320,
  "things": [
   {
    "id": "armchair-01",
@@ -5607,6 +5607,806 @@
    "triangles": 6996,
    "bytes": 391328,
    "sha256": "d02a8bda5da072fa82e7219d73be29eddac22ac22d66039e10f101a478390952"
+  },
+  {
+   "id": "law-front",
+   "name": "Sheriff\u2019s porch",
+   "design": "law-front",
+   "kind": "Building",
+   "file": "sets/red-mesa-sheriff/law-front.glb",
+   "picture": "sets/red-mesa-sheriff/law-front.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 7.732,
+   "depth_m": 2.341,
+   "height_m": 5.312,
+   "triangles": 9606,
+   "bytes": 2100496,
+   "sha256": "37be6768fb922c3ca8c4c8a6f9abc18dd94cdff1633008d16f8bd60ac6e29b58"
+  },
+  {
+   "id": "station-door",
+   "name": "Paneled door",
+   "design": "station-door",
+   "kind": "Building",
+   "file": "sets/red-mesa-sheriff/station-door.glb",
+   "picture": "sets/red-mesa-sheriff/station-door.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.074,
+   "depth_m": 0.368,
+   "height_m": 2.2605,
+   "triangles": 5047,
+   "bytes": 1473816,
+   "sha256": "f2843a2bea0605c62ba5f9bb21b34442ef89e2c0f220e7567d1e226c844f85cb"
+  },
+  {
+   "id": "sash-window",
+   "name": "Sash window",
+   "design": "sash-window",
+   "kind": "Building",
+   "file": "sets/red-mesa-sheriff/sash-window.glb",
+   "picture": "sets/red-mesa-sheriff/sash-window.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.145,
+   "depth_m": 0.365,
+   "height_m": 1.704,
+   "triangles": 792,
+   "bytes": 762660,
+   "sha256": "dd55064c542f829db48978d2367c62db60b14257a48c783861ce95a1b124fcf6"
+  },
+  {
+   "id": "jail-window",
+   "name": "Barred window",
+   "design": "jail-window",
+   "kind": "Building",
+   "file": "sets/red-mesa-sheriff/jail-window.glb",
+   "picture": "sets/red-mesa-sheriff/jail-window.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.39,
+   "depth_m": 0.27,
+   "height_m": 1.02,
+   "triangles": 8618,
+   "bytes": 1494448,
+   "sha256": "994abcf5e7407bc55ce2b1358951dec4013bf2631758118f1293aae096581b8c"
+  },
+  {
+   "id": "cell-front",
+   "name": "Iron cell front",
+   "design": "cell-front",
+   "kind": "Jail",
+   "file": "sets/red-mesa-sheriff/cell-front.glb",
+   "picture": "sets/red-mesa-sheriff/cell-front.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 3.339,
+   "depth_m": 0.13084,
+   "height_m": 2.79,
+   "triangles": 12094,
+   "bytes": 1277816,
+   "sha256": "437d13935716b13bfd48a6a8c962dcdbffddd8a81c819e22742e092a913bb4d8"
+  },
+  {
+   "id": "cell-door",
+   "name": "Cell gate",
+   "design": "cell-door",
+   "kind": "Jail",
+   "file": "sets/red-mesa-sheriff/cell-door.glb",
+   "picture": "sets/red-mesa-sheriff/cell-door.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.016,
+   "depth_m": 0.20722,
+   "height_m": 2.012,
+   "triangles": 5851,
+   "bytes": 1167004,
+   "sha256": "0774b7d814e40ad74c812097eabcf8b88863aa74daf1137d187db9a2b0a47b81"
+  },
+  {
+   "id": "iron-cot",
+   "name": "Iron cot",
+   "design": "iron-cot",
+   "kind": "Jail",
+   "file": "sets/red-mesa-sheriff/iron-cot.glb",
+   "picture": "sets/red-mesa-sheriff/iron-cot.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.89,
+   "depth_m": 2.06,
+   "height_m": 0.87077,
+   "triangles": 9130,
+   "bytes": 1528096,
+   "sha256": "f7805e3b98984ddb27b0aca14beb746d523f52a9fb222184c75b602b9bfacb4f"
+  },
+  {
+   "id": "jail-tick",
+   "name": "Striped mattress",
+   "design": "jail-tick",
+   "kind": "Jail",
+   "file": "sets/red-mesa-sheriff/jail-tick.glb",
+   "picture": "sets/red-mesa-sheriff/jail-tick.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.79389,
+   "depth_m": 1.935,
+   "height_m": 0.1675,
+   "triangles": 6700,
+   "bytes": 464232,
+   "sha256": "194263c0622719340535fc6da55e9454875872e23d2a432f2c6d097057064e2b"
+  },
+  {
+   "id": "cot-pillow",
+   "name": "Cot pillow",
+   "design": "cot-pillow",
+   "kind": "Jail",
+   "file": "sets/red-mesa-sheriff/cot-pillow.glb",
+   "picture": "sets/red-mesa-sheriff/cot-pillow.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.68793,
+   "depth_m": 0.38989,
+   "height_m": 0.22223,
+   "triangles": 4672,
+   "bytes": 149808,
+   "sha256": "77e2b0717e5032bbe59f67fa343675e58f69cdde3951a903a1c3feff7d98fb37"
+  },
+  {
+   "id": "camp-blanket",
+   "name": "Wool blanket",
+   "design": "camp-blanket",
+   "kind": "Jail",
+   "file": "sets/red-mesa-sheriff/camp-blanket.glb",
+   "picture": "sets/red-mesa-sheriff/camp-blanket.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.95222,
+   "depth_m": 1.38818,
+   "height_m": 0.33622,
+   "triangles": 25510,
+   "bytes": 882200,
+   "sha256": "2f84882eb4db5fdf78edde17ad46f49c6f38950774aa658e52ea538d535a0297"
+  },
+  {
+   "id": "water-pail",
+   "name": "Galvanized pail",
+   "design": "water-pail",
+   "kind": "Jail",
+   "file": "sets/red-mesa-sheriff/water-pail.glb",
+   "picture": "sets/red-mesa-sheriff/water-pail.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.35197,
+   "depth_m": 0.348,
+   "height_m": 0.429,
+   "triangles": 3069,
+   "bytes": 962360,
+   "sha256": "212446f2419df8954ee3c063bce57e3522eba3f9560363a6f704cc3b4ebd2169"
+  },
+  {
+   "id": "mess-bowl",
+   "name": "Tin bowl",
+   "design": "mess-bowl",
+   "kind": "Jail",
+   "file": "sets/red-mesa-sheriff/mess-bowl.glb",
+   "picture": "sets/red-mesa-sheriff/mess-bowl.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.25,
+   "depth_m": 0.25,
+   "height_m": 0.08192,
+   "triangles": 1244,
+   "bytes": 916396,
+   "sha256": "c679024c058576fa4689b802934ac8b7c577f003892903e295da515d39959d29"
+  },
+  {
+   "id": "tin-cup",
+   "name": "Tin cup",
+   "design": "tin-cup",
+   "kind": "Jail",
+   "file": "sets/red-mesa-sheriff/tin-cup.glb",
+   "picture": "sets/red-mesa-sheriff/tin-cup.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.13776,
+   "depth_m": 0.0976,
+   "height_m": 0.10173,
+   "triangles": 1515,
+   "bytes": 695196,
+   "sha256": "3566c6af526cdaa1505efdda658c5c8655aecb4e1f5a5bc4ffaef9f5c723d680"
+  },
+  {
+   "id": "cell-stool",
+   "name": "Three-leg stool",
+   "design": "cell-stool",
+   "kind": "Jail",
+   "file": "sets/red-mesa-sheriff/cell-stool.glb",
+   "picture": "sets/red-mesa-sheriff/cell-stool.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.40998,
+   "depth_m": 0.38806,
+   "height_m": 0.45187,
+   "triangles": 1371,
+   "bytes": 777700,
+   "sha256": "948018d4b63eae0a332d12b64b640188243d181aa18fcdef1599863bc1790efa"
+  },
+  {
+   "id": "cell-lamp",
+   "name": "Wall lantern",
+   "design": "cell-lamp",
+   "kind": "Lighting",
+   "file": "sets/red-mesa-sheriff/cell-lamp.glb",
+   "picture": "sets/red-mesa-sheriff/cell-lamp.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.26857,
+   "depth_m": 0.313,
+   "height_m": 0.54977,
+   "triangles": 3955,
+   "bytes": 1130636,
+   "sha256": "8985f03ebb3a208532894c6d246d58962c672e7ea8257f388e84d97d2e866af6"
+  },
+  {
+   "id": "law-desk",
+   "name": "Sheriff\u2019s desk",
+   "design": "law-desk",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/law-desk.glb",
+   "picture": "sets/red-mesa-sheriff/law-desk.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.94,
+   "depth_m": 0.92995,
+   "height_m": 0.81,
+   "triangles": 18428,
+   "bytes": 1343432,
+   "sha256": "1166aaff239d64748281abe902ac33340ddaf1c4393fc93eec32ca0bd0d5d00f"
+  },
+  {
+   "id": "law-chair",
+   "name": "Sheriff\u2019s chair",
+   "design": "law-chair",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/law-chair.glb",
+   "picture": "sets/red-mesa-sheriff/law-chair.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.636,
+   "depth_m": 0.61781,
+   "height_m": 1.18699,
+   "triangles": 11228,
+   "bytes": 1082044,
+   "sha256": "6c3db60e213ffb025fed6bd4a44aa7146aab03cd2ed0487ccaab5bc71eb67806"
+  },
+  {
+   "id": "desk-pad",
+   "name": "Leather blotter",
+   "design": "desk-pad",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/desk-pad.glb",
+   "picture": "sets/red-mesa-sheriff/desk-pad.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.802,
+   "depth_m": 0.493,
+   "height_m": 0.0195,
+   "triangles": 1413,
+   "bytes": 301260,
+   "sha256": "4663e8582131f520b0142c95f5576c70e333cc1bd0d41022f852c9113b57187a"
+  },
+  {
+   "id": "register",
+   "name": "Booking ledger",
+   "design": "register",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/register.glb",
+   "picture": "sets/red-mesa-sheriff/register.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.471,
+   "depth_m": 0.36588,
+   "height_m": 0.042,
+   "triangles": 1976,
+   "bytes": 554648,
+   "sha256": "6d26cce5280fe59fdf8d78e0b9c07792a2b40eb2aabd2eb55b116733004995e3"
+  },
+  {
+   "id": "inkstand",
+   "name": "Inkwell and pen",
+   "design": "inkstand",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/inkstand.glb",
+   "picture": "sets/red-mesa-sheriff/inkstand.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.37011,
+   "depth_m": 0.104,
+   "height_m": 0.15574,
+   "triangles": 2106,
+   "bytes": 490352,
+   "sha256": "a3b98de859caad1a0f6e61c50a7b42ab5eb5ca8f5b9e2b711bfd5be8277afdfa"
+  },
+  {
+   "id": "law-star",
+   "name": "Sheriff\u2019s star",
+   "design": "law-star",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/law-star.glb",
+   "picture": "sets/red-mesa-sheriff/law-star.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.07861,
+   "depth_m": 0.0896,
+   "height_m": 0.00807,
+   "triangles": 2728,
+   "bytes": 330628,
+   "sha256": "bad1204a5e87358c6eb1d71623771a17cd433f08902df0f9eac99c8ef8c9cddd"
+  },
+  {
+   "id": "station-keys",
+   "name": "Jail keys",
+   "design": "station-keys",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/station-keys.glb",
+   "picture": "sets/red-mesa-sheriff/station-keys.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.22097,
+   "depth_m": 0.212,
+   "height_m": 0.02435,
+   "triangles": 4948,
+   "bytes": 1111104,
+   "sha256": "4bab987c3e3d0b93ea786d7f08cd510bdbd0e045502f5628111e93528280d501"
+  },
+  {
+   "id": "hand-irons",
+   "name": "Handcuffs",
+   "design": "hand-irons",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/hand-irons.glb",
+   "picture": "sets/red-mesa-sheriff/hand-irons.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.332,
+   "depth_m": 0.105,
+   "height_m": 0.03098,
+   "triangles": 5895,
+   "bytes": 1124608,
+   "sha256": "6b0ddac8a5ceb992d9d4ab45ae41fd02be01ea2537f069024b5bcfa8e62050cd"
+  },
+  {
+   "id": "arrest-form",
+   "name": "Warrant",
+   "design": "arrest-form",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/arrest-form.glb",
+   "picture": "sets/red-mesa-sheriff/arrest-form.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.202,
+   "depth_m": 0.286,
+   "height_m": 0.0017,
+   "triangles": 46,
+   "bytes": 268268,
+   "sha256": "ca1678bf47331fd222b99a12f615645c0bf9652638de5288aa86564d10ca7dde"
+  },
+  {
+   "id": "seal-stamp",
+   "name": "Rubber stamp",
+   "design": "seal-stamp",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/seal-stamp.glb",
+   "picture": "sets/red-mesa-sheriff/seal-stamp.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.067,
+   "depth_m": 0.044,
+   "height_m": 0.091,
+   "triangles": 673,
+   "bytes": 499244,
+   "sha256": "947818f098efe2273a312ab4528167070a85f5d492589e6fdbc9518ceaf3b658"
+  },
+  {
+   "id": "county-safe",
+   "name": "County safe",
+   "design": "county-safe",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/county-safe.glb",
+   "picture": "sets/red-mesa-sheriff/county-safe.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.93,
+   "depth_m": 0.951,
+   "height_m": 1.3965,
+   "triangles": 9156,
+   "bytes": 1360888,
+   "sha256": "f097374ce6ec0942215ad6aa834dec1073048c4ac7a3d7b39bad9312a665bcf4"
+  },
+  {
+   "id": "case-files",
+   "name": "Records cabinet",
+   "design": "case-files",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/case-files.glb",
+   "picture": "sets/red-mesa-sheriff/case-files.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.519,
+   "depth_m": 0.5564,
+   "height_m": 2.0355,
+   "triangles": 13498,
+   "bytes": 1997652,
+   "sha256": "67d1143fb090c3e3f0ab6d165751fd11484c4766f8c8aaeac8fc8e2fc735e594"
+  },
+  {
+   "id": "dockets",
+   "name": "Tied case files",
+   "design": "dockets",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/dockets.glb",
+   "picture": "sets/red-mesa-sheriff/dockets.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.2472,
+   "depth_m": 0.32224,
+   "height_m": 0.10341,
+   "triangles": 630,
+   "bytes": 358164,
+   "sha256": "8d1b8c117b19cb18050b7ee8fa0fce57b632afa36af0603a401785a18c8fbf22"
+  },
+  {
+   "id": "telegraph",
+   "name": "Telegraph key",
+   "design": "telegraph",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/telegraph.glb",
+   "picture": "sets/red-mesa-sheriff/telegraph.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.328,
+   "depth_m": 0.148,
+   "height_m": 0.129,
+   "triangles": 5288,
+   "bytes": 1173192,
+   "sha256": "f60450c83268688b947d6a49247a84b54757c584035a0a2ba6cb36ec89fe3ba9"
+  },
+  {
+   "id": "regulator",
+   "name": "Pendulum clock",
+   "design": "regulator",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/regulator.glb",
+   "picture": "sets/red-mesa-sheriff/regulator.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.476,
+   "depth_m": 0.2585,
+   "height_m": 0.913,
+   "triangles": 1880,
+   "bytes": 935652,
+   "sha256": "f74a41508ea41eff5837e1cbe895bda5d1b3068d3e93895b45bfa96bdd2fed17"
+  },
+  {
+   "id": "county-map",
+   "name": "County map",
+   "design": "county-map",
+   "kind": "Decor",
+   "file": "sets/red-mesa-sheriff/county-map.glb",
+   "picture": "sets/red-mesa-sheriff/county-map.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.534,
+   "depth_m": 0.048,
+   "height_m": 1.20983,
+   "triangles": 589,
+   "bytes": 900912,
+   "sha256": "86dbf53f1f4cf1fe38125231b009c630b92e5c6900dc1d0758052e5465a02293"
+  },
+  {
+   "id": "notice-board",
+   "name": "Wanted board",
+   "design": "notice-board",
+   "kind": "Decor",
+   "file": "sets/red-mesa-sheriff/notice-board.glb",
+   "picture": "sets/red-mesa-sheriff/notice-board.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.546,
+   "depth_m": 0.105,
+   "height_m": 1.028,
+   "triangles": 1194,
+   "bytes": 1725636,
+   "sha256": "13659247a3fea870d636c0af244c621678cfe3c0ad00522c8dc8c75fd4624ff4"
+  },
+  {
+   "id": "peg-rail",
+   "name": "Coat hooks",
+   "design": "peg-rail",
+   "kind": "Decor",
+   "file": "sets/red-mesa-sheriff/peg-rail.glb",
+   "picture": "sets/red-mesa-sheriff/peg-rail.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.886,
+   "depth_m": 0.1795,
+   "height_m": 0.24906,
+   "triangles": 5001,
+   "bytes": 779596,
+   "sha256": "65773752ea0c1d0421c33e197041458b39576d274d7928e8874237c5502d7419"
+  },
+  {
+   "id": "station-bench",
+   "name": "Waiting bench",
+   "design": "station-bench",
+   "kind": "Furniture",
+   "file": "sets/red-mesa-sheriff/station-bench.glb",
+   "picture": "sets/red-mesa-sheriff/station-bench.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.742,
+   "depth_m": 0.50759,
+   "height_m": 0.97693,
+   "triangles": 616,
+   "bytes": 779060,
+   "sha256": "99787e05bfa9ca46c64d25e4b7d2f417d7759e14591bf77c973bb8d48cc39654"
+  },
+  {
+   "id": "potbelly",
+   "name": "Cast iron stove",
+   "design": "potbelly",
+   "kind": "Heating",
+   "file": "sets/red-mesa-sheriff/potbelly.glb",
+   "picture": "sets/red-mesa-sheriff/potbelly.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.662,
+   "depth_m": 0.77917,
+   "height_m": 3.17133,
+   "triangles": 8966,
+   "bytes": 1252332,
+   "sha256": "0c840ffecaa31892898d352dda2f1198bf70dc9810b9e2cdae42a8a921106e3a"
+  },
+  {
+   "id": "camp-coffee",
+   "name": "Coffee pot",
+   "design": "camp-coffee",
+   "kind": "Kitchen",
+   "file": "sets/red-mesa-sheriff/camp-coffee.glb",
+   "picture": "sets/red-mesa-sheriff/camp-coffee.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.35057,
+   "depth_m": 0.218,
+   "height_m": 0.279,
+   "triangles": 1993,
+   "bytes": 1279088,
+   "sha256": "5d72f3e24576f2987d891036db437a3d472b3df3da979c98f089e91a8ac86880"
+  },
+  {
+   "id": "fuel-bin",
+   "name": "Firewood basket",
+   "design": "fuel-bin",
+   "kind": "Heating",
+   "file": "sets/red-mesa-sheriff/fuel-bin.glb",
+   "picture": "sets/red-mesa-sheriff/fuel-bin.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.564,
+   "depth_m": 0.433,
+   "height_m": 0.55149,
+   "triangles": 6888,
+   "bytes": 1353736,
+   "sha256": "ffb46bd5eaaf29dde961f9c181e9d00aac079e0e1e4eed5fcbe9f198fc59e4c2"
+  },
+  {
+   "id": "floor-runner",
+   "name": "Woven rug",
+   "design": "floor-runner",
+   "kind": "Decor",
+   "file": "sets/red-mesa-sheriff/floor-runner.glb",
+   "picture": "sets/red-mesa-sheriff/floor-runner.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.52,
+   "depth_m": 2.48693,
+   "height_m": 0.00895,
+   "triangles": 1986,
+   "bytes": 780708,
+   "sha256": "1869a3ac853e899dfa496308b53cbfc435a00b5a95233264a6f341ffa34b6169"
+  },
+  {
+   "id": "station-sign",
+   "name": "County jail sign",
+   "design": "station-sign",
+   "kind": "Decor",
+   "file": "sets/red-mesa-sheriff/station-sign.glb",
+   "picture": "sets/red-mesa-sheriff/station-sign.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.685,
+   "depth_m": 0.117,
+   "height_m": 0.443,
+   "triangles": 222,
+   "bytes": 313504,
+   "sha256": "85826d96bc2c739d9cf2b90afb9ac09428bd782221f2dfe53cce352d238fa40f"
+  },
+  {
+   "id": "key-board",
+   "name": "Hook board",
+   "design": "key-board",
+   "kind": "Office",
+   "file": "sets/red-mesa-sheriff/key-board.glb",
+   "picture": "sets/red-mesa-sheriff/key-board.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.886,
+   "depth_m": 0.1795,
+   "height_m": 0.343,
+   "triangles": 10087,
+   "bytes": 1578552,
+   "sha256": "337c8094fdb21ca7c06533ed57bd0aa7f69df4a9a27a5b4ade140f4ea1f15c40"
   }
  ],
  "stages": [
@@ -6149,6 +6949,106 @@
    "triangles": 74281,
    "bytes": 1683632,
    "sha256": "be165f67901ce51dbdad1293bdd9a3f9d03ff54732ce25edeea3773e7cd1d412"
+  },
+  {
+   "id": "sheriff-office",
+   "name": "Sheriff\u2019s office and jail",
+   "design": "sheriff-office",
+   "kind": "Stage",
+   "file": "sets/red-mesa-sheriff/sheriff-office.glb",
+   "picture": "sets/red-mesa-sheriff/office.jpg",
+   "picture_box": [
+    0,
+    0,
+    1640,
+    1066
+   ],
+   "width_m": 7.732,
+   "depth_m": 10.661,
+   "height_m": 5.312,
+   "triangles": 392645,
+   "bytes": 17628080,
+   "sha256": "94bc9e55f11c86262366148ae1bcb7ff70df19b19c7f7356062f951bf9e26a9f"
+  },
+  {
+   "id": "empty-station",
+   "name": "Unfurnished station",
+   "design": "empty-station",
+   "kind": "Stage",
+   "file": "sets/red-mesa-sheriff/empty-station.glb",
+   "picture": "sets/red-mesa-sheriff/bare.jpg",
+   "picture_box": [
+    0,
+    0,
+    1200,
+    780
+   ],
+   "width_m": 7.732,
+   "depth_m": 10.661,
+   "height_m": 5.312,
+   "triangles": 150350,
+   "bytes": 8540908,
+   "sha256": "870796ef2a8e9c24462821404d90a48115024b6e17b37a2a901ca9d2898b7139"
+  },
+  {
+   "id": "booking-desk",
+   "name": "Booking desk and chair",
+   "design": "booking-desk",
+   "kind": "Stage",
+   "file": "sets/red-mesa-sheriff/booking-desk.glb",
+   "picture": "sets/red-mesa-sheriff/desk.jpg",
+   "picture_box": [
+    0,
+    0,
+    1200,
+    780
+   ],
+   "width_m": 1.94,
+   "depth_m": 1.65079,
+   "height_m": 1.401,
+   "triangles": 62419,
+   "bytes": 4457840,
+   "sha256": "1b72f1b8bcb9a6ff21f1952f9c1a55bc984d732ff8a2cbdd80cef240c408ce4f"
+  },
+  {
+   "id": "cell-block",
+   "name": "Two furnished cells and open office floor",
+   "design": "cell-block",
+   "kind": "Stage",
+   "file": "sets/red-mesa-sheriff/cell-block.glb",
+   "picture": "sets/red-mesa-sheriff/cells.jpg",
+   "picture_box": [
+    0,
+    0,
+    1640,
+    1066
+   ],
+   "width_m": 7.485,
+   "depth_m": 8.449,
+   "height_m": 3.468,
+   "triangles": 238247,
+   "bytes": 9090540,
+   "sha256": "6f1b3bbf9907dff76d71bafc325684b5b1b26ff17f983dd558cfc39d1572330d"
+  },
+  {
+   "id": "stove-corner",
+   "name": "Stove and coffee pot",
+   "design": "stove-corner",
+   "kind": "Stage",
+   "file": "sets/red-mesa-sheriff/stove-corner.glb",
+   "picture": "sets/red-mesa-sheriff/corner.jpg",
+   "picture_box": [
+    0,
+    0,
+    1200,
+    780
+   ],
+   "width_m": 0.81483,
+   "depth_m": 1.37113,
+   "height_m": 3.17133,
+   "triangles": 17847,
+   "bytes": 2064012,
+   "sha256": "bd1685e2ed089fa20f7db8e645b36a416a4bcf5b679cf2f665ca0b992acee192"
   }
  ]
 }
