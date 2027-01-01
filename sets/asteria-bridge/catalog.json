@@ -1,0 +1,814 @@
+{
+ "name": "Asteria \u2022 Ship\u2019s bridge",
+ "version": 1,
+ "license": "CC-BY-4.0",
+ "credit": "3D things by Studio3 (saz3.com)",
+ "units": "meters",
+ "up": "Y",
+ "front": "+Z",
+ "count": 35,
+ "things": [
+  {
+   "id": "ship-wheel",
+   "name": "Teak wheel",
+   "design": "ship-wheel",
+   "kind": "Steering",
+   "file": "ship-wheel.glb",
+   "picture": "ship-wheel.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.39615,
+   "depth_m": 0.2075,
+   "height_m": 1.468,
+   "triangles": 34047,
+   "bytes": 1220180,
+   "sha256": "ce5e6e4a36225d75a5a9c9d1b29b7773e0cb127ad84e09800232e57556100bb6"
+  },
+  {
+   "id": "helm",
+   "name": "Steering pedestal",
+   "design": "helm",
+   "kind": "Steering",
+   "file": "helm.glb",
+   "picture": "helm.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.628,
+   "depth_m": 0.7055,
+   "height_m": 1.267,
+   "triangles": 12711,
+   "bytes": 653020,
+   "sha256": "6890e3971d13f65b8c9902820ecd75fae6b3a1da9c14e628f299c2a7e4028ed9"
+  },
+  {
+   "id": "foot-grating",
+   "name": "Helm grating",
+   "design": "foot-grating",
+   "kind": "Steering",
+   "file": "foot-grating.glb",
+   "picture": "foot-grating.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.523,
+   "depth_m": 1.052,
+   "height_m": 0.088,
+   "triangles": 9768,
+   "bytes": 777588,
+   "sha256": "bb6e07229b91941772a6807b0586d4ffe39a33e93e06149771496079efd0a7ad"
+  },
+  {
+   "id": "binnacle",
+   "name": "Steering compass",
+   "design": "binnacle",
+   "kind": "Navigation",
+   "file": "binnacle.glb",
+   "picture": "binnacle.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.868,
+   "depth_m": 0.486,
+   "height_m": 1.382,
+   "triangles": 17508,
+   "bytes": 1395136,
+   "sha256": "34a59938aea056b918d50d198bdf5d85a7cfc4926925037f0d8768ea04317b32"
+  },
+  {
+   "id": "engine-order",
+   "name": "Engine telegraph",
+   "design": "engine-order",
+   "kind": "Communication",
+   "file": "engine-order.glb",
+   "picture": "engine-order.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.75208,
+   "depth_m": 0.69,
+   "height_m": 1.556,
+   "triangles": 29446,
+   "bytes": 1607576,
+   "sha256": "ca632b6cfcd9919b6c8b6c8379dbddedf9e8ea3920496e149afd444393abb25e"
+  },
+  {
+   "id": "voice-pipe",
+   "name": "Speaking tube",
+   "design": "voice-pipe",
+   "kind": "Communication",
+   "file": "voice-pipe.glb",
+   "picture": "voice-pipe.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.268,
+   "depth_m": 0.45577,
+   "height_m": 1.5048,
+   "triangles": 11022,
+   "bytes": 490828,
+   "sha256": "43166fb5e3c7df4d59a4f640c5f7f42a89931740b9ab23cfad63a17c73036018"
+  },
+  {
+   "id": "pelorus",
+   "name": "Bearing instrument",
+   "design": "pelorus",
+   "kind": "Navigation",
+   "file": "pelorus.glb",
+   "picture": "pelorus.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.516,
+   "depth_m": 0.516,
+   "height_m": 1.34788,
+   "triangles": 10515,
+   "bytes": 1027532,
+   "sha256": "c8453e584cce08c608ace832d38f47f16b5a899e898cd0f9e5048b7e3a28356e"
+  },
+  {
+   "id": "watch-stool",
+   "name": "Watch stool",
+   "design": "watch-stool",
+   "kind": "Furniture",
+   "file": "watch-stool.glb",
+   "picture": "watch-stool.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.46,
+   "depth_m": 0.46,
+   "height_m": 0.781,
+   "triangles": 5868,
+   "bytes": 471688,
+   "sha256": "75d42dac3c4ba563cc9ee4e5e05891d75bc2062eb63866306443a1d323e221f9"
+  },
+  {
+   "id": "rudder",
+   "name": "Rudder indicator",
+   "design": "rudder",
+   "kind": "Steering",
+   "file": "rudder.glb",
+   "picture": "rudder.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.466,
+   "depth_m": 0.1885,
+   "height_m": 0.466,
+   "triangles": 7839,
+   "bytes": 1009028,
+   "sha256": "34311b9c5e1c4fed258843ab96d2b446ce634a575d38ad2e33628ee893781ee1"
+  },
+  {
+   "id": "revolutions",
+   "name": "Revolution counter",
+   "design": "revolutions",
+   "kind": "Engineering",
+   "file": "revolutions.glb",
+   "picture": "revolutions.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.466,
+   "depth_m": 0.1885,
+   "height_m": 0.466,
+   "triangles": 7390,
+   "bytes": 754860,
+   "sha256": "56b22893bf18431b409297e6f29972fce6627695c5043c524790d25f0fef5ccf"
+  },
+  {
+   "id": "bridge-clock",
+   "name": "Bridge clock",
+   "design": "bridge-clock",
+   "kind": "Instruments",
+   "file": "bridge-clock.glb",
+   "picture": "bridge-clock.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.466,
+   "depth_m": 0.195,
+   "height_m": 0.466,
+   "triangles": 8558,
+   "bytes": 979848,
+   "sha256": "8c77f42a5f9ea2a0a4d63ae6b39298350218e1d3ad21b320a7ac99074c6cb600"
+  },
+  {
+   "id": "barometer",
+   "name": "Aneroid barometer",
+   "design": "barometer",
+   "kind": "Instruments",
+   "file": "barometer.glb",
+   "picture": "barometer.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.466,
+   "depth_m": 0.2185,
+   "height_m": 0.466,
+   "triangles": 8237,
+   "bytes": 1012568,
+   "sha256": "34bc92b0b3d88fb100106f2850c298aa5e8539df6fe17f304d50b36090f9cb8c"
+  },
+  {
+   "id": "clinometer",
+   "name": "Heel indicator",
+   "design": "clinometer",
+   "kind": "Instruments",
+   "file": "clinometer.glb",
+   "picture": "clinometer.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.466,
+   "depth_m": 0.194,
+   "height_m": 0.466,
+   "triangles": 8216,
+   "bytes": 991360,
+   "sha256": "c5cb6a7ee26800832ba9a6a3b858a69266486e0dd208c3b42a1c1bacd887fdaa"
+  },
+  {
+   "id": "telephone",
+   "name": "Wall telephone",
+   "design": "telephone",
+   "kind": "Communication",
+   "file": "telephone.glb",
+   "picture": "telephone.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.61222,
+   "depth_m": 0.3365,
+   "height_m": 0.77865,
+   "triangles": 8352,
+   "bytes": 733812,
+   "sha256": "7651de3b12c0dbdfa41caff0e38f7af868f0f6b82d344f66c97720b6843d7054"
+  },
+  {
+   "id": "alarm-board",
+   "name": "Alarm panel",
+   "design": "alarm-board",
+   "kind": "Communication",
+   "file": "alarm-board.glb",
+   "picture": "alarm-board.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.736,
+   "depth_m": 0.22951,
+   "height_m": 0.407,
+   "triangles": 9268,
+   "bytes": 673404,
+   "sha256": "76f60ab9025074df62f8667a37133c81a9c04da48fa96f18f052ed1429cf1006"
+  },
+  {
+   "id": "chart-desk",
+   "name": "Chart table",
+   "design": "chart-desk",
+   "kind": "Furniture",
+   "file": "chart-desk.glb",
+   "picture": "chart-desk.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 2.0,
+   "depth_m": 0.9419,
+   "height_m": 1.10888,
+   "triangles": 20441,
+   "bytes": 1282908,
+   "sha256": "45cbd60fb069b66f9211e6c068f2cd95c2bc99c71232b407355514a349d7ea47"
+  },
+  {
+   "id": "coast-chart",
+   "name": "Coastal chart",
+   "design": "coast-chart",
+   "kind": "Navigation",
+   "file": "coast-chart.glb",
+   "picture": "coast-chart.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.944,
+   "depth_m": 0.617,
+   "height_m": 0.0254,
+   "triangles": 10240,
+   "bytes": 1131252,
+   "sha256": "6f52264f2cd27d41bbaa784ef557bf65dac5150c1d70516dc4c62346f7883fe6"
+  },
+  {
+   "id": "dividers",
+   "name": "Chart dividers",
+   "design": "dividers",
+   "kind": "Navigation",
+   "file": "dividers.glb",
+   "picture": "dividers.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.13799,
+   "depth_m": 0.24188,
+   "height_m": 0.022,
+   "triangles": 2014,
+   "bytes": 142172,
+   "sha256": "a9a601bd6e6892fd0f9d74a9ab8cd8ea7e844aa16a1e36efa3480fc1d589f743"
+  },
+  {
+   "id": "parallel-rule",
+   "name": "Parallel rulers",
+   "design": "parallel-rule",
+   "kind": "Navigation",
+   "file": "parallel-rule.glb",
+   "picture": "parallel-rule.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.397,
+   "depth_m": 0.15,
+   "height_m": 0.022,
+   "triangles": 2741,
+   "bytes": 382476,
+   "sha256": "738ef4a7cbabf448f02822f97f1258002cec62bd7efefce4f9f9cb25ecb2afeb"
+  },
+  {
+   "id": "grease-pencil",
+   "name": "Chart pencil",
+   "design": "grease-pencil",
+   "kind": "Stationery",
+   "file": "grease-pencil.glb",
+   "picture": "grease-pencil.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.171,
+   "depth_m": 0.0106,
+   "height_m": 0.0106,
+   "triangles": 653,
+   "bytes": 187624,
+   "sha256": "2c4454bd4cce6b12210a3be9f423639fefa8c0c5468b174a39dd79b8383b438c"
+  },
+  {
+   "id": "sextant",
+   "name": "Brass sextant",
+   "design": "sextant",
+   "kind": "Navigation",
+   "file": "sextant.glb",
+   "picture": "sextant.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.2516,
+   "depth_m": 0.23,
+   "height_m": 0.096,
+   "triangles": 16976,
+   "bytes": 793724,
+   "sha256": "8e5a6ebb8648cc3cb67cbd22c30d651a9c9f4d103855e0f73aa746c7fc96b619"
+  },
+  {
+   "id": "chronometer",
+   "name": "Box chronometer",
+   "design": "chronometer",
+   "kind": "Navigation",
+   "file": "chronometer.glb",
+   "picture": "chronometer.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.278,
+   "depth_m": 0.291,
+   "height_m": 0.414,
+   "triangles": 8406,
+   "bytes": 1346236,
+   "sha256": "dc12f6cd7eca135227bc51614e9a30dc827dc5e67c52f27eac2cc91f0c36b816"
+  },
+  {
+   "id": "bridge-log",
+   "name": "Open logbook",
+   "design": "bridge-log",
+   "kind": "Stationery",
+   "file": "bridge-log.glb",
+   "picture": "bridge-log.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.477,
+   "depth_m": 0.36729,
+   "height_m": 0.062,
+   "triangles": 1148,
+   "bytes": 800812,
+   "sha256": "eeb5d32501acb04745866ce961deb921dc4400350b66f3f4f6726cd2d91570e8"
+  },
+  {
+   "id": "task-light",
+   "name": "Chart lamp",
+   "design": "task-light",
+   "kind": "Lighting",
+   "file": "task-light.glb",
+   "picture": "task-light.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.387,
+   "depth_m": 0.38099,
+   "height_m": 0.47789,
+   "triangles": 5774,
+   "bytes": 281360,
+   "sha256": "f68e182cd173520e8f8f189ef1eca6deb77f09d6380d1b88d8ef31eb529a6acf"
+  },
+  {
+   "id": "spyglass",
+   "name": "Draw telescope",
+   "design": "spyglass",
+   "kind": "Navigation",
+   "file": "spyglass.glb",
+   "picture": "spyglass.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.60342,
+   "depth_m": 0.08,
+   "height_m": 0.08,
+   "triangles": 9525,
+   "bytes": 567336,
+   "sha256": "020817ea4de7c84ec37d7acf9314c2287802ddba51fb080a52b04805dd1d6b01"
+  },
+  {
+   "id": "code-book",
+   "name": "Signal book",
+   "design": "code-book",
+   "kind": "Communication",
+   "file": "code-book.glb",
+   "picture": "code-book.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.18321,
+   "depth_m": 0.243,
+   "height_m": 0.066,
+   "triangles": 3145,
+   "bytes": 380096,
+   "sha256": "fd1c79c2adac82b0d7548309d37a0ca3bbeed1662e30a7d6915356ef117368b3"
+  },
+  {
+   "id": "flag-locker",
+   "name": "Signal locker",
+   "design": "flag-locker",
+   "kind": "Furniture",
+   "file": "flag-locker.glb",
+   "picture": "flag-locker.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.512,
+   "depth_m": 0.53913,
+   "height_m": 1.475,
+   "triangles": 57101,
+   "bytes": 2373816,
+   "sha256": "db79f66b6cdc92c0f09440af3254b5326b04d3a6bf9a3766fd74a39351a34362"
+  },
+  {
+   "id": "hand-lamp",
+   "name": "Signal lantern",
+   "design": "hand-lamp",
+   "kind": "Lighting",
+   "file": "hand-lamp.glb",
+   "picture": "hand-lamp.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.27393,
+   "depth_m": 0.26846,
+   "height_m": 0.484,
+   "triangles": 10576,
+   "bytes": 486800,
+   "sha256": "9423ee353b33972c85ae42d27ef49d365201d4a58e6774e9987063ba766dd4ed"
+  },
+  {
+   "id": "megaphone",
+   "name": "Hailing trumpet",
+   "design": "megaphone",
+   "kind": "Communication",
+   "file": "megaphone.glb",
+   "picture": "megaphone.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.31783,
+   "depth_m": 0.306,
+   "height_m": 0.48285,
+   "triangles": 4144,
+   "bytes": 311024,
+   "sha256": "5c28c1940f9b2226761fb5491808066f96d5c09e19e6da55d4fd101c6a8aa250"
+  },
+  {
+   "id": "life-belt",
+   "name": "Cork life belt",
+   "design": "life-belt",
+   "kind": "Safety",
+   "file": "life-belt.glb",
+   "picture": "life-belt.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.26681,
+   "depth_m": 0.1725,
+   "height_m": 0.68174,
+   "triangles": 15307,
+   "bytes": 1027720,
+   "sha256": "61ea1f86d0537e92f5fa1703520ca8171e968229c58f9cdf3d1b27c00934e48b"
+  },
+  {
+   "id": "bridge-door",
+   "name": "Wing door",
+   "design": "bridge-door",
+   "kind": "Architecture",
+   "file": "bridge-door.glb",
+   "picture": "bridge-door.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.194,
+   "depth_m": 0.31339,
+   "height_m": 2.537,
+   "triangles": 8238,
+   "bytes": 916184,
+   "sha256": "9d7606bdc5ad11bb0d4168f000df71d887001738fc15a7d0d90929a402665496"
+  },
+  {
+   "id": "bridge-window",
+   "name": "Bridge window",
+   "design": "bridge-window",
+   "kind": "Architecture",
+   "file": "bridge-window.glb",
+   "picture": "bridge-window.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.2,
+   "depth_m": 0.3365,
+   "height_m": 1.496,
+   "triangles": 5492,
+   "bytes": 565600,
+   "sha256": "9f7ed21e3a42f5b9c449bf73d0383a64bbec699d00191f8e0d2b8c80dddf8410"
+  },
+  {
+   "id": "cage-light",
+   "name": "Guarded light",
+   "design": "cage-light",
+   "kind": "Lighting",
+   "file": "cage-light.glb",
+   "picture": "cage-light.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.312,
+   "depth_m": 0.3195,
+   "height_m": 0.42,
+   "triangles": 7512,
+   "bytes": 344544,
+   "sha256": "644db31255c255b22d9cc12eed404d3f893f0cf9cd03e3057caa93634f964250"
+  },
+  {
+   "id": "bridge-sign",
+   "name": "Bridge plaque",
+   "design": "bridge-sign",
+   "kind": "Architecture",
+   "file": "bridge-sign.glb",
+   "picture": "bridge-sign.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.886,
+   "depth_m": 0.082,
+   "height_m": 0.321,
+   "triangles": 1742,
+   "bytes": 317976,
+   "sha256": "60e9f5fac54a50a73da68e8f1674c725009445ce53dfd64fb6c4fb90fdaff6dc"
+  },
+  {
+   "id": "bridge-rail",
+   "name": "Grab rail",
+   "design": "bridge-rail",
+   "kind": "Architecture",
+   "file": "bridge-rail.glb",
+   "picture": "bridge-rail.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.204,
+   "depth_m": 0.1965,
+   "height_m": 0.11,
+   "triangles": 4617,
+   "bytes": 252248,
+   "sha256": "b58d67951e86b6ebf1b8f0298c0763e4eb28ebb1726ae1628feb08c68235a22b"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ships-bridge",
+   "name": "Ship\u2019s bridge",
+   "design": "ships-bridge",
+   "kind": "Stage",
+   "file": "ships-bridge.glb",
+   "picture": "bridge.jpg",
+   "picture_box": [
+    0,
+    0,
+    1520,
+    944
+   ],
+   "width_m": 52.0,
+   "depth_m": 52.0,
+   "height_m": 19.6,
+   "triangles": 679632,
+   "bytes": 22571180,
+   "sha256": "95ce10bde00ea2d306c0b13a63036f4fa71cb0daca5b102de6651a9220a9f7bc"
+  },
+  {
+   "id": "bridge-shell",
+   "name": "Empty wheelhouse",
+   "design": "bridge-shell",
+   "kind": "Stage",
+   "file": "bridge-shell.glb",
+   "picture": "empty.jpg",
+   "picture_box": [
+    0,
+    0,
+    1220,
+    758
+   ],
+   "width_m": 52.0,
+   "depth_m": 52.0,
+   "height_m": 19.6,
+   "triangles": 271713,
+   "bytes": 5249760,
+   "sha256": "54cd64d8759a236577610369e01b8ee05157bb7f679746e6a001cc3b4f965510"
+  },
+  {
+   "id": "helm-station",
+   "name": "Helm station",
+   "design": "helm-station",
+   "kind": "Stage",
+   "file": "helm-station.glb",
+   "picture": "wheelhouse.jpg",
+   "picture_box": [
+    0,
+    0,
+    1220,
+    758
+   ],
+   "width_m": 4.97174,
+   "depth_m": 2.604,
+   "height_m": 1.763,
+   "triangles": 154970,
+   "bytes": 4987660,
+   "sha256": "2308d02090ebe7666ddb9c8247408517028ca403260bc24fbe103412c71e9186"
+  },
+  {
+   "id": "plotting-station",
+   "name": "Plotting station",
+   "design": "plotting-station",
+   "kind": "Stage",
+   "file": "plotting-station.glb",
+   "picture": "charts.jpg",
+   "picture_box": [
+    0,
+    0,
+    1220,
+    842
+   ],
+   "width_m": 2.0,
+   "depth_m": 1.659,
+   "height_m": 1.43589,
+   "triangles": 83786,
+   "bytes": 5687020,
+   "sha256": "ca2a2c348ffc8351afacaee533a7c74982b776b74b1c5549adbe32e24ae03c37"
+  },
+  {
+   "id": "signal-station",
+   "name": "Signal station",
+   "design": "signal-station",
+   "kind": "Stage",
+   "file": "signal-station.glb",
+   "picture": "signals.jpg",
+   "picture_box": [
+    0,
+    0,
+    1220,
+    842
+   ],
+   "width_m": 1.512,
+   "depth_m": 0.69951,
+   "height_m": 1.959,
+   "triangles": 90273,
+   "bytes": 3922888,
+   "sha256": "0305bb1f2b4a92a6563817bcc0ee25a5e09fdf354cfa7616e78fbd1bb32814fc"
+  }
+ ]
+}
