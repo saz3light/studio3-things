@@ -6,7 +6,7 @@
  "units": "meters",
  "up": "Y",
  "front": "+Z",
- "count": 180,
+ "count": 215,
  "things": [
   {
    "id": "armchair-01",
@@ -3607,6 +3607,706 @@
    "triangles": 3224,
    "bytes": 176616,
    "sha256": "70e4f73fb6fd24dccbcee7bd922c8eb74fd6a7d43141344687926467099e83b5"
+  },
+  {
+   "id": "berth",
+   "name": "Carved bedstead",
+   "design": "berth",
+   "kind": "Furniture",
+   "file": "sets/asteria-cabin/berth.glb",
+   "picture": "sets/asteria-cabin/berth.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.912,
+   "depth_m": 2.361,
+   "height_m": 1.57828,
+   "triangles": 50736,
+   "bytes": 2046608,
+   "sha256": "b65f049d73fe35c5159241bef7eca2b912c6ac58b72faa5123bcbb6516609cb6"
+  },
+  {
+   "id": "tick",
+   "name": "Piped mattress",
+   "design": "tick",
+   "kind": "Bedding",
+   "file": "sets/asteria-cabin/tick.glb",
+   "picture": "sets/asteria-cabin/tick.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.66588,
+   "depth_m": 2.0218,
+   "height_m": 0.232,
+   "triangles": 2348,
+   "bytes": 167824,
+   "sha256": "6c30f0cc928cd875c963896fccdb61dc4ab8af40c6293231c587f6f55aa669c6"
+  },
+  {
+   "id": "goose-down",
+   "name": "Down pillow",
+   "design": "goose-down",
+   "kind": "Bedding",
+   "file": "sets/asteria-cabin/goose-down.glb",
+   "picture": "sets/asteria-cabin/goose-down.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.76344,
+   "depth_m": 0.51852,
+   "height_m": 0.23296,
+   "triangles": 8888,
+   "bytes": 297936,
+   "sha256": "19cd93c55952c306474a70960de208ab1a7d7399b52c96d66829e3d9b724d5b1"
+  },
+  {
+   "id": "eiderdown",
+   "name": "Ivory quilt",
+   "design": "eiderdown",
+   "kind": "Bedding",
+   "file": "sets/asteria-cabin/eiderdown.glb",
+   "picture": "sets/asteria-cabin/eiderdown.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.93229,
+   "depth_m": 1.57376,
+   "height_m": 0.54979,
+   "triangles": 28112,
+   "bytes": 891168,
+   "sha256": "c69fdede73f7fcd028ab40929f1c0bc304e33be9969dafddda758245bb92d1a8"
+  },
+  {
+   "id": "silk-runner",
+   "name": "Brocade throw",
+   "design": "silk-runner",
+   "kind": "Bedding",
+   "file": "sets/asteria-cabin/silk-runner.glb",
+   "picture": "sets/asteria-cabin/silk-runner.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 2.05094,
+   "depth_m": 0.528,
+   "height_m": 0.68403,
+   "triangles": 14056,
+   "bytes": 626208,
+   "sha256": "42bb4a1437f5c75418692ff859fb08663eb402ff756b91e5f1f094a4e7c1a614"
+  },
+  {
+   "id": "neck-roll",
+   "name": "Silk bolster",
+   "design": "neck-roll",
+   "kind": "Bedding",
+   "file": "sets/asteria-cabin/neck-roll.glb",
+   "picture": "sets/asteria-cabin/neck-roll.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.913,
+   "depth_m": 0.25,
+   "height_m": 0.25,
+   "triangles": 4281,
+   "bytes": 515052,
+   "sha256": "75032bc26b934fd7b5f077d215544437cd35c1856249d178744a2d5feeea89ec"
+  },
+  {
+   "id": "nightstand",
+   "name": "Bedside cabinet",
+   "design": "nightstand",
+   "kind": "Furniture",
+   "file": "sets/asteria-cabin/nightstand.glb",
+   "picture": "sets/asteria-cabin/nightstand.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.579,
+   "depth_m": 0.5029,
+   "height_m": 0.708,
+   "triangles": 10026,
+   "bytes": 747176,
+   "sha256": "283e79e155d695b08eab2a69f56f2fcc376d66519375ca3ebfc4ea909f8e1fd8"
+  },
+  {
+   "id": "pearl-lamp",
+   "name": "Porcelain lamp",
+   "design": "pearl-lamp",
+   "kind": "Lighting",
+   "file": "sets/asteria-cabin/pearl-lamp.glb",
+   "picture": "sets/asteria-cabin/pearl-lamp.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.34593,
+   "depth_m": 0.34594,
+   "height_m": 0.543,
+   "triangles": 17428,
+   "bytes": 623572,
+   "sha256": "9ba396ea3a86e1302fa15a24901ff70cd943cad4d01c31c8c5bc3dfe33dd170a"
+  },
+  {
+   "id": "travel-clock",
+   "name": "Carriage clock",
+   "design": "travel-clock",
+   "kind": "Decor",
+   "file": "sets/asteria-cabin/travel-clock.glb",
+   "picture": "sets/asteria-cabin/travel-clock.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.151,
+   "depth_m": 0.0985,
+   "height_m": 0.206,
+   "triangles": 3024,
+   "bytes": 345716,
+   "sha256": "3283932f657bb2e2773aee2c9b121cf71c3a0e3209253356e43a4f0e88f75083"
+  },
+  {
+   "id": "novel",
+   "name": "Clothbound book",
+   "design": "novel",
+   "kind": "Decor",
+   "file": "sets/asteria-cabin/novel.glb",
+   "picture": "sets/asteria-cabin/novel.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.17175,
+   "depth_m": 0.25,
+   "height_m": 0.04235,
+   "triangles": 2044,
+   "bytes": 553992,
+   "sha256": "181234b932ae305cd4a43bb77ed6a1b1cb8e936a55a71c5f4ae59dc2aa23a4bd"
+  },
+  {
+   "id": "bureau",
+   "name": "Writing desk",
+   "design": "bureau",
+   "kind": "Furniture",
+   "file": "sets/asteria-cabin/bureau.glb",
+   "picture": "sets/asteria-cabin/bureau.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.476,
+   "depth_m": 0.6874,
+   "height_m": 0.9885,
+   "triangles": 17503,
+   "bytes": 1093408,
+   "sha256": "3fb6c5a15ad929041599a2c380276623448348c55a55d2ee3247bda902b885f7"
+  },
+  {
+   "id": "lyre-chair",
+   "name": "Lyre chair",
+   "design": "lyre-chair",
+   "kind": "Furniture",
+   "file": "sets/asteria-cabin/lyre-chair.glb",
+   "picture": "sets/asteria-cabin/lyre-chair.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.48991,
+   "depth_m": 0.49746,
+   "height_m": 0.9775,
+   "triangles": 7908,
+   "bytes": 628852,
+   "sha256": "cff075207779d3e564861f91846be4e1ccb4ede0f2254dbdf4ad7795ec2690cf"
+  },
+  {
+   "id": "blotter",
+   "name": "Writing pad",
+   "design": "blotter",
+   "kind": "Stationery",
+   "file": "sets/asteria-cabin/blotter.glb",
+   "picture": "sets/asteria-cabin/blotter.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.581,
+   "depth_m": 0.369,
+   "height_m": 0.01643,
+   "triangles": 4172,
+   "bytes": 257716,
+   "sha256": "5515b2914eddcbffd60ad680d089d68118acf9dde951c919df673de43a06fbdb"
+  },
+  {
+   "id": "letter",
+   "name": "Letter and seal",
+   "design": "letter",
+   "kind": "Stationery",
+   "file": "sets/asteria-cabin/letter.glb",
+   "picture": "sets/asteria-cabin/letter.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.184,
+   "depth_m": 0.252,
+   "height_m": 0.0076,
+   "triangles": 2714,
+   "bytes": 398776,
+   "sha256": "251f09c21b094d25dcb4920e44b8aee082182994918796b668e6d2022baaa143"
+  },
+  {
+   "id": "nib",
+   "name": "Fountain pen",
+   "design": "nib",
+   "kind": "Stationery",
+   "file": "sets/asteria-cabin/nib.glb",
+   "picture": "sets/asteria-cabin/nib.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.01738,
+   "depth_m": 0.16503,
+   "height_m": 0.02009,
+   "triangles": 5285,
+   "bytes": 135612,
+   "sha256": "f78321eeba896c851da08178d3b887f42c4139a52277ed53cae28e931f015b3c"
+  },
+  {
+   "id": "inkwell",
+   "name": "Crystal inkwell",
+   "design": "inkwell",
+   "kind": "Stationery",
+   "file": "sets/asteria-cabin/inkwell.glb",
+   "picture": "sets/asteria-cabin/inkwell.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.083,
+   "depth_m": 0.083,
+   "height_m": 0.081,
+   "triangles": 2699,
+   "bytes": 184172,
+   "sha256": "84eb4106084ec93c2c4a41b4062fe564d11d4848bfc4cca4694f8727214e0a41"
+  },
+  {
+   "id": "spectacles",
+   "name": "Gold spectacles",
+   "design": "spectacles",
+   "kind": "Decor",
+   "file": "sets/asteria-cabin/spectacles.glb",
+   "picture": "sets/asteria-cabin/spectacles.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.1311,
+   "depth_m": 0.0498,
+   "height_m": 0.0088,
+   "triangles": 4363,
+   "bytes": 115016,
+   "sha256": "f5dee9bc073b85c0def336481dd74b52d13b15db58d5d92b953e95981fa1f7aa"
+  },
+  {
+   "id": "washstand",
+   "name": "Marble washstand",
+   "design": "washstand",
+   "kind": "Furniture",
+   "file": "sets/asteria-cabin/washstand.glb",
+   "picture": "sets/asteria-cabin/washstand.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.46,
+   "depth_m": 0.6384,
+   "height_m": 0.99634,
+   "triangles": 20281,
+   "bytes": 1174612,
+   "sha256": "d4b2a728c56c3ca15265431048426a6df5100bf97d0c14fd99a48876fc853e53"
+  },
+  {
+   "id": "ewer",
+   "name": "Wash jug",
+   "design": "ewer",
+   "kind": "Toiletries",
+   "file": "sets/asteria-cabin/ewer.glb",
+   "picture": "sets/asteria-cabin/ewer.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.28291,
+   "depth_m": 0.216,
+   "height_m": 0.32877,
+   "triangles": 7800,
+   "bytes": 289236,
+   "sha256": "466505300841d318eb610cd6f50525c71b3ea40ffe2c6f5e472f4fe148d25574"
+  },
+  {
+   "id": "guest-towels",
+   "name": "Guest towels",
+   "design": "guest-towels",
+   "kind": "Toiletries",
+   "file": "sets/asteria-cabin/guest-towels.glb",
+   "picture": "sets/asteria-cabin/guest-towels.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.31396,
+   "depth_m": 0.22193,
+   "height_m": 0.19126,
+   "triangles": 14666,
+   "bytes": 458820,
+   "sha256": "9faed2214db962ef920634f37deaf68ba83168db523a2166a3cdf548683062a4"
+  },
+  {
+   "id": "bath-soap",
+   "name": "Soap and dish",
+   "design": "bath-soap",
+   "kind": "Toiletries",
+   "file": "sets/asteria-cabin/bath-soap.glb",
+   "picture": "sets/asteria-cabin/bath-soap.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.166,
+   "depth_m": 0.106,
+   "height_m": 0.05716,
+   "triangles": 4352,
+   "bytes": 113352,
+   "sha256": "568c6b93329ee7e206affd046a736603c1d7b291b0bb45574cd922d3773e6fe9"
+  },
+  {
+   "id": "scent",
+   "name": "Perfume atomizer",
+   "design": "scent",
+   "kind": "Toiletries",
+   "file": "sets/asteria-cabin/scent.glb",
+   "picture": "sets/asteria-cabin/scent.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.21001,
+   "depth_m": 0.10203,
+   "height_m": 0.15,
+   "triangles": 7081,
+   "bytes": 350648,
+   "sha256": "8e966182dc596eae2dc92f46c13a65a638206a66fe290111a992ebded726c4a8"
+  },
+  {
+   "id": "hairbrush",
+   "name": "Silver hairbrush",
+   "design": "hairbrush",
+   "kind": "Toiletries",
+   "file": "sets/asteria-cabin/hairbrush.glb",
+   "picture": "sets/asteria-cabin/hairbrush.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.08335,
+   "depth_m": 0.23366,
+   "height_m": 0.05528,
+   "triangles": 5777,
+   "bytes": 274456,
+   "sha256": "5fb9ec75b72f04243efbb372298742648ebd6b8812c7eff384e5f6fdf400ab77"
+  },
+  {
+   "id": "swing-glass",
+   "name": "Dressing mirror",
+   "design": "swing-glass",
+   "kind": "Furniture",
+   "file": "sets/asteria-cabin/swing-glass.glb",
+   "picture": "sets/asteria-cabin/swing-glass.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.84,
+   "depth_m": 0.181,
+   "height_m": 0.90417,
+   "triangles": 15606,
+   "bytes": 618376,
+   "sha256": "02261365a1ec3d5af06f95ad81ba48fc7e6a2706bc0474dfab41a4ea948050d6"
+  },
+  {
+   "id": "armoire",
+   "name": "Walnut wardrobe",
+   "design": "armoire",
+   "kind": "Furniture",
+   "file": "sets/asteria-cabin/armoire.glb",
+   "picture": "sets/asteria-cabin/armoire.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.432,
+   "depth_m": 0.83239,
+   "height_m": 2.437,
+   "triangles": 30520,
+   "bytes": 1676484,
+   "sha256": "6dcd7ef37d8a276e4c94e1387c4d1f0b0323075acbeb6c1f34df0384b06b3fba"
+  },
+  {
+   "id": "voyage-trunk",
+   "name": "Steamer trunk",
+   "design": "voyage-trunk",
+   "kind": "Luggage",
+   "file": "sets/asteria-cabin/voyage-trunk.glb",
+   "picture": "sets/asteria-cabin/voyage-trunk.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.064,
+   "depth_m": 0.61,
+   "height_m": 0.528,
+   "triangles": 19897,
+   "bytes": 1270428,
+   "sha256": "96e9dd70218ac2872f20dc72cc0f1ee904292d6568291b7fe93147d4e1a5be1b"
+  },
+  {
+   "id": "hatbox",
+   "name": "Hat box",
+   "design": "hatbox",
+   "kind": "Luggage",
+   "file": "sets/asteria-cabin/hatbox.glb",
+   "picture": "sets/asteria-cabin/hatbox.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.496,
+   "depth_m": 0.55588,
+   "height_m": 0.313,
+   "triangles": 5537,
+   "bytes": 571360,
+   "sha256": "f27349d1a49262aeda6fa852a8f8d3063dbde4025c1cf552128d25d0c35e523a"
+  },
+  {
+   "id": "garden-hat",
+   "name": "Ribbon hat",
+   "design": "garden-hat",
+   "kind": "Clothing",
+   "file": "sets/asteria-cabin/garden-hat.glb",
+   "picture": "sets/asteria-cabin/garden-hat.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.57199,
+   "depth_m": 0.52212,
+   "height_m": 0.21684,
+   "triangles": 9330,
+   "bytes": 478700,
+   "sha256": "8c16ed5bd13673bacc862db3fbd62c4061df3e1b353d454f7aa70309c474eb45"
+  },
+  {
+   "id": "recamier",
+   "name": "Window chaise",
+   "design": "recamier",
+   "kind": "Furniture",
+   "file": "sets/asteria-cabin/recamier.glb",
+   "picture": "sets/asteria-cabin/recamier.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 2.058,
+   "depth_m": 0.724,
+   "height_m": 0.913,
+   "triangles": 24341,
+   "bytes": 899664,
+   "sha256": "9c13d4bb3e421c0925c0c37c5c285110cfdcd725f7ffd5be13b7f9458bd93524"
+  },
+  {
+   "id": "silk-cushion",
+   "name": "Silk cushion",
+   "design": "silk-cushion",
+   "kind": "Textile",
+   "file": "sets/asteria-cabin/silk-cushion.glb",
+   "picture": "sets/asteria-cabin/silk-cushion.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.43924,
+   "depth_m": 0.16742,
+   "height_m": 0.43411,
+   "triangles": 9168,
+   "bytes": 491448,
+   "sha256": "2668e73a7715e0e4285214a5bc3598e60e8356ff0d9e723705ca7513352798a2"
+  },
+  {
+   "id": "tabriz",
+   "name": "Medallion rug",
+   "design": "tabriz",
+   "kind": "Textile",
+   "file": "sets/asteria-cabin/tabriz.glb",
+   "picture": "sets/asteria-cabin/tabriz.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 3.51814,
+   "depth_m": 2.25,
+   "height_m": 0.01107,
+   "triangles": 3150,
+   "bytes": 1898312,
+   "sha256": "8dfa4d7d48aac5adb9f1f79c870708c2bcff3c13d61ebb92e54aee85e954cbbb"
+  },
+  {
+   "id": "cabin-window",
+   "name": "Brass porthole",
+   "design": "cabin-window",
+   "kind": "Architecture",
+   "file": "sets/asteria-cabin/cabin-window.glb",
+   "picture": "sets/asteria-cabin/cabin-window.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.088,
+   "depth_m": 0.2205,
+   "height_m": 1.08702,
+   "triangles": 13082,
+   "bytes": 653700,
+   "sha256": "f4a65a8f4d1a25b241505dde7261ba038cd9482f55f5c3cfeec203a61e970aa6"
+  },
+  {
+   "id": "swag",
+   "name": "Velvet drapes",
+   "design": "swag",
+   "kind": "Textile",
+   "file": "sets/asteria-cabin/swag.glb",
+   "picture": "sets/asteria-cabin/swag.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 2.058,
+   "depth_m": 0.23277,
+   "height_m": 2.354,
+   "triangles": 24868,
+   "bytes": 774716,
+   "sha256": "e289ae8353ea6c78c9ce1abc5559e8bbcb54c41603cabbec927f1c3aa755f5c5"
+  },
+  {
+   "id": "cabin-door",
+   "name": "Cabin B24 door",
+   "design": "cabin-door",
+   "kind": "Architecture",
+   "file": "sets/asteria-cabin/cabin-door.glb",
+   "picture": "sets/asteria-cabin/cabin-door.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 1.308,
+   "depth_m": 0.29875,
+   "height_m": 2.2915,
+   "triangles": 16361,
+   "bytes": 1253532,
+   "sha256": "5d59d11739d8439c791d1a074d37f04f4ab3c36699837dead16386cec65f4008"
+  },
+  {
+   "id": "opal-bowl",
+   "name": "Opal ceiling lamp",
+   "design": "opal-bowl",
+   "kind": "Lighting",
+   "file": "sets/asteria-cabin/opal-bowl.glb",
+   "picture": "sets/asteria-cabin/opal-bowl.jpg",
+   "picture_box": [
+    0,
+    0,
+    800,
+    640
+   ],
+   "width_m": 0.582,
+   "depth_m": 0.582,
+   "height_m": 0.445,
+   "triangles": 6836,
+   "bytes": 262216,
+   "sha256": "5111cfdd7eb1aa9b0a9046cbb704ea5123f6c793f001ab890394192609090f44"
   }
  ],
  "stages": [
@@ -3849,6 +4549,106 @@
    "triangles": 57210,
    "bytes": 2146224,
    "sha256": "f228184571192d5f01383f8038e0e69c4e1b3246176d0da76abe2fc8463ffd05"
+  },
+  {
+   "id": "first-class-cabin",
+   "name": "First-class cabin",
+   "design": "first-class-cabin",
+   "kind": "Stage",
+   "file": "sets/asteria-cabin/first-class-cabin.glb",
+   "picture": "sets/asteria-cabin/cabin.jpg",
+   "picture_box": [
+    0,
+    0,
+    1520,
+    1008
+   ],
+   "width_m": 6.91,
+   "depth_m": 5.96,
+   "height_m": 3.2995,
+   "triangles": 605249,
+   "bytes": 20540372,
+   "sha256": "46e5b871f3b2e37c95d0a03721198ee49df97c2ae533064c47b97b5fcde0e553"
+  },
+  {
+   "id": "cabin-shell",
+   "name": "Empty first-class cabin",
+   "design": "cabin-shell",
+   "kind": "Stage",
+   "file": "sets/asteria-cabin/cabin-shell.glb",
+   "picture": "sets/asteria-cabin/empty.jpg",
+   "picture_box": [
+    0,
+    0,
+    1220,
+    809
+   ],
+   "width_m": 6.91,
+   "depth_m": 5.96,
+   "height_m": 3.2995,
+   "triangles": 139460,
+   "bytes": 5146892,
+   "sha256": "66943432fb089827385ffa253f8c4510a37d0547297d45125e013bd6bc3cad9a"
+  },
+  {
+   "id": "made-bed",
+   "name": "Bed and bedside cabinets",
+   "design": "made-bed",
+   "kind": "Stage",
+   "file": "sets/asteria-cabin/made-bed.glb",
+   "picture": "sets/asteria-cabin/bed.jpg",
+   "picture_box": [
+    0,
+    0,
+    1220,
+    852
+   ],
+   "width_m": 3.321,
+   "depth_m": 2.361,
+   "height_m": 1.57828,
+   "triangles": 195061,
+   "bytes": 5619736,
+   "sha256": "06f04331b3c7e8b20e310ef4338f46dc2cebdab9d4ead5e6a362d0cee92de2c4"
+  },
+  {
+   "id": "writing-suite",
+   "name": "Writing desk and stationery",
+   "design": "writing-suite",
+   "kind": "Stage",
+   "file": "sets/asteria-cabin/writing-suite.glb",
+   "picture": "sets/asteria-cabin/desk.jpg",
+   "picture_box": [
+    0,
+    0,
+    1220,
+    852
+   ],
+   "width_m": 1.476,
+   "depth_m": 1.35494,
+   "height_m": 1.532,
+   "triangles": 64116,
+   "bytes": 3369048,
+   "sha256": "949f75a91040befef9c9bc87781a84beb27363315d823cffa5ee4f3c8e696aa4"
+  },
+  {
+   "id": "wash-suite",
+   "name": "Dressing table and toiletries",
+   "design": "wash-suite",
+   "kind": "Stage",
+   "file": "sets/asteria-cabin/wash-suite.glb",
+   "picture": "sets/asteria-cabin/vanity.jpg",
+   "picture_box": [
+    0,
+    0,
+    1220,
+    852
+   ],
+   "width_m": 1.46,
+   "depth_m": 0.6384,
+   "height_m": 1.71917,
+   "triangles": 75563,
+   "bytes": 2809800,
+   "sha256": "f9849af7e8a9c704f431d0f3aea678bd23d9b5369945f08fe47ccb41a6eea51f"
   }
  ]
 }

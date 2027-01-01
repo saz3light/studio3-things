@@ -1,6 +1,12 @@
 # Studio3 Things
 
-**180 free 3D things and four ocean liner sets for films, games, apps and pictures.**
+**215 free 3D things and five ocean liner sets for films, games, apps and pictures.**
+
+## Asteria • First-class cabin
+
+[![Cabin B24 aboard the Asteria](sets/asteria-cabin/cabin.jpg)](sets/asteria-cabin/)
+
+[Browse 35 cabin pieces](sets/asteria-cabin/) · [Furnished cabin](sets/asteria-cabin/first-class-cabin.glb) · [Empty cabin](sets/asteria-cabin/cabin-shell.glb) · [Made bed](sets/asteria-cabin/made-bed.glb) · [Writing desk](sets/asteria-cabin/writing-suite.glb) · [Washstand](sets/asteria-cabin/wash-suite.glb)
 
 ## Asteria • First-class dining room
 
@@ -42,7 +48,7 @@ In a film it can be in the credits, in an app on the About page, in a video in t
 
 - **One thing:** click its name below, then the download button.
 - **Everything:** green **Code** button, **Download ZIP**.
-- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum. The stage files for the dining room, staircase, lounge and deck are listed separately under `stages`.
+- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum. The stage files for the cabin, dining room, staircase, lounge and deck are listed separately under `stages`.
 
 ## Good to know
 
