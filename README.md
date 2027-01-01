@@ -1,6 +1,12 @@
 # Studio3 Things
 
-**370 free 3D things, a Western game and six ocean liner sets for films, games, apps and pictures.**
+**420 free 3D things, a sitcom apartment, a Western game and six ocean liner sets for films, games, apps and pictures.**
+
+## Juniper Court • Apartment 4B
+
+[![Juniper Court living room, kitchen and hallway](sets/juniper-4b/apartment.jpg)](sets/juniper-4b/)
+
+[Browse 50 sitcom pieces](sets/juniper-4b/) · [Furnished apartment](sets/juniper-4b/juniper-4b.glb) · [Empty set](sets/juniper-4b/juniper-shell.glb)
 
 ## Red Mesa • General store
 
