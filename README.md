@@ -1,6 +1,14 @@
 # Studio3 Things
 
-**100 free 3D things for films, games, apps and pictures.** Ten designs in ten versions each, all our own.
+**110 free 3D things and an ocean liner stage for films, games, apps and pictures.**
+
+## New aboard the S.S. Asteria
+
+[![First class lounge with a sea view](sets/asteria/room.jpg)](sets/asteria/)
+
+[See all ten new things](sets/asteria/) · [Furnished lounge](sets/asteria/furnished.glb) · [Empty lounge](sets/asteria/liner-lounge.glb)
+
+## The original collection
 
 ![A living room made with these things](pictures/room-living.jpg)
 
@@ -15,19 +23,19 @@ In a film it can be in the credits, in an app on the About page, in a video in t
 ## Get them
 
 - **One thing:** click its name below, then the download button.
-- **All 100:** green **Code** button, **Download ZIP** (about 240 MB).
-- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum.
+- **Everything:** green **Code** button, **Download ZIP**.
+- **From a program:** read [`catalog.json`](catalog.json). It lists every thing with its name, file, picture, size in meters and checksum. The two versions of the lounge are listed separately under `stages`.
 
 ## Good to know
 
 - One `.glb` file for each thing, with its materials inside. Opens in Blender, Unity, Unreal, Godot, three.js and most other 3D programs.
 - Real size in meters. Each thing stands on the floor and looks to the front (+Z, Y is up).
-- Light files: 0.3 to 7.9 MB, 1,840 to 150,564 triangles.
-- Soft corner shading is already in the vertex colors. The part named `...-shadow` is a soft floor shadow. Delete or hide it if your program makes its own.
+- Original 100 files: 0.3 to 7.9 MB, 1,840 to 150,564 triangles.
+- In the original collection, soft corner shading is already in the vertex colors. The part named `...-shadow` is a soft floor shadow. Delete or hide it if your program makes its own.
 
 ![Close up](pictures/room-table.jpg)
 
-## All 100
+## The first 100
 
 ### Armchairs
 
